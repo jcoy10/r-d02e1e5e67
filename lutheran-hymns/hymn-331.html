@@ -280,51 +280,6 @@ button.on {
 .favbtn[aria-pressed="true"] { background: var(--red); color: #f8f1e6; }
 .favbtn[aria-pressed="true"] svg { fill: currentColor; }
 .favbtn:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
-/* collapsible Text / Scripture / Church Year */
-details.fold {
-  margin: 0; padding: 0;
-  border-top: 1px solid var(--rule);
-  background: transparent;
-}
-#info + details.fold { margin-top: 1.25rem; }
-details.fold.hymn-text, details.fold.scripture, details.fold.church-year {
-  margin-top: 0; padding-top: 0;
-}
-details.fold > summary.fold-sum {
-  display: flex; align-items: center; justify-content: center; gap: 0.75rem;
-  list-style: none; cursor: pointer; user-select: none;
-  min-height: 3.1rem; padding: 0.55rem 0.85rem;
-  -webkit-tap-highlight-color: rgba(123, 30, 43, 0.12);
-}
-details.fold > summary.fold-sum::-webkit-details-marker,
-details.fold > summary.fold-sum::marker { display: none; content: ""; }
-details.fold > summary.fold-sum h2 {
-  margin: 0;
-  font-family: var(--display);
-  font-size: 0.78rem;
-  font-weight: 600;
-  letter-spacing: 0.28em;
-  text-transform: uppercase;
-  color: var(--red-deep);
-  text-align: center;
-}
-details.fold > summary.fold-sum:focus-visible {
-  outline: 2px solid var(--red);
-  outline-offset: 3px;
-  border-radius: 8px;
-}
-.fold-chev {
-  display: inline-flex; align-items: center; justify-content: center;
-  width: 0.9rem; height: 0.9rem; flex: 0 0 auto;
-  color: var(--red);
-  transform: rotate(-90deg);
-  transition: transform 0.15s ease;
-}
-.fold-chev svg { width: 100%; height: 100%; display: block; }
-details.fold[open] > summary.fold-sum .fold-chev { transform: rotate(0deg); }
-details.fold .fold-body { padding: 0.15rem 0 0.85rem; }
-details.fold.church-year .sung-on { margin: 0; }
-@media (prefers-reduced-motion: reduce) { .fold-chev { transition: none; } }
   </style>
 </head>
 <body>
@@ -339,6 +294,9 @@ details.fold.church-year .sung-on { margin: 0; }
       <p class="hymn-title">The Advent of Our King</p>
       <div class="favrow"><button type="button" class="favbtn" id="favbtn" aria-pressed="false"><svg viewBox="0 0 20 28" aria-hidden="true"><path d="M3 1.5h14v24.5l-7-5.6-7 5.6z"/></svg><span id="favtxt">Add to favorites</span></button></div>
       <p class="hymn-section" style="color:#4b2a7a">Advent</p>
+      <section class="sung-on" aria-label="Dates"><ul>
+        <li><time datetime="2026-11-29">Sun, Nov 29, 2026</time> · First Sunday in Advent (Ad Te Levavi)</li>
+        </ul></section>
       <div class="rules" aria-hidden="true"><span></span><span></span></div>
     </header>
     <audio id="a" controls preload="auto"></audio>
@@ -346,56 +304,53 @@ details.fold.church-year .sung-on { margin: 0; }
     <div class="row" id="sp"></div>
     <div class="row"><button id="lp" aria-pressed="false">Loop: off</button></div>
     <p id="info"></p>
-    <details class="fold hymn-text" id="text">
-<summary class="fold-sum"><span class="fold-chev" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.5 6L8 10.5 12.5 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter"/></svg></span><h2 id="text-heading">Text</h2></summary>
-<div class="fold-body">
-<article class="stanza" id="stanza-1">
+    <section class="hymn-text" aria-labelledby="text-heading">
+<h2 id="text-heading">Text</h2>
+<article class="stanza">
 <span class="sn" aria-label="Stanza 1">1</span>
 <p>The advent of our King<br>
 Our prayers must now employ,<br>
 And we must hymns of welcome sing<br>
 In strains of holy joy.</p>
-</article></article>
-<article class="stanza" id="stanza-2">
+</article>
+<article class="stanza">
 <span class="sn" aria-label="Stanza 2">2</span>
 <p>The everlasting Son<br>
 Incarnate deigns to be,<br>
 Himself a servant’s form puts on<br>
 To set His servants free.</p>
-</article></article>
-<article class="stanza" id="stanza-3">
+</article>
+<article class="stanza">
 <span class="sn" aria-label="Stanza 3">3</span>
 <p>O Zion’s daughter, rise<br>
 To meet your lowly King,<br>
 Nor let your faithless heart despise<br>
 The peace He comes to bring.</p>
-</article></article>
-<article class="stanza" id="stanza-4">
+</article>
+<article class="stanza">
 <span class="sn" aria-label="Stanza 4">4</span>
 <p>As judge, on clouds of light,<br>
 He soon will come again<br>
 And His true members all unite<br>
 With Him in heav’n to reign.</p>
-</article></article>
-<article class="stanza" id="stanza-5">
+</article>
+<article class="stanza">
 <span class="sn" aria-label="Stanza 5">5</span>
 <p>Before the dawning day<br>
 Let sin’s dark deeds be gone,<br>
 The sinful self be put away,<br>
 The new self now put on.</p>
-</article></article>
-<article class="stanza" id="stanza-6">
+</article>
+<article class="stanza">
 <span class="sn" aria-label="Stanza 6">6</span>
 <p>All glory to the Son,<br>
 Who comes to set us free,<br>
 With Father, Spirit, ever one<br>
 Through all eternity.</p>
-</article></article>
-</div>
-</details>
-    <details class="fold scripture" id="scripture">
-<summary class="fold-sum"><span class="fold-chev" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.5 6L8 10.5 12.5 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter"/></svg></span><h2 id="scripture-heading">Scripture</h2></summary>
-<div class="fold-body">
+</article>
+</section>
+    <section class="scripture" aria-labelledby="scripture-heading">
+<h2 id="scripture-heading">Scripture</h2>
 <article class="passage">
 <h3>Luke 19:28–40</h3><blockquote>
 <span class="vn">28</span>And when he had said these things, he went on ahead, going up to Jerusalem. <span class="vn">29</span>When he drew near to Bethphage and Bethany, at the mount that is called Olivet, he sent two of the disciples, <span class="vn">30</span>saying, “Go into the village in front of you, where on entering you will find a colt tied, on which no one has ever yet sat. Untie it and bring it here. <span class="vn">31</span>If anyone asks you, ‘Why are you untying it?’ you shall say this: ‘The Lord has need of it.’” <span class="vn">32</span>So those who were sent went away and found it just as he had told them. <span class="vn">33</span>And as they were untying the colt, its owners said to them, “Why are you untying the colt?” <span class="vn">34</span>And they said, “The Lord has need of it.” <span class="vn">35</span>And they brought it to Jesus, and throwing their cloaks on the colt, they set Jesus on it. <span class="vn">36</span>And as he rode along, they spread their cloaks on the road. <span class="vn">37</span>As he was drawing near—already on the way down the Mount of Olives—the whole multitude of his disciples began to rejoice and praise God with a loud voice for all the mighty works that they had seen, <span class="vn">38</span>saying, “Blessed is the King who comes in the name of the Lord! Peace in heaven and glory in the highest!” <span class="vn">39</span>And some of the Pharisees in the crowd said to him, “Teacher, rebuke your disciples.” <span class="vn">40</span>He answered, “I tell you, if these were silent, the very stones would cry out.”
@@ -412,17 +367,7 @@ Through all eternity.</p>
 <h3>Daniel 7:13–14</h3><blockquote>
 <span class="vn">13</span>“I saw in the night visions, and behold, with the clouds of heaven there came one like a son of man, and he came to the Ancient of Days and was presented before him. <span class="vn">14</span>And to him was given dominion and glory and a kingdom, that all peoples, nations, and languages should serve him; his dominion is an everlasting dominion, which shall not pass away, and his kingdom one that shall not be destroyed.
 </blockquote></article>
-<p class="attr">Scripture quotations are from the ESV® Bible (The Holy Bible, English Standard Version®), © Crossway. Used by permission. All rights reserved.</p>
-</div>
-</details>
-    <details class="fold church-year" id="church-year">
-<summary class="fold-sum"><span class="fold-chev" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.5 6L8 10.5 12.5 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter"/></svg></span><h2 id="church-year-heading">Church Year</h2></summary>
-<div class="fold-body">
-<section class="sung-on" id="dates" aria-label="Dates"><ul>
-        <li><time datetime="2026-11-29">Sun, Nov 29, 2026</time> · First Sunday in Advent (Ad Te Levavi)</li>
-        </ul></section>
-</div>
-</details>
+<p class="attr">Scripture quotations are from the ESV® Bible (The Holy Bible, English Standard Version®), © Crossway. Used by permission. All rights reserved.</p></section>
   </div>
 <script>
 const SRC={"piano": "hymn-331-piano.mp3", "organ": "hymn-331-organ.mp3"};
@@ -493,29 +438,6 @@ setInst(start,true);setRate(1.0);
  window.addEventListener('pageshow',refresh);
  document.addEventListener('visibilitychange',function(){if(!document.hidden)refresh();});
  paint();
-})();
-/* open a fold when a link targets something inside it */
-(function(){
- function openHash(){
-  var id=(location.hash||'').replace(/^#/,'');
-  if(!id) return;
-  var aliases={
-    text:'text','text-heading':'text',
-    scripture:'scripture','scripture-heading':'scripture',
-    'church-year':'church-year','church-year-heading':'church-year',
-    dates:'church-year','sung-on':'church-year','sung-heading':'church-year'
-  };
-  var el=document.getElementById(id);
-  var fold=aliases[id]?document.getElementById(aliases[id]):(el&&el.closest?el.closest('details.fold'):null);
-  if(fold&&fold.tagName==='DETAILS') fold.open=true;
-  var target=el||fold;
-  if(target&&target.scrollIntoView){
-    requestAnimationFrame(function(){ try{ target.scrollIntoView({block:'start',behavior:'instant'}); }catch(e){} });
-  }
- }
- window.addEventListener('hashchange', openHash);
- if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', openHash);
- else openHash();
 })();
 </script>
 </body>

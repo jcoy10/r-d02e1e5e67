@@ -281,51 +281,6 @@ button.on {
 .favbtn[aria-pressed="true"] { background: var(--red); color: #f8f1e6; }
 .favbtn[aria-pressed="true"] svg { fill: currentColor; }
 .favbtn:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
-/* collapsible Text / Scripture / Church Year */
-details.fold {
-  margin: 0; padding: 0;
-  border-top: 1px solid var(--rule);
-  background: transparent;
-}
-#info + details.fold { margin-top: 1.25rem; }
-details.fold.hymn-text, details.fold.scripture, details.fold.church-year {
-  margin-top: 0; padding-top: 0;
-}
-details.fold > summary.fold-sum {
-  display: flex; align-items: center; justify-content: center; gap: 0.75rem;
-  list-style: none; cursor: pointer; user-select: none;
-  min-height: 3.1rem; padding: 0.55rem 0.85rem;
-  -webkit-tap-highlight-color: rgba(123, 30, 43, 0.12);
-}
-details.fold > summary.fold-sum::-webkit-details-marker,
-details.fold > summary.fold-sum::marker { display: none; content: ""; }
-details.fold > summary.fold-sum h2 {
-  margin: 0;
-  font-family: var(--display);
-  font-size: 0.78rem;
-  font-weight: 600;
-  letter-spacing: 0.28em;
-  text-transform: uppercase;
-  color: var(--red-deep);
-  text-align: center;
-}
-details.fold > summary.fold-sum:focus-visible {
-  outline: 2px solid var(--red);
-  outline-offset: 3px;
-  border-radius: 8px;
-}
-.fold-chev {
-  display: inline-flex; align-items: center; justify-content: center;
-  width: 0.9rem; height: 0.9rem; flex: 0 0 auto;
-  color: var(--red);
-  transform: rotate(-90deg);
-  transition: transform 0.15s ease;
-}
-.fold-chev svg { width: 100%; height: 100%; display: block; }
-details.fold[open] > summary.fold-sum .fold-chev { transform: rotate(0deg); }
-details.fold .fold-body { padding: 0.15rem 0 0.85rem; }
-details.fold.church-year .sung-on { margin: 0; }
-@media (prefers-reduced-motion: reduce) { .fold-chev { transition: none; } }
   </style>
 </head>
 <body>
@@ -340,6 +295,11 @@ details.fold.church-year .sung-on { margin: 0; }
       <p class="hymn-title">The Day Is Surely Drawing Near</p>
       <div class="favrow"><button type="button" class="favbtn" id="favbtn" aria-pressed="false"><svg viewBox="0 0 20 28" aria-hidden="true"><path d="M3 1.5h14v24.5l-7-5.6-7 5.6z"/></svg><span id="favtxt">Add to favorites</span></button></div>
       <p class="hymn-section" style="color:#5b2a86">End Times</p>
+      <section class="sung-on" aria-label="Dates">
+        <ul>
+        <li><time datetime="2026-11-15">Sun, Nov 15, 2026</time> · Twenty-sixth Sunday after Trinity</li>
+        </ul>
+      </section>
       <div class="rules" aria-hidden="true"><span></span><span></span></div>
     </header>
     <audio id="a" controls preload="auto"></audio>
@@ -347,10 +307,9 @@ details.fold.church-year .sung-on { margin: 0; }
     <div class="row" id="sp"></div>
     <div class="row"><button id="lp" aria-pressed="false">Loop: off</button></div>
     <p id="info"></p>
-    <details class="fold hymn-text" id="text">
-<summary class="fold-sum"><span class="fold-chev" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.5 6L8 10.5 12.5 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter"/></svg></span><h2 id="text-heading">Text</h2></summary>
-<div class="fold-body">
-<article class="stanza" id="stanza-1">
+    <section class="hymn-text" aria-labelledby="text-heading">
+<h2 id="text-heading">Text</h2>
+<article class="stanza">
 <span class="sn" aria-label="Stanza 1">1</span>
 <p>The day is surely drawing near<br>
 When Jesus, God’s anointed,<br>
@@ -359,8 +318,8 @@ As judge whom God appointed.<br>
 Then fright shall banish idle mirth,<br>
 And flames on flames shall ravage earth<br>
 As Scripture long has warned us.</p>
-</article></article>
-<article class="stanza" id="stanza-2">
+</article>
+<article class="stanza">
 <span class="sn" aria-label="Stanza 2">2</span>
 <p>The final trumpet then shall sound<br>
 And all the earth be shaken,<br>
@@ -369,8 +328,8 @@ Shall from their sleep awaken.<br>
 But all who live will in that hour,<br>
 By God’s almighty, boundless pow’r,<br>
 Be changed at His commanding.</p>
-</article></article>
-<article class="stanza" id="stanza-3">
+</article>
+<article class="stanza">
 <span class="sn" aria-label="Stanza 3">3</span>
 <p>The books are opened then to all,<br>
 A record truly telling<br>
@@ -379,8 +338,8 @@ When he on earth was dwelling,<br>
 And ev’ry heart be clearly seen,<br>
 And all be known as they have been<br>
 In thoughts and words and actions.</p>
-</article></article>
-<article class="stanza" id="stanza-4">
+</article>
+<article class="stanza">
 <span class="sn" aria-label="Stanza 4">4</span>
 <p>Then woe to those who scorned the Lord<br>
 And sought but carnal pleasures,<br>
@@ -389,8 +348,8 @@ And loved their earthly treasures!<br>
 With shame and trembling they will stand<br>
 And at the judge’s stern command<br>
 To Satan be delivered.</p>
-</article></article>
-<article class="stanza" id="stanza-5">
+</article>
+<article class="stanza">
 <span class="sn" aria-label="Stanza 5">5</span>
 <p>My Savior paid the debt I owe<br>
 And for my sin was smitten;<br>
@@ -399,8 +358,8 @@ My name has now been written.<br>
 I will not doubt, for I am free,<br>
 And Satan cannot threaten me;<br>
 There is no condemnation!</p>
-</article></article>
-<article class="stanza" id="stanza-6">
+</article>
+<article class="stanza">
 <span class="sn" aria-label="Stanza 6">6</span>
 <p>May Christ our intercessor be<br>
 And through His blood and merit<br>
@@ -409,8 +368,8 @@ With all who life inherit.<br>
 Then we shall see Him face to face,<br>
 With all His saints in that blest place<br>
 Which He has purchased for us.</p>
-</article></article>
-<article class="stanza" id="stanza-7">
+</article>
+<article class="stanza">
 <span class="sn" aria-label="Stanza 7">7</span>
 <p>O Jesus Christ, do not delay,<br>
 But hasten our salvation;<br>
@@ -419,12 +378,10 @@ In fear and tribulation.<br>
 O hear and grant our fervent plea;<br>
 Come, mighty judge, and make us free<br>
 From death and ev’ry evil.</p>
-</article></article>
-</div>
-</details>
-    <details class="fold scripture" id="scripture">
-<summary class="fold-sum"><span class="fold-chev" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.5 6L8 10.5 12.5 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter"/></svg></span><h2 id="scripture-heading">Scripture</h2></summary>
-<div class="fold-body">
+</article>
+</section>
+    <section class="scripture" aria-labelledby="scripture-heading">
+<h2 id="scripture-heading">Scripture</h2>
 <article class="passage">
 <h3>Luke 21:27–28</h3>
 <blockquote>
@@ -441,18 +398,7 @@ From death and ev’ry evil.</p>
 <span class="vn">51</span>Behold! I tell you a mystery. We shall not all sleep, but we shall all be changed, <span class="vn">52</span>in a moment, in the twinkling of an eye, at the last trumpet. For the trumpet will sound, and the dead will be raised imperishable, and we shall be changed.
 </blockquote></article>
 <p class="attr">Scripture quotations are from the ESV® Bible (The Holy Bible, English Standard Version®), © Crossway. Used by permission. All rights reserved.</p>
-</div>
-</details>
-    <details class="fold church-year" id="church-year">
-<summary class="fold-sum"><span class="fold-chev" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.5 6L8 10.5 12.5 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter"/></svg></span><h2 id="church-year-heading">Church Year</h2></summary>
-<div class="fold-body">
-<section class="sung-on" id="dates" aria-label="Dates">
-        <ul>
-        <li><time datetime="2026-11-15">Sun, Nov 15, 2026</time> · Twenty-sixth Sunday after Trinity</li>
-        </ul>
-      </section>
-</div>
-</details>
+</section>
   </div>
 <script>
 const SRC={"piano": "hymn-508-piano.mp3", "organ": "hymn-508-organ.mp3"};
@@ -523,29 +469,6 @@ setInst(start,true);setRate(1.0);
  window.addEventListener('pageshow',refresh);
  document.addEventListener('visibilitychange',function(){if(!document.hidden)refresh();});
  paint();
-})();
-/* open a fold when a link targets something inside it */
-(function(){
- function openHash(){
-  var id=(location.hash||'').replace(/^#/,'');
-  if(!id) return;
-  var aliases={
-    text:'text','text-heading':'text',
-    scripture:'scripture','scripture-heading':'scripture',
-    'church-year':'church-year','church-year-heading':'church-year',
-    dates:'church-year','sung-on':'church-year','sung-heading':'church-year'
-  };
-  var el=document.getElementById(id);
-  var fold=aliases[id]?document.getElementById(aliases[id]):(el&&el.closest?el.closest('details.fold'):null);
-  if(fold&&fold.tagName==='DETAILS') fold.open=true;
-  var target=el||fold;
-  if(target&&target.scrollIntoView){
-    requestAnimationFrame(function(){ try{ target.scrollIntoView({block:'start',behavior:'instant'}); }catch(e){} });
-  }
- }
- window.addEventListener('hashchange', openHash);
- if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', openHash);
- else openHash();
 })();
 </script>
 </body>
