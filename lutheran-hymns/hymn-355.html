@@ -265,6 +265,21 @@ button.on {
   line-height: 1.35;
 }
 .sung-on time { font-variant-numeric: lining-nums; }
+/* favorite toggle (synced with the index) */
+.favrow { display: flex; justify-content: center; margin: 0.85rem 0 0; }
+.favbtn {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  min-height: 2.75rem; margin: 0; padding: 0.4rem 1.05rem;
+  border: 1px solid var(--red); border-radius: 999px;
+  background: transparent; color: var(--red);
+  font-family: var(--display); font-weight: 600; font-size: 0.95rem;
+  letter-spacing: 0.1em; text-transform: uppercase; line-height: 1.2;
+  cursor: pointer; -webkit-tap-highlight-color: rgba(123, 30, 43, 0.12);
+}
+.favbtn svg { width: 0.85rem; height: 1.2rem; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linejoin: round; }
+.favbtn[aria-pressed="true"] { background: var(--red); color: #f8f1e6; }
+.favbtn[aria-pressed="true"] svg { fill: currentColor; }
+.favbtn:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
   </style>
 </head>
 <body>
@@ -277,6 +292,7 @@ button.on {
       <p class="kicker">Lutheran Hymns</p>
       <h1>Hymn 355</h1>
       <p class="hymn-title">O Savior, Rend the Heavens Wide</p>
+      <div class="favrow"><button type="button" class="favbtn" id="favbtn" aria-pressed="false"><svg viewBox="0 0 20 28" aria-hidden="true"><path d="M3 1.5h14v24.5l-7-5.6-7 5.6z"/></svg><span id="favtxt">Add to favorites</span></button></div>
       <p class="hymn-section" style="color:#4b2a7a">Advent</p>
       <section class="sung-on" aria-label="Dates"><ul>
         <li><time datetime="2026-12-06">Sun, Dec 6, 2026</time> · Second Sunday in Advent (Populus Zion)</li>
@@ -400,6 +416,25 @@ try{
   else {const s=localStorage.getItem(INST_KEY); if(s&&SRC[s]) start=s;}
 }catch(e){}
 setInst(start,true);setRate(1.0);
+/* favorite toggle (synced with the index) */
+(function(){
+ const HYMN_NUM=355,FAV_KEY="lutheranHymns.favorites",DEFAULT_FAVS=[666,668,905,621];
+ const fb=document.getElementById('favbtn'),ft=document.getElementById('favtxt');
+ function loadFavs(){try{const raw=localStorage.getItem(FAV_KEY);if(raw!==null){const p=JSON.parse(raw);if(Array.isArray(p))return p.map(Number).filter(n=>n===n);}}catch(e){}return DEFAULT_FAVS.slice();}
+ function saveFavs(f){try{localStorage.setItem(FAV_KEY,JSON.stringify(f));}catch(e){}}
+ let favs=loadFavs();
+ function paint(){const on=favs.indexOf(HYMN_NUM)!==-1;
+  fb.setAttribute('aria-pressed',on?'true':'false');
+  fb.setAttribute('aria-label',(on?'Remove Hymn ':'Add Hymn ')+HYMN_NUM+(on?' from favorites':' to favorites'));
+  ft.textContent=on?'Favorite':'Add to favorites';}
+ fb.addEventListener('click',function(){favs=loadFavs();const i=favs.indexOf(HYMN_NUM);
+  if(i===-1)favs.push(HYMN_NUM);else favs.splice(i,1);saveFavs(favs);paint();});
+ function refresh(){favs=loadFavs();paint();}
+ window.addEventListener('storage',function(e){if(e.key===null||e.key===FAV_KEY)refresh();});
+ window.addEventListener('pageshow',refresh);
+ document.addEventListener('visibilitychange',function(){if(!document.hidden)refresh();});
+ paint();
+})();
 </script>
 </body>
 </html>
