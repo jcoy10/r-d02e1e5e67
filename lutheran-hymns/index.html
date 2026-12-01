@@ -416,6 +416,86 @@
       .instruments { padding-left: 0.15rem; }
     }
 
+    /* ---- nested rows inside an expanded hymn: Church Year / Text / Scripture ---- */
+    .nest-list {
+      flex-basis: 100%;
+      margin: 0.35rem 0 0;
+      border-top: 1px solid var(--hairline);
+    }
+    details.nest { border-bottom: 1px solid var(--hairline); }
+    details.nest > summary {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      min-height: 3.1rem;
+      padding: 0.45rem 0.15rem;
+      list-style: none;
+      cursor: pointer;
+      user-select: none;
+      font-family: var(--display);
+      font-weight: 600;
+      font-size: 0.95rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--sc, var(--red));
+      -webkit-tap-highlight-color: rgba(123, 30, 43, 0.12);
+    }
+    details.nest > summary::-webkit-details-marker { display: none; }
+    details.nest > summary::marker { content: ""; }
+    details.nest > summary:focus-visible { outline: 2px solid var(--sc, var(--red)); outline-offset: 2px; border-radius: 6px; }
+    .nest-chev {
+      display: inline-flex;
+      width: 0.95rem;
+      height: 0.95rem;
+      flex: 0 0 auto;
+      transform: rotate(-90deg);
+      transition: transform 0.15s ease;
+    }
+    .nest-chev svg { width: 100%; height: 100%; display: block; }
+    details.nest[open] > summary .nest-chev { transform: rotate(0deg); }
+    @media (prefers-reduced-motion: reduce) { .nest-chev { transition: none; } }
+    .nest-body { padding: 0.2rem 0.15rem 1.1rem; }
+    .nest-body .nest-msg { margin: 0; font-style: italic; color: var(--muted); }
+    .nest-body .nest-msg a { color: var(--sc, var(--red)); }
+    .nest-body .sung-line { text-align: left; }
+    .nest-body .stanza { margin: 0 0 1.3rem; max-width: 28rem; }
+    .nest-body .stanza .sn {
+      display: block;
+      margin: 0 0 0.3rem;
+      font-family: var(--display);
+      font-weight: 600;
+      font-size: 1.1rem;
+      color: var(--sc, var(--red));
+      font-variant-numeric: lining-nums;
+    }
+    .nest-body .stanza p { margin: 0; font-size: 1.1rem; line-height: 1.5; }
+    .nest-body .text-note, .nest-body .attr {
+      margin: 1rem 0 0;
+      color: var(--muted);
+      font-size: 0.85rem;
+      font-style: italic;
+      line-height: 1.45;
+    }
+    .nest-body .passage { margin: 0 0 1.3rem; }
+    .nest-body .passage h3 {
+      margin: 0 0 0.35rem;
+      font-family: var(--display);
+      font-weight: 600;
+      font-size: 1.1rem;
+      color: var(--sc, var(--red));
+    }
+    .nest-body .passage blockquote { margin: 0; font-size: 1.08rem; line-height: 1.55; font-style: italic; }
+    .nest-body .vn {
+      font-style: normal;
+      font-size: 0.72em;
+      font-weight: 600;
+      color: var(--sc, var(--red));
+      margin-right: 0.28em;
+      font-variant-numeric: lining-nums;
+      vertical-align: super;
+    }
+    .nest-body .lord { font-variant: small-caps; letter-spacing: 0.06em; }
+
     /* ---- favorites ribbon, filters ---- */
     .row-wrap { position: relative; }
 
@@ -1023,6 +1103,8 @@
       }
 
       var open = {};
+      var openNest = {};              // "number|key" -> true while that nested row is open
+      var pageCache = {};             // hymn page url -> Promise<Document>
 
       // ---- favorites (saved in this browser; start with 666, 668, 905, 621) ----
       var FAV_KEY = "lutheranHymns.favorites";
@@ -1303,6 +1385,113 @@
         ];
       }
 
+      // ---- nested rows in the expanded panel: Church Year, Text, Scripture ----
+      var CHEV = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6L8 10.5 12.5 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"/></svg>';
+
+      function hymnPageUrl(hymn) {
+        var file = "";
+        if (hymn.instruments && hymn.instruments.length) file = hymn.instruments[0].file || "";
+        else if (hymn.file) file = hymn.file;
+        return String(file).split("?")[0];
+      }
+
+      function loadHymnPage(hymn) {
+        var url = hymnPageUrl(hymn);
+        if (!url || !window.fetch || !window.DOMParser) return Promise.reject(new Error("unavailable"));
+        if (!pageCache[url]) {
+          pageCache[url] = fetch(url).then(function (r) {
+            if (!r.ok) throw new Error("http " + r.status);
+            return r.text();
+          }).then(function (txt) {
+            return new DOMParser().parseFromString(txt, "text/html");
+          });
+          pageCache[url].catch(function () { delete pageCache[url]; });
+        }
+        return pageCache[url];
+      }
+
+      function fillFromPage(hymn, body, selector) {
+        body.textContent = "";
+        var msg = document.createElement("p");
+        msg.className = "nest-msg";
+        msg.textContent = "Loading\u2026";
+        body.appendChild(msg);
+        loadHymnPage(hymn).then(function (doc) {
+          var sec = doc.querySelector(selector);
+          if (!sec) throw new Error("missing");
+          body.textContent = "";
+          Array.prototype.forEach.call(sec.children, function (el) {
+            if (el.tagName === "H2") return;
+            var copy = document.importNode(el, true);
+            Array.prototype.forEach.call(copy.querySelectorAll("[id]"), function (n) { n.removeAttribute("id"); });
+            copy.removeAttribute("id");
+            body.appendChild(copy);
+          });
+        }).catch(function () {
+          body.textContent = "";
+          var m = document.createElement("p");
+          m.className = "nest-msg";
+          var a = document.createElement("a");
+          a.href = hymnPageUrl(hymn);
+          a.textContent = "Open the hymn page";
+          m.appendChild(document.createTextNode("Could not load this here. "));
+          m.appendChild(a);
+          m.appendChild(document.createTextNode("."));
+          body.appendChild(m);
+        });
+      }
+
+      function nestRow(hymn, key, label, fill) {
+        var d = document.createElement("details");
+        d.className = "nest";
+        var sum = document.createElement("summary");
+        var chev = document.createElement("span");
+        chev.className = "nest-chev";
+        chev.setAttribute("aria-hidden", "true");
+        chev.innerHTML = CHEV;
+        var name = document.createElement("span");
+        name.textContent = label;
+        sum.appendChild(chev);
+        sum.appendChild(name);
+        var body = document.createElement("div");
+        body.className = "nest-body";
+        d.appendChild(sum);
+        d.appendChild(body);
+        var filled = false;
+        function ensure() { if (!filled) { filled = true; fill(body); } }
+        // the click runs before the browser flips details.open, so d.open is still the old state here
+        sum.addEventListener("click", function () {
+          if (!d.open) { openNest[hymn.number + "|" + key] = true; ensure(); }
+          else delete openNest[hymn.number + "|" + key];
+        });
+        if (openNest[hymn.number + "|" + key]) { d.open = true; ensure(); }
+        return d;
+      }
+
+      function nestList(hymn) {
+        var list = document.createElement("div");
+        list.className = "nest-list";
+        list.appendChild(nestRow(hymn, "year", "Church Year", function (body) {
+          var sung = sungOf(hymn);
+          if (!sung.length) {
+            var m = document.createElement("p");
+            m.className = "nest-msg";
+            m.textContent = "No dates yet.";
+            body.appendChild(m);
+            return;
+          }
+          sung.forEach(function (entry) {
+            var line = document.createElement("span");
+            line.className = "sung-line";
+            line.textContent = formatSung(entry);
+            body.appendChild(line);
+          });
+        }));
+        list.appendChild(nestRow(hymn, "text", "Text", function (body) { fillFromPage(hymn, body, "section.hymn-text"); }));
+        list.appendChild(nestRow(hymn, "scripture", "Scripture", function (body) { fillFromPage(hymn, body, "section.scripture"); }));
+        return list;
+      }
+
       function hymnItem(hymn) {
         var item = document.createElement("li");
         var panelId = "inst-" + hymn.number;
@@ -1382,18 +1571,7 @@
           a.setAttribute("aria-label", "Hymn " + hymn.number + ", " + inst.name);
           panel.appendChild(a);
         });
-        var sung = sungOf(hymn);
-        if (sung.length) {
-          var block = document.createElement("div");
-          block.className = "sung";
-          sung.forEach(function (entry) {
-            var line = document.createElement("span");
-            line.className = "sung-line";
-            line.textContent = formatSung(entry);
-            block.appendChild(line);
-          });
-          panel.appendChild(block);
-        }
+        panel.appendChild(nestList(hymn));
 
         btn.addEventListener("click", function () {
           var isOpen = btn.getAttribute("aria-expanded") === "true";
