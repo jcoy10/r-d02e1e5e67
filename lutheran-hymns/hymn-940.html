@@ -281,51 +281,6 @@ button.on {
 .favbtn[aria-pressed="true"] { background: var(--red); color: #f8f1e6; }
 .favbtn[aria-pressed="true"] svg { fill: currentColor; }
 .favbtn:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
-/* collapsible Text / Scripture / Church Year */
-details.fold {
-  margin: 0; padding: 0;
-  border-top: 1px solid var(--rule);
-  background: transparent;
-}
-#info + details.fold { margin-top: 1.25rem; }
-details.fold.hymn-text, details.fold.scripture, details.fold.church-year {
-  margin-top: 0; padding-top: 0;
-}
-details.fold > summary.fold-sum {
-  display: flex; align-items: center; justify-content: center; gap: 0.75rem;
-  list-style: none; cursor: pointer; user-select: none;
-  min-height: 3.1rem; padding: 0.55rem 0.85rem;
-  -webkit-tap-highlight-color: rgba(123, 30, 43, 0.12);
-}
-details.fold > summary.fold-sum::-webkit-details-marker,
-details.fold > summary.fold-sum::marker { display: none; content: ""; }
-details.fold > summary.fold-sum h2 {
-  margin: 0;
-  font-family: var(--display);
-  font-size: 0.78rem;
-  font-weight: 600;
-  letter-spacing: 0.28em;
-  text-transform: uppercase;
-  color: var(--red-deep);
-  text-align: center;
-}
-details.fold > summary.fold-sum:focus-visible {
-  outline: 2px solid var(--red);
-  outline-offset: 3px;
-  border-radius: 8px;
-}
-.fold-chev {
-  display: inline-flex; align-items: center; justify-content: center;
-  width: 0.9rem; height: 0.9rem; flex: 0 0 auto;
-  color: var(--red);
-  transform: rotate(-90deg);
-  transition: transform 0.15s ease;
-}
-.fold-chev svg { width: 100%; height: 100%; display: block; }
-details.fold[open] > summary.fold-sum .fold-chev { transform: rotate(0deg); }
-details.fold .fold-body { padding: 0.15rem 0 0.85rem; }
-details.fold.church-year .sung-on { margin: 0; }
-@media (prefers-reduced-motion: reduce) { .fold-chev { transition: none; } }
 </style>
 </head>
 <body>
@@ -340,6 +295,11 @@ details.fold.church-year .sung-on { margin: 0; }
       <p class="hymn-title">Holy God, We Praise Thy Name</p>
       <div class="favrow"><button type="button" class="favbtn" id="favbtn" aria-pressed="false"><svg viewBox="0 0 20 28" aria-hidden="true"><path d="M3 1.5h14v24.5l-7-5.6-7 5.6z"/></svg><span id="favtxt">Add to favorites</span></button></div>
       <p class="hymn-section" style="color:#8a6a12">Biblical Canticles</p>
+      <section class="sung-on" aria-label="Dates">
+        <ul>
+                <li><time datetime="2026-11-25">Wed, Nov 25, 2026</time> · Thanksgiving Day</li>
+        </ul>
+      </section>
       <div class="rules" aria-hidden="true"><span></span><span></span></div>
     </header>
     <audio id="a" controls preload="auto"></audio>
@@ -347,10 +307,9 @@ details.fold.church-year .sung-on { margin: 0; }
     <div class="row" id="sp"></div>
     <div class="row"><button id="lp" aria-pressed="false">Loop: off</button></div>
     <p id="info"></p>
-    <details class="fold hymn-text" id="text">
-<summary class="fold-sum"><span class="fold-chev" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.5 6L8 10.5 12.5 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter"/></svg></span><h2 id="text-heading">Text</h2></summary>
-<div class="fold-body">
-<article class="stanza" id="stanza-1">
+    <section class="hymn-text" aria-labelledby="text-heading">
+<h2 id="text-heading">Text</h2>
+<article class="stanza">
 <span class="sn" aria-label="Stanza 1">1</span>
 <p>Holy God, we praise Thy name;<br>
 Lord of all, we bow before Thee.<br>
@@ -358,8 +317,8 @@ All on earth Thy scepter claim,<br>
 All in heav’n above adore Thee.<br>
 Infinite Thy vast domain,<br>
 Everlasting is Thy reign.</p>
-</article></article>
-<article class="stanza" id="stanza-2">
+</article>
+<article class="stanza">
 <span class="sn" aria-label="Stanza 2">2</span>
 <p>Hark! The glad celestial hymn<br>
 Angel choirs above are raising;<br>
@@ -367,8 +326,8 @@ Cherubim and seraphim,<br>
 In unceasing chorus praising,<br>
 Fill the heav’ns with sweet accord:<br>
 &quot;Holy, holy, holy Lord!&quot;</p>
-</article></article>
-<article class="stanza" id="stanza-3">
+</article>
+<article class="stanza">
 <span class="sn" aria-label="Stanza 3">3</span>
 <p>Lo, the apostles’ holy train<br>
 Join Thy sacred name to hallow;<br>
@@ -376,8 +335,8 @@ Prophets swell the glad refrain,<br>
 And the white-robed martyrs follow,<br>
 And from morn to set of sun<br>
 Through the Church the song goes on.</p>
-</article></article>
-<article class="stanza" id="stanza-4">
+</article>
+<article class="stanza">
 <span class="sn" aria-label="Stanza 4">4</span>
 <p>Thou art King of Glory, Christ;<br>
 Son of God, yet born of Mary.<br>
@@ -385,8 +344,8 @@ For us sinners sacrificed,<br>
 As to death a Tributary,<br>
 First to break the bars of death,<br>
 Thou hast opened heav’n to faith.</p>
-</article></article>
-<article class="stanza" id="stanza-5">
+</article>
+<article class="stanza">
 <span class="sn" aria-label="Stanza 5">5</span>
 <p>Holy Father, holy Son,<br>
 Holy Spirit, three we name Thee;<br>
@@ -394,12 +353,10 @@ Though in essence only one,<br>
 Undivided God we claim Thee<br>
 And, adoring, bend the knee<br>
 While we own the mystery.</p>
-</article></article>
-</div>
-</details>
-    <details class="fold scripture" id="scripture">
-<summary class="fold-sum"><span class="fold-chev" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.5 6L8 10.5 12.5 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter"/></svg></span><h2 id="scripture-heading">Scripture</h2></summary>
-<div class="fold-body">
+</article>
+</section>
+    <section class="scripture" aria-labelledby="scripture-heading">
+<h2 id="scripture-heading">Scripture</h2>
 <article class="passage">
 <h3>Revelation 7:9–14</h3>
 <blockquote>
@@ -421,18 +378,8 @@ While we own the mystery.</p>
 <span class="vn">1</span>In you, O <span class="lord">Lord</span>, do I take refuge; let me never be put to shame; in your righteousness deliver me! <span class="vn">2</span>Incline your ear to me; rescue me speedily! Be a rock of refuge for me, a strong fortress to save me! <span class="vn">3</span>For you are my rock and my fortress; and for your name’s sake you lead me and guide me; <span class="vn">4</span>you take me out of the net they have hidden for me, for you are my refuge.
 </blockquote></article>
 <p class="attr">Scripture quotations are from the ESV® Bible (The Holy Bible, English Standard Version®), © Crossway. Used by permission. All rights reserved.</p>
-</div>
-</details>
-    <details class="fold church-year" id="church-year">
-<summary class="fold-sum"><span class="fold-chev" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.5 6L8 10.5 12.5 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter"/></svg></span><h2 id="church-year-heading">Church Year</h2></summary>
-<div class="fold-body">
-<section class="sung-on" id="dates" aria-label="Dates">
-        <ul>
-                <li><time datetime="2026-11-25">Wed, Nov 25, 2026</time> · Thanksgiving Day</li>
-        </ul>
-      </section>
-</div>
-</details>
+</section>
+
   </div>
 <script>
 const SRC={"piano": "hymn-940-piano.mp3", "organ": "hymn-940-organ.mp3"};
@@ -503,29 +450,6 @@ setInst(start,true);setRate(1.0);
  window.addEventListener('pageshow',refresh);
  document.addEventListener('visibilitychange',function(){if(!document.hidden)refresh();});
  paint();
-})();
-/* open a fold when a link targets something inside it */
-(function(){
- function openHash(){
-  var id=(location.hash||'').replace(/^#/,'');
-  if(!id) return;
-  var aliases={
-    text:'text','text-heading':'text',
-    scripture:'scripture','scripture-heading':'scripture',
-    'church-year':'church-year','church-year-heading':'church-year',
-    dates:'church-year','sung-on':'church-year','sung-heading':'church-year'
-  };
-  var el=document.getElementById(id);
-  var fold=aliases[id]?document.getElementById(aliases[id]):(el&&el.closest?el.closest('details.fold'):null);
-  if(fold&&fold.tagName==='DETAILS') fold.open=true;
-  var target=el||fold;
-  if(target&&target.scrollIntoView){
-    requestAnimationFrame(function(){ try{ target.scrollIntoView({block:'start',behavior:'instant'}); }catch(e){} });
-  }
- }
- window.addEventListener('hashchange', openHash);
- if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', openHash);
- else openHash();
 })();
 </script>
 </body>
