@@ -1229,9 +1229,10 @@
           paRefreshBtn();
           if (paState === "track" && was !== paInst) {
             // same hymn, other instrument, same place in the music
-            var t = pa.currentTime, playing = !pa.paused;
+            // never earlier than stanza 1, even if the track had not finished loading
+            var t = Math.max(pa.currentTime || 0, loopOf(paCur, paInst)), playing = !pa.paused;
             paSeek = t;
-            pa.src = mp3Of(paCur, paInst);
+            pa.src = mp3Of(paCur, paInst) + "#t=" + t;
             if (playing) paPlay();
             paShow();
           }
