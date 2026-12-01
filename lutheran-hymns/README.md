@@ -12,6 +12,8 @@ Library page for Lutheran hymn accompaniments. Open `index.html`.
 
 ```
 
+Also copy the page's `LOOP_STARTS` into a `loop: { piano: S, organ: S }` field on that line (the seconds where stanza 1 starts). Play All starts every track there so the intro is skipped. If a hymn has no `loop`, the index reads it from the hymn page in the background. Each hymn page also has a favorite toggle that shares the index's saved favorites (browser storage key `lutheranHymns.favorites`).
+
 Copy `title` from the player's heading (`Hymn 621` and the title beneath it). Use `line` when you have a first line that is separate from the title. Leave `section` as `""` to keep a single list, or set a section name to group hymns under that heading. Leave any field you do not have blank.
 
 The page sorts by hymn number. The search box matches number and title.
