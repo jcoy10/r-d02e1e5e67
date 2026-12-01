@@ -281,6 +281,51 @@ button.on {
 .favbtn[aria-pressed="true"] { background: var(--red); color: #f8f1e6; }
 .favbtn[aria-pressed="true"] svg { fill: currentColor; }
 .favbtn:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+/* collapsible Text / Scripture / Church Year */
+details.fold {
+  margin: 0; padding: 0;
+  border-top: 1px solid var(--rule);
+  background: transparent;
+}
+#info + details.fold { margin-top: 1.25rem; }
+details.fold.hymn-text, details.fold.scripture, details.fold.church-year {
+  margin-top: 0; padding-top: 0;
+}
+details.fold > summary.fold-sum {
+  display: flex; align-items: center; justify-content: center; gap: 0.75rem;
+  list-style: none; cursor: pointer; user-select: none;
+  min-height: 3.1rem; padding: 0.55rem 0.85rem;
+  -webkit-tap-highlight-color: rgba(123, 30, 43, 0.12);
+}
+details.fold > summary.fold-sum::-webkit-details-marker,
+details.fold > summary.fold-sum::marker { display: none; content: ""; }
+details.fold > summary.fold-sum h2 {
+  margin: 0;
+  font-family: var(--display);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--red-deep);
+  text-align: center;
+}
+details.fold > summary.fold-sum:focus-visible {
+  outline: 2px solid var(--red);
+  outline-offset: 3px;
+  border-radius: 8px;
+}
+.fold-chev {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 0.9rem; height: 0.9rem; flex: 0 0 auto;
+  color: var(--red);
+  transform: rotate(-90deg);
+  transition: transform 0.15s ease;
+}
+.fold-chev svg { width: 100%; height: 100%; display: block; }
+details.fold[open] > summary.fold-sum .fold-chev { transform: rotate(0deg); }
+details.fold .fold-body { padding: 0.15rem 0 0.85rem; }
+details.fold.church-year .sung-on { margin: 0; }
+@media (prefers-reduced-motion: reduce) { .fold-chev { transition: none; } }
   </style>
 </head>
 <body>
@@ -295,11 +340,6 @@ button.on {
       <p class="hymn-title">Rise! To Arms! With Prayer Employ You</p>
       <div class="favrow"><button type="button" class="favbtn" id="favbtn" aria-pressed="false"><svg viewBox="0 0 20 28" aria-hidden="true"><path d="M3 1.5h14v24.5l-7-5.6-7 5.6z"/></svg><span id="favtxt">Add to favorites</span></button></div>
       <p class="hymn-section" style="color:#b2441b">The Church Militant</p>
-      <section class="sung-on" aria-label="Dates">
-        <ul>
-        <li><time datetime="2026-11-15">Sun, Nov 15, 2026</time> · Twenty-sixth Sunday after Trinity</li>
-        </ul>
-      </section>
       <div class="rules" aria-hidden="true"><span></span><span></span></div>
     </header>
     <audio id="a" controls preload="auto"></audio>
@@ -307,9 +347,10 @@ button.on {
     <div class="row" id="sp"></div>
     <div class="row"><button id="lp" aria-pressed="false">Loop: off</button></div>
     <p id="info"></p>
-    <section class="hymn-text" aria-labelledby="text-heading">
-<h2 id="text-heading">Text</h2>
-<article class="stanza">
+    <details class="fold hymn-text" id="text">
+<summary class="fold-sum"><span class="fold-chev" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.5 6L8 10.5 12.5 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter"/></svg></span><h2 id="text-heading">Text</h2></summary>
+<div class="fold-body">
+<article class="stanza" id="stanza-1">
 <span class="sn" aria-label="Stanza 1">1</span>
 <p>Rise! To arms! With prayer employ you,<br>
 O Christians, lest the foe destroy you;<br>
@@ -323,8 +364,8 @@ Hail the Savior!<br>
 The strong foes yield<br>
 To Christ, our shield,<br>
 And we, the victors, hold the field.</p>
-</article>
-<article class="stanza">
+</article></article>
+<article class="stanza" id="stanza-2">
 <span class="sn" aria-label="Stanza 2">2</span>
 <p>Cast afar this world’s vain pleasure<br>
 And boldly strive for heav’nly treasure.<br>
@@ -338,8 +379,8 @@ Joy awaits you.<br>
 The race well run,<br>
 Your long war won,<br>
 Your crown shines splendid as the sun.</p>
-</article>
-<article class="stanza">
+</article></article>
+<article class="stanza" id="stanza-3">
 <span class="sn" aria-label="Stanza 3">3</span>
 <p>Wisely fight, for time is fleeting;<br>
 The hours of grace are fast retreating;<br>
@@ -353,10 +394,12 @@ Scorn and trial.<br>
 Our Savior King<br>
 His own will bring<br>
 To that great glory which we sing.</p>
-</article>
-</section>
-    <section class="scripture" aria-labelledby="scripture-heading">
-<h2 id="scripture-heading">Scripture</h2>
+</article></article>
+</div>
+</details>
+    <details class="fold scripture" id="scripture">
+<summary class="fold-sum"><span class="fold-chev" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.5 6L8 10.5 12.5 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter"/></svg></span><h2 id="scripture-heading">Scripture</h2></summary>
+<div class="fold-body">
 <article class="passage">
 <h3>Ephesians 6:10–13, 18</h3>
 <blockquote>
@@ -373,7 +416,18 @@ To that great glory which we sing.</p>
 <span class="vn">24</span>Do you not know that in a race all the runners run, but only one receives the prize? So run that you may obtain it. <span class="vn">25</span>Every athlete exercises self-control in all things. They do it to receive a perishable wreath, but we an imperishable.
 </blockquote></article>
 <p class="attr">Scripture quotations are from the ESV® Bible (The Holy Bible, English Standard Version®), © Crossway. Used by permission. All rights reserved.</p>
-</section>
+</div>
+</details>
+    <details class="fold church-year" id="church-year">
+<summary class="fold-sum"><span class="fold-chev" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.5 6L8 10.5 12.5 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter"/></svg></span><h2 id="church-year-heading">Church Year</h2></summary>
+<div class="fold-body">
+<section class="sung-on" id="dates" aria-label="Dates">
+        <ul>
+        <li><time datetime="2026-11-15">Sun, Nov 15, 2026</time> · Twenty-sixth Sunday after Trinity</li>
+        </ul>
+      </section>
+</div>
+</details>
   </div>
 <script>
 const SRC={"piano": "hymn-668-piano.mp3", "organ": "hymn-668-organ.mp3"};
@@ -444,6 +498,29 @@ setInst(start,true);setRate(1.0);
  window.addEventListener('pageshow',refresh);
  document.addEventListener('visibilitychange',function(){if(!document.hidden)refresh();});
  paint();
+})();
+/* open a fold when a link targets something inside it */
+(function(){
+ function openHash(){
+  var id=(location.hash||'').replace(/^#/,'');
+  if(!id) return;
+  var aliases={
+    text:'text','text-heading':'text',
+    scripture:'scripture','scripture-heading':'scripture',
+    'church-year':'church-year','church-year-heading':'church-year',
+    dates:'church-year','sung-on':'church-year','sung-heading':'church-year'
+  };
+  var el=document.getElementById(id);
+  var fold=aliases[id]?document.getElementById(aliases[id]):(el&&el.closest?el.closest('details.fold'):null);
+  if(fold&&fold.tagName==='DETAILS') fold.open=true;
+  var target=el||fold;
+  if(target&&target.scrollIntoView){
+    requestAnimationFrame(function(){ try{ target.scrollIntoView({block:'start',behavior:'instant'}); }catch(e){} });
+  }
+ }
+ window.addEventListener('hashchange', openHash);
+ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', openHash);
+ else openHash();
 })();
 </script>
 </body>
