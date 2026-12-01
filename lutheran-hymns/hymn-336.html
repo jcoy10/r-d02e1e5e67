@@ -280,6 +280,51 @@ button.on {
 .favbtn[aria-pressed="true"] { background: var(--red); color: #f8f1e6; }
 .favbtn[aria-pressed="true"] svg { fill: currentColor; }
 .favbtn:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+/* collapsible Text / Scripture / Church Year */
+details.fold {
+  margin: 0; padding: 0;
+  border-top: 1px solid var(--rule);
+  background: transparent;
+}
+#info + details.fold { margin-top: 1.25rem; }
+details.fold.hymn-text, details.fold.scripture, details.fold.church-year {
+  margin-top: 0; padding-top: 0;
+}
+details.fold > summary.fold-sum {
+  display: flex; align-items: center; justify-content: center; gap: 0.75rem;
+  list-style: none; cursor: pointer; user-select: none;
+  min-height: 3.1rem; padding: 0.55rem 0.85rem;
+  -webkit-tap-highlight-color: rgba(123, 30, 43, 0.12);
+}
+details.fold > summary.fold-sum::-webkit-details-marker,
+details.fold > summary.fold-sum::marker { display: none; content: ""; }
+details.fold > summary.fold-sum h2 {
+  margin: 0;
+  font-family: var(--display);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--red-deep);
+  text-align: center;
+}
+details.fold > summary.fold-sum:focus-visible {
+  outline: 2px solid var(--red);
+  outline-offset: 3px;
+  border-radius: 8px;
+}
+.fold-chev {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 0.9rem; height: 0.9rem; flex: 0 0 auto;
+  color: var(--red);
+  transform: rotate(-90deg);
+  transition: transform 0.15s ease;
+}
+.fold-chev svg { width: 100%; height: 100%; display: block; }
+details.fold[open] > summary.fold-sum .fold-chev { transform: rotate(0deg); }
+details.fold .fold-body { padding: 0.15rem 0 0.85rem; }
+details.fold.church-year .sung-on { margin: 0; }
+@media (prefers-reduced-motion: reduce) { .fold-chev { transition: none; } }
   </style>
 </head>
 <body>
@@ -294,9 +339,6 @@ button.on {
       <p class="hymn-title">Lo! He Comes with Clouds Descending</p>
       <div class="favrow"><button type="button" class="favbtn" id="favbtn" aria-pressed="false"><svg viewBox="0 0 20 28" aria-hidden="true"><path d="M3 1.5h14v24.5l-7-5.6-7 5.6z"/></svg><span id="favtxt">Add to favorites</span></button></div>
       <p class="hymn-section" style="color:#4b2a7a">Advent</p>
-      <section class="sung-on" aria-label="Dates"><ul>
-        <li><time datetime="2026-12-06">Sun, Dec 6, 2026</time> · Second Sunday in Advent (Populus Zion)</li>
-        </ul></section>
       <div class="rules" aria-hidden="true"><span></span><span></span></div>
     </header>
     <audio id="a" controls preload="auto"></audio>
@@ -304,9 +346,10 @@ button.on {
     <div class="row" id="sp"></div>
     <div class="row"><button id="lp" aria-pressed="false">Loop: off</button></div>
     <p id="info"></p>
-        <section class="hymn-text" aria-labelledby="text-heading">
-<h2 id="text-heading">Text</h2>
-<article class="stanza">
+        <details class="fold hymn-text" id="text">
+<summary class="fold-sum"><span class="fold-chev" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.5 6L8 10.5 12.5 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter"/></svg></span><h2 id="text-heading">Text</h2></summary>
+<div class="fold-body">
+<article class="stanza" id="stanza-1">
 <span class="sn" aria-label="Stanza 1">1</span>
 <p>Lo! He comes with clouds descending,<br>
 Once for ev’ry sinner slain;<br>
@@ -314,8 +357,8 @@ Thousand thousand saints attending<br>
 Swell the triumph of His train:<br>
 Alleluia, alleluia, alleluia!<br>
 Christ the Lord returns to reign.</p>
-</article>
-<article class="stanza">
+</article></article>
+<article class="stanza" id="stanza-2">
 <span class="sn" aria-label="Stanza 2">2</span>
 <p>Ev’ry eye shall now behold Him<br>
 Robed in glorious majesty;<br>
@@ -323,8 +366,8 @@ Those who set at naught and sold Him,<br>
 Pierced and nailed Him to the tree,<br>
 Deeply wailing, deeply wailing, deeply wailing,<br>
 Shall their true Messiah see.</p>
-</article>
-<article class="stanza">
+</article></article>
+<article class="stanza" id="stanza-3">
 <span class="sn" aria-label="Stanza 3">3</span>
 <p>Those dear tokens of His passion<br>
 Still His dazzling body bears,<br>
@@ -332,8 +375,8 @@ Cause of endless exultation<br>
 To His ransomed worshipers.<br>
 With what rapture, with what rapture, with what rapture<br>
 Gaze we on those glorious scars!</p>
-</article>
-<article class="stanza">
+</article></article>
+<article class="stanza" id="stanza-4">
 <span class="sn" aria-label="Stanza 4">4</span>
 <p>Yea, amen, let all adore Thee,<br>
 High on Thine eternal throne;<br>
@@ -341,10 +384,12 @@ Savior, take the pow’r and glory,<br>
 Claim the kingdom as Thine own.<br>
 Alleluia, alleluia, alleluia!<br>
 Thou shalt reign, and Thou alone!</p>
-</article>
-</section>
-    <section class="scripture" aria-labelledby="scripture-heading">
-<h2 id="scripture-heading">Scripture</h2>
+</article></article>
+</div>
+</details>
+    <details class="fold scripture" id="scripture">
+<summary class="fold-sum"><span class="fold-chev" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.5 6L8 10.5 12.5 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter"/></svg></span><h2 id="scripture-heading">Scripture</h2></summary>
+<div class="fold-body">
 <article class="passage">
 <h3>Revelation 1:7</h3>
 <blockquote>
@@ -360,7 +405,17 @@ Thou shalt reign, and Thou alone!</p>
 <blockquote>
 <span class="vn">9</span>After this I looked, and behold, a great multitude that no one could number, from every nation, from all tribes and peoples and languages, standing before the throne and before the Lamb, clothed in white robes, with palm branches in their hands, <span class="vn">10</span>and crying out with a loud voice, “Salvation belongs to our God who sits on the throne, and to the Lamb!” <span class="vn">11</span>And all the angels were standing around the throne and around the elders and the four living creatures, and they fell on their faces before the throne and worshiped God, <span class="vn">12</span>saying, “Amen! Blessing and glory and wisdom and thanksgiving and honor and power and might be to our God forever and ever! Amen.”
 </blockquote></article>
-<p class="attr">Scripture quotations are from the ESV® Bible (The Holy Bible, English Standard Version®), © Crossway. Used by permission. All rights reserved.</p></section>
+<p class="attr">Scripture quotations are from the ESV® Bible (The Holy Bible, English Standard Version®), © Crossway. Used by permission. All rights reserved.</p>
+</div>
+</details>
+    <details class="fold church-year" id="church-year">
+<summary class="fold-sum"><span class="fold-chev" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.5 6L8 10.5 12.5 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter"/></svg></span><h2 id="church-year-heading">Church Year</h2></summary>
+<div class="fold-body">
+<section class="sung-on" id="dates" aria-label="Dates"><ul>
+        <li><time datetime="2026-12-06">Sun, Dec 6, 2026</time> · Second Sunday in Advent (Populus Zion)</li>
+        </ul></section>
+</div>
+</details>
   </div>
 <script>
 const SRC={"piano": "hymn-336-piano.mp3", "organ": "hymn-336-organ.mp3"};
@@ -431,6 +486,29 @@ setInst(start,true);setRate(1.0);
  window.addEventListener('pageshow',refresh);
  document.addEventListener('visibilitychange',function(){if(!document.hidden)refresh();});
  paint();
+})();
+/* open a fold when a link targets something inside it */
+(function(){
+ function openHash(){
+  var id=(location.hash||'').replace(/^#/,'');
+  if(!id) return;
+  var aliases={
+    text:'text','text-heading':'text',
+    scripture:'scripture','scripture-heading':'scripture',
+    'church-year':'church-year','church-year-heading':'church-year',
+    dates:'church-year','sung-on':'church-year','sung-heading':'church-year'
+  };
+  var el=document.getElementById(id);
+  var fold=aliases[id]?document.getElementById(aliases[id]):(el&&el.closest?el.closest('details.fold'):null);
+  if(fold&&fold.tagName==='DETAILS') fold.open=true;
+  var target=el||fold;
+  if(target&&target.scrollIntoView){
+    requestAnimationFrame(function(){ try{ target.scrollIntoView({block:'start',behavior:'instant'}); }catch(e){} });
+  }
+ }
+ window.addEventListener('hashchange', openHash);
+ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', openHash);
+ else openHash();
 })();
 </script>
 </body>

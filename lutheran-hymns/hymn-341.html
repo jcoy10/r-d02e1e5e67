@@ -280,6 +280,51 @@ button.on {
 .favbtn[aria-pressed="true"] { background: var(--red); color: #f8f1e6; }
 .favbtn[aria-pressed="true"] svg { fill: currentColor; }
 .favbtn:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+/* collapsible Text / Scripture / Church Year */
+details.fold {
+  margin: 0; padding: 0;
+  border-top: 1px solid var(--rule);
+  background: transparent;
+}
+#info + details.fold { margin-top: 1.25rem; }
+details.fold.hymn-text, details.fold.scripture, details.fold.church-year {
+  margin-top: 0; padding-top: 0;
+}
+details.fold > summary.fold-sum {
+  display: flex; align-items: center; justify-content: center; gap: 0.75rem;
+  list-style: none; cursor: pointer; user-select: none;
+  min-height: 3.1rem; padding: 0.55rem 0.85rem;
+  -webkit-tap-highlight-color: rgba(123, 30, 43, 0.12);
+}
+details.fold > summary.fold-sum::-webkit-details-marker,
+details.fold > summary.fold-sum::marker { display: none; content: ""; }
+details.fold > summary.fold-sum h2 {
+  margin: 0;
+  font-family: var(--display);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--red-deep);
+  text-align: center;
+}
+details.fold > summary.fold-sum:focus-visible {
+  outline: 2px solid var(--red);
+  outline-offset: 3px;
+  border-radius: 8px;
+}
+.fold-chev {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 0.9rem; height: 0.9rem; flex: 0 0 auto;
+  color: var(--red);
+  transform: rotate(-90deg);
+  transition: transform 0.15s ease;
+}
+.fold-chev svg { width: 100%; height: 100%; display: block; }
+details.fold[open] > summary.fold-sum .fold-chev { transform: rotate(0deg); }
+details.fold .fold-body { padding: 0.15rem 0 0.85rem; }
+details.fold.church-year .sung-on { margin: 0; }
+@media (prefers-reduced-motion: reduce) { .fold-chev { transition: none; } }
   </style>
 </head>
 <body>
@@ -294,9 +339,6 @@ button.on {
       <p class="hymn-title">Lift Up Your Heads, Ye Mighty Gates</p>
       <div class="favrow"><button type="button" class="favbtn" id="favbtn" aria-pressed="false"><svg viewBox="0 0 20 28" aria-hidden="true"><path d="M3 1.5h14v24.5l-7-5.6-7 5.6z"/></svg><span id="favtxt">Add to favorites</span></button></div>
       <p class="hymn-section" style="color:#4b2a7a">Advent</p>
-      <section class="sung-on" aria-label="Dates"><ul>
-        <li><time datetime="2026-11-29">Sun, Nov 29, 2026</time> · First Sunday in Advent (Ad Te Levavi)</li>
-        </ul></section>
       <div class="rules" aria-hidden="true"><span></span><span></span></div>
     </header>
     <audio id="a" controls preload="auto"></audio>
@@ -304,9 +346,10 @@ button.on {
     <div class="row" id="sp"></div>
     <div class="row"><button id="lp" aria-pressed="false">Loop: off</button></div>
     <p id="info"></p>
-    <section class="hymn-text" aria-labelledby="text-heading">
-<h2 id="text-heading">Text</h2>
-<article class="stanza">
+    <details class="fold hymn-text" id="text">
+<summary class="fold-sum"><span class="fold-chev" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.5 6L8 10.5 12.5 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter"/></svg></span><h2 id="text-heading">Text</h2></summary>
+<div class="fold-body">
+<article class="stanza" id="stanza-1">
 <span class="sn" aria-label="Stanza 1">1</span>
 <p>Lift up your heads, ye mighty gates!<br>
 Behold, the King of glory waits.<br>
@@ -316,8 +359,8 @@ Life and salvation He doth bring;<br>
 Therefore rejoice and gladly sing.<br>
 To God the Father raise<br>
 Your joyful songs of praise.</p>
-</article>
-<article class="stanza">
+</article></article>
+<article class="stanza" id="stanza-2">
 <span class="sn" aria-label="Stanza 2">2</span>
 <p>A righteous Helper comes to thee;<br>
 His chariot is humility,<br>
@@ -327,8 +370,8 @@ The end of all our woe He brings;<br>
 Therefore the earth is glad and sings.<br>
 To Christ the Savior raise<br>
 Your grateful hymns of praise.</p>
-</article>
-<article class="stanza">
+</article></article>
+<article class="stanza" id="stanza-3">
 <span class="sn" aria-label="Stanza 3">3</span>
 <p>How blest the land, the city blest,<br>
 Where Christ the ruler is confessed!<br>
@@ -338,8 +381,8 @@ The cloudless sun of joy is He<br>
 Who comes to set His people free.<br>
 To God the Spirit raise<br>
 Your happy shouts of praise.</p>
-</article>
-<article class="stanza">
+</article></article>
+<article class="stanza" id="stanza-4">
 <span class="sn" aria-label="Stanza 4">4</span>
 <p>Fling wide the portals of your heart;<br>
 Make it a temple set apart<br>
@@ -349,8 +392,8 @@ So shall your Sov’reign enter in<br>
 And new and nobler life begin.<br>
 To God alone be praise<br>
 For word and deed and grace!</p>
-</article>
-<article class="stanza">
+</article></article>
+<article class="stanza" id="stanza-5">
 <span class="sn" aria-label="Stanza 5">5</span>
 <p>Redeemer, come and open wide<br>
 My heart to Thee; here, Lord, abide!<br>
@@ -360,10 +403,12 @@ Thy Holy Spirit guide us on<br>
 Until our glorious goal is won.<br>
 Eternal praise and fame<br>
 We offer to Thy name.</p>
-</article>
-</section>
-    <section class="scripture" aria-labelledby="scripture-heading">
-<h2 id="scripture-heading">Scripture</h2>
+</article></article>
+</div>
+</details>
+    <details class="fold scripture" id="scripture">
+<summary class="fold-sum"><span class="fold-chev" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.5 6L8 10.5 12.5 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter"/></svg></span><h2 id="scripture-heading">Scripture</h2></summary>
+<div class="fold-body">
 <article class="passage">
 <h3>Psalm 24:7–10</h3><blockquote>
 <span class="vn">7</span>Lift up your heads, O gates! And be lifted up, O ancient doors, that the King of glory may come in. <span class="vn">8</span>Who is this King of glory? The <span class="lord">Lord</span>, strong and mighty, the <span class="lord">Lord</span>, mighty in battle! <span class="vn">9</span>Lift up your heads, O gates! And lift them up, O ancient doors, that the King of glory may come in. <span class="vn">10</span>Who is this King of glory? The <span class="lord">Lord</span> of hosts, he is the King of glory! Selah
@@ -372,7 +417,17 @@ We offer to Thy name.</p>
 <h3>Isaiah 60:4–5</h3><blockquote>
 <span class="vn">4</span>Lift up your eyes all around, and see; they all gather together, they come to you; your sons shall come from afar, and your daughters shall be carried on the hip. <span class="vn">5</span>Then you shall see and be radiant; your heart shall thrill and exult, because the abundance of the sea shall be turned to you, the wealth of the nations shall come to you.
 </blockquote></article>
-<p class="attr">Scripture quotations are from the ESV® Bible (The Holy Bible, English Standard Version®), © Crossway. Used by permission. All rights reserved.</p></section>
+<p class="attr">Scripture quotations are from the ESV® Bible (The Holy Bible, English Standard Version®), © Crossway. Used by permission. All rights reserved.</p>
+</div>
+</details>
+    <details class="fold church-year" id="church-year">
+<summary class="fold-sum"><span class="fold-chev" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.5 6L8 10.5 12.5 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter"/></svg></span><h2 id="church-year-heading">Church Year</h2></summary>
+<div class="fold-body">
+<section class="sung-on" id="dates" aria-label="Dates"><ul>
+        <li><time datetime="2026-11-29">Sun, Nov 29, 2026</time> · First Sunday in Advent (Ad Te Levavi)</li>
+        </ul></section>
+</div>
+</details>
   </div>
 <script>
 const SRC={"piano": "hymn-341-piano.mp3", "organ": "hymn-341-organ.mp3"};
@@ -443,6 +498,29 @@ setInst(start,true);setRate(1.0);
  window.addEventListener('pageshow',refresh);
  document.addEventListener('visibilitychange',function(){if(!document.hidden)refresh();});
  paint();
+})();
+/* open a fold when a link targets something inside it */
+(function(){
+ function openHash(){
+  var id=(location.hash||'').replace(/^#/,'');
+  if(!id) return;
+  var aliases={
+    text:'text','text-heading':'text',
+    scripture:'scripture','scripture-heading':'scripture',
+    'church-year':'church-year','church-year-heading':'church-year',
+    dates:'church-year','sung-on':'church-year','sung-heading':'church-year'
+  };
+  var el=document.getElementById(id);
+  var fold=aliases[id]?document.getElementById(aliases[id]):(el&&el.closest?el.closest('details.fold'):null);
+  if(fold&&fold.tagName==='DETAILS') fold.open=true;
+  var target=el||fold;
+  if(target&&target.scrollIntoView){
+    requestAnimationFrame(function(){ try{ target.scrollIntoView({block:'start',behavior:'instant'}); }catch(e){} });
+  }
+ }
+ window.addEventListener('hashchange', openHash);
+ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', openHash);
+ else openHash();
 })();
 </script>
 </body>
