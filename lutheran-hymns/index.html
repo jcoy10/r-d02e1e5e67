@@ -42,34 +42,34 @@
       The page sorts by hymn number. Search matches number, title, section, dates (many formats), and church days.
     */
     const HYMNS = [
-      { number: 331, title: "The Advent of Our King", instruments: [{ name: "Piano · Organ", file: "hymn-331.html" }], loop: { piano: 6.099, organ: 6.100, brass: 6.1 }, section: "Advent", sungOn: [{date:"2026-11-29", name:"First Sunday in Advent (Ad Te Levavi)"}]},
-      { number: 332, title: "Savior of the Nations, Come", instruments: [{ name: "Piano · Organ", file: "hymn-332.html" }], loop: { piano: 6.399, organ: 6.400, brass: 6.4 }, section: "Advent", sungOn: [{date:"2026-11-29", name:"First Sunday in Advent (Ad Te Levavi)"}]},
-      { number: 333, title: "Once He Came in Blessing", instruments: [{ name: "Piano · Organ", file: "hymn-333.html" }], loop: { piano: 9.399, organ: 9.400, brass: 9.4 }, section: "Advent", sungOn: [{date:"2026-12-06", name:"Second Sunday in Advent (Populus Zion)"}]},
-      { number: 334, title: "O Lord, How Shall I Meet You", instruments: [{ name: "Piano · Organ", file: "hymn-334.html" }], loop: { piano: 6.699, organ: 6.700, brass: 6.7 }, section: "Advent", sungOn: [{date:"2026-11-29", name:"First Sunday in Advent (Ad Te Levavi)"}]},
-      { number: 336, title: "Lo! He Comes with Clouds Descending", instruments: [{ name: "Piano · Organ", file: "hymn-336.html" }], loop: { piano: 11.799, organ: 11.800, brass: 11.8 }, section: "Advent", sungOn: [{date:"2026-12-06", name:"Second Sunday in Advent (Populus Zion)"}]},
-      { number: 341, title: "Lift Up Your Heads, Ye Mighty Gates", instruments: [{ name: "Piano · Organ", file: "hymn-341.html" }], loop: { piano: 6.399, organ: 6.400, brass: 6.4 }, section: "Advent", sungOn: [{date:"2026-11-29", name:"First Sunday in Advent (Ad Te Levavi)"}]},
-      { number: 351, title: "Creator of the Stars of Night", instruments: [{ name: "Piano · Organ", file: "hymn-351.html" }], loop: { piano: 3.999, organ: 4.000, brass: 4.0 }, section: "Advent", sungOn: [{date:"2026-12-06", name:"Second Sunday in Advent (Populus Zion)"}]},
-      { number: 355, title: "O Savior, Rend the Heavens Wide", instruments: [{ name: "Piano · Organ", file: "hymn-355.html" }], loop: { piano: 8.198, organ: 8.200, brass: 8.2 }, section: "Advent", sungOn: [{date:"2026-12-06", name:"Second Sunday in Advent (Populus Zion)"}]},
-      { number: 508, title: "The Day Is Surely Drawing Near", instruments: [{ name: "Piano · Organ", file: "hymn-508.html" }], loop: { piano: 7.599, organ: 7.600, brass: 7.6 }, section: "End Times", sungOn: [{date:"2026-11-15", name:"Twenty-sixth Sunday after Trinity"}]},
-      { number: 513, title: "The Clouds of Judgment Gather", instruments: [{ name: "Piano · Organ", file: "hymn-513.html" }], loop: { piano: 7.299, organ: 7.300, brass: 7.3 }, section: "End Times", sungOn: [{date:"2026-12-06", name:"Second Sunday in Advent (Populus Zion)"}]},
-      { number: 515, title: "Rejoice, Rejoice, Believers", instruments: [{ name: "Piano · Organ", file: "hymn-515.html" }], loop: { piano: 11.499, organ: 11.500, brass: 11.5 }, section: "End Times", sungOn: [{date:"2026-11-22", name:"Last Sunday of the Church Year"}]},
-      { number: 516, title: "Wake, Awake, for Night Is Flying", instruments: [{ name: "Piano · Organ", file: "hymn-516.html" }], loop: { piano: 9.999, organ: 10.000, brass: 10.0 }, section: "End Times", sungOn: [{date:"2026-11-22", name:"Last Sunday of the Church Year"}]},
-      { number: 559, title: "Oh, How Great Is Your Compassion", instruments: [{ name: "Piano · Organ", file: "hymn-559.html" }], loop: { piano: 6.399, organ: 6.400, brass: 6.4 }, section: "Justification", sungOn: [{date:"2026-11-15", name:"Twenty-sixth Sunday after Trinity"}]},
-      { number: 621, title: "Let All Mortal Flesh Keep Silence", instruments: [{ name: "Piano · Organ", file: "hymn-621.html" }], loop: { piano: 9.399, organ: 9.400, brass: 9.4 }, section: "The Lord's Supper", sungOn: [{date:"2026-11-29", name:"First Sunday in Advent (Ad Te Levavi)"}]},
-      { number: 625, title: "Lord Jesus Christ, Life-Giving Bread", instruments: [{ name: "Piano · Organ", file: "hymn-625.html" }], loop: { piano: 11.199, organ: 11.200, brass: 11.2 }, section: "The Lord's Supper", sungOn: [{date:"2026-09-14", name:"Holy Cross"}, {date:"2026-09-20", name:"Sixteenth Sunday after Trinity"}, {date:"2026-09-27", name:"Seventeenth Sunday after Trinity"}]},
-      { number: 627, title: "Jesus Christ, Our Blessed Savior", instruments: [{ name: "Piano · Organ", file: "hymn-627.html" }], loop: { piano: 9.399, organ: 9.400, brass: 9.4 }, section: "The Lord's Supper", sungOn: [{date:"2026-11-15", name:"Twenty-sixth Sunday after Trinity"}, {date:"2026-11-25", name:"Thanksgiving Day"}, {date:"2026-11-29", name:"First Sunday in Advent (Ad Te Levavi)"}, {date:"2026-12-06", name:"Second Sunday in Advent (Populus Zion)"}]},
-      { number: 628, title: "Your Table I Approach", instruments: [{ name: "Piano · Organ", file: "hymn-628.html" }], loop: { piano: 6.699, organ: 6.700, brass: 6.7 }, section: "The Lord's Supper", sungOn: [{date:"2026-09-20", name:"Sixteenth Sunday after Trinity"}]},
-      { number: 636, title: "Soul, Adorn Yourself with Gladness", instruments: [{ name: "Piano · Organ", file: "hymn-636.html" }], loop: { piano: 11.199, organ: 11.200, brass: 11.2 }, section: "The Lord's Supper", sungOn: [{date:"2026-10-18", name:"Twentieth Sunday after Trinity"}, {date:"2026-11-22", name:"Last Sunday of the Church Year"}]},
-      { number: 663, title: "Rise, My Soul, to Watch and Pray", instruments: [{ name: "Piano · Organ", file: "hymn-663.html" }], loop: { piano: 6.399, organ: 6.400, brass: 6.4 }, section: "The Church Militant", sungOn: [{date:"2026-11-22", name:"Last Sunday of the Church Year"}]},
-      { number: 666, title: "O Little Flock, Fear Not the Foe", instruments: [{ name: "Piano · Organ", file: "hymn-666.html" }], loop: { piano: 8.499, organ: 8.500, brass: 8.5 }, section: "The Church Militant", sungOn: [{date:"2026-09-29", name:"St. Michael and All Angels"}, {date:"2026-11-08", name:"Twenty-fifth Sunday after Trinity"}, {date:"2026-11-15", name:"Twenty-sixth Sunday after Trinity"}, {date:"2026-11-22", name:"Last Sunday of the Church Year"}]},
-      { number: 668, title: "Rise! To Arms! With Prayer Employ You", instruments: [{ name: "Piano · Organ", file: "hymn-668.html" }], loop: { piano: 9.999, organ: 10.000, brass: 10.0 }, section: "The Church Militant", sungOn: [{date:"2026-11-15", name:"Twenty-sixth Sunday after Trinity"}]},
-      { number: 708, title: "Lord, Thee I Love with All My Heart", instruments: [{ name: "Piano · Organ", file: "hymn-708.html" }], loop: { piano: 9.999, organ: 10.000, brass: 10.0 }, section: "Trust", sungOn: [{date:"2026-10-11", name:"Nineteenth Sunday after Trinity"}]},
-      { number: 758, title: "The Will of God Is Always Best", instruments: [{ name: "Piano · Organ", file: "hymn-758.html" }], loop: { piano: 6.099, organ: 6.100, brass: 6.1 }, section: "Hope and Comfort", sungOn: [{date:"2026-09-20", name:"Sixteenth Sunday after Trinity"}]},
-      { number: 887, title: "Now the Light Has Gone Away", instruments: [{ name: "Piano · Organ", file: "hymn-887.html" }], loop: { piano: 8.799, organ: 8.800, brass: 8.8 }, section: "Evening", sungOn: [{date:"2026-11-25", name:"Thanksgiving Day"}]},
-      { number: 895, title: "Now Thank We All Our God", instruments: [{ name: "Piano · Organ", file: "hymn-895.html" }], loop: { piano: 11.799, organ: 11.800, brass: 11.8 }, section: "Harvest and Thanksgiving", sungOn: [{date:"2026-11-25", name:"Thanksgiving Day"}]},
-      { number: 905, title: "Come, Thou Almighty King", instruments: [{ name: "Piano · Organ", file: "hymn-905.html" }], loop: { piano: 9.098, organ: 9.100, brass: 9.1 }, section: "Beginning of Service", sungOn: [{date:"2026-11-15", name:"Twenty-sixth Sunday after Trinity"}]},
-      { number: 940, title: "Holy God, We Praise Thy Name", instruments: [{ name: "Piano · Organ", file: "hymn-940.html" }], loop: { piano: 12.699, organ: 12.700, brass: 12.7 }, section: "Biblical Canticles", sungOn: [{date:"2026-11-25", name:"Thanksgiving Day"}]},
-      { number: 947, title: "All Glory Be to God on High", instruments: [{ name: "Piano · Organ", file: "hymn-947.html" }], loop: { piano: 8.798, organ: 8.800, brass: 8.8 }, section: "Biblical Canticles", sungOn: [{date:"2026-11-25", name:"Thanksgiving Day"}]},
+      { number: 331, title: "The Advent of Our King", instruments: [{ name: "Piano · Organ", file: "hymn-331.html" }], loop: { piano: 6.099, organ: 6.100, brass: 6.1, strings: 6.1, guitar: 6.1 }, section: "Advent", sungOn: [{date:"2026-11-29", name:"First Sunday in Advent (Ad Te Levavi)"}]},
+      { number: 332, title: "Savior of the Nations, Come", instruments: [{ name: "Piano · Organ", file: "hymn-332.html" }], loop: { piano: 6.399, organ: 6.400, brass: 6.4, strings: 6.4, guitar: 6.4 }, section: "Advent", sungOn: [{date:"2026-11-29", name:"First Sunday in Advent (Ad Te Levavi)"}]},
+      { number: 333, title: "Once He Came in Blessing", instruments: [{ name: "Piano · Organ", file: "hymn-333.html" }], loop: { piano: 9.399, organ: 9.400, brass: 9.4, strings: 9.4, guitar: 9.4 }, section: "Advent", sungOn: [{date:"2026-12-06", name:"Second Sunday in Advent (Populus Zion)"}]},
+      { number: 334, title: "O Lord, How Shall I Meet You", instruments: [{ name: "Piano · Organ", file: "hymn-334.html" }], loop: { piano: 6.699, organ: 6.700, brass: 6.7, strings: 6.7, guitar: 6.7 }, section: "Advent", sungOn: [{date:"2026-11-29", name:"First Sunday in Advent (Ad Te Levavi)"}]},
+      { number: 336, title: "Lo! He Comes with Clouds Descending", instruments: [{ name: "Piano · Organ", file: "hymn-336.html" }], loop: { piano: 11.799, organ: 11.800, brass: 11.8, strings: 11.8, guitar: 11.8 }, section: "Advent", sungOn: [{date:"2026-12-06", name:"Second Sunday in Advent (Populus Zion)"}]},
+      { number: 341, title: "Lift Up Your Heads, Ye Mighty Gates", instruments: [{ name: "Piano · Organ", file: "hymn-341.html" }], loop: { piano: 6.399, organ: 6.400, brass: 6.4, strings: 6.4, guitar: 6.4 }, section: "Advent", sungOn: [{date:"2026-11-29", name:"First Sunday in Advent (Ad Te Levavi)"}]},
+      { number: 351, title: "Creator of the Stars of Night", instruments: [{ name: "Piano · Organ", file: "hymn-351.html" }], loop: { piano: 3.999, organ: 4.000, brass: 4.0, strings: 4.0, guitar: 4.0 }, section: "Advent", sungOn: [{date:"2026-12-06", name:"Second Sunday in Advent (Populus Zion)"}]},
+      { number: 355, title: "O Savior, Rend the Heavens Wide", instruments: [{ name: "Piano · Organ", file: "hymn-355.html" }], loop: { piano: 8.198, organ: 8.200, brass: 8.2, strings: 8.2, guitar: 8.2 }, section: "Advent", sungOn: [{date:"2026-12-06", name:"Second Sunday in Advent (Populus Zion)"}]},
+      { number: 508, title: "The Day Is Surely Drawing Near", instruments: [{ name: "Piano · Organ", file: "hymn-508.html" }], loop: { piano: 7.599, organ: 7.600, brass: 7.6, strings: 7.6, guitar: 7.6 }, section: "End Times", sungOn: [{date:"2026-11-15", name:"Twenty-sixth Sunday after Trinity"}]},
+      { number: 513, title: "The Clouds of Judgment Gather", instruments: [{ name: "Piano · Organ", file: "hymn-513.html" }], loop: { piano: 7.299, organ: 7.300, brass: 7.3, strings: 7.3, guitar: 7.3 }, section: "End Times", sungOn: [{date:"2026-12-06", name:"Second Sunday in Advent (Populus Zion)"}]},
+      { number: 515, title: "Rejoice, Rejoice, Believers", instruments: [{ name: "Piano · Organ", file: "hymn-515.html" }], loop: { piano: 11.499, organ: 11.500, brass: 11.5, strings: 11.5, guitar: 11.5 }, section: "End Times", sungOn: [{date:"2026-11-22", name:"Last Sunday of the Church Year"}]},
+      { number: 516, title: "Wake, Awake, for Night Is Flying", instruments: [{ name: "Piano · Organ", file: "hymn-516.html" }], loop: { piano: 9.999, organ: 10.000, brass: 10.0, strings: 10.0, guitar: 10.0 }, section: "End Times", sungOn: [{date:"2026-11-22", name:"Last Sunday of the Church Year"}]},
+      { number: 559, title: "Oh, How Great Is Your Compassion", instruments: [{ name: "Piano · Organ", file: "hymn-559.html" }], loop: { piano: 6.399, organ: 6.400, brass: 6.4, strings: 6.4, guitar: 6.4 }, section: "Justification", sungOn: [{date:"2026-11-15", name:"Twenty-sixth Sunday after Trinity"}]},
+      { number: 621, title: "Let All Mortal Flesh Keep Silence", instruments: [{ name: "Piano · Organ", file: "hymn-621.html" }], loop: { piano: 9.399, organ: 9.400, brass: 9.4, strings: 9.4, guitar: 9.4 }, section: "The Lord's Supper", sungOn: [{date:"2026-11-29", name:"First Sunday in Advent (Ad Te Levavi)"}]},
+      { number: 625, title: "Lord Jesus Christ, Life-Giving Bread", instruments: [{ name: "Piano · Organ", file: "hymn-625.html" }], loop: { piano: 11.199, organ: 11.200, brass: 11.2, strings: 11.2, guitar: 11.2 }, section: "The Lord's Supper", sungOn: [{date:"2026-09-14", name:"Holy Cross"}, {date:"2026-09-20", name:"Sixteenth Sunday after Trinity"}, {date:"2026-09-27", name:"Seventeenth Sunday after Trinity"}]},
+      { number: 627, title: "Jesus Christ, Our Blessed Savior", instruments: [{ name: "Piano · Organ", file: "hymn-627.html" }], loop: { piano: 9.399, organ: 9.400, brass: 9.4, strings: 9.4, guitar: 9.4 }, section: "The Lord's Supper", sungOn: [{date:"2026-11-15", name:"Twenty-sixth Sunday after Trinity"}, {date:"2026-11-25", name:"Thanksgiving Day"}, {date:"2026-11-29", name:"First Sunday in Advent (Ad Te Levavi)"}, {date:"2026-12-06", name:"Second Sunday in Advent (Populus Zion)"}]},
+      { number: 628, title: "Your Table I Approach", instruments: [{ name: "Piano · Organ", file: "hymn-628.html" }], loop: { piano: 6.699, organ: 6.700, brass: 6.7, strings: 6.7, guitar: 6.7 }, section: "The Lord's Supper", sungOn: [{date:"2026-09-20", name:"Sixteenth Sunday after Trinity"}]},
+      { number: 636, title: "Soul, Adorn Yourself with Gladness", instruments: [{ name: "Piano · Organ", file: "hymn-636.html" }], loop: { piano: 11.199, organ: 11.200, brass: 11.2, strings: 11.2, guitar: 11.2 }, section: "The Lord's Supper", sungOn: [{date:"2026-10-18", name:"Twentieth Sunday after Trinity"}, {date:"2026-11-22", name:"Last Sunday of the Church Year"}]},
+      { number: 663, title: "Rise, My Soul, to Watch and Pray", instruments: [{ name: "Piano · Organ", file: "hymn-663.html" }], loop: { piano: 6.399, organ: 6.400, brass: 6.4, strings: 6.4, guitar: 6.4 }, section: "The Church Militant", sungOn: [{date:"2026-11-22", name:"Last Sunday of the Church Year"}]},
+      { number: 666, title: "O Little Flock, Fear Not the Foe", instruments: [{ name: "Piano · Organ", file: "hymn-666.html" }], loop: { piano: 8.499, organ: 8.500, brass: 8.5, strings: 8.5, guitar: 8.5 }, section: "The Church Militant", sungOn: [{date:"2026-09-29", name:"St. Michael and All Angels"}, {date:"2026-11-08", name:"Twenty-fifth Sunday after Trinity"}, {date:"2026-11-15", name:"Twenty-sixth Sunday after Trinity"}, {date:"2026-11-22", name:"Last Sunday of the Church Year"}]},
+      { number: 668, title: "Rise! To Arms! With Prayer Employ You", instruments: [{ name: "Piano · Organ", file: "hymn-668.html" }], loop: { piano: 9.999, organ: 10.000, brass: 10.0, strings: 10.0, guitar: 10.0 }, section: "The Church Militant", sungOn: [{date:"2026-11-15", name:"Twenty-sixth Sunday after Trinity"}]},
+      { number: 708, title: "Lord, Thee I Love with All My Heart", instruments: [{ name: "Piano · Organ", file: "hymn-708.html" }], loop: { piano: 9.999, organ: 10.000, brass: 10.0, strings: 10.0, guitar: 10.0 }, section: "Trust", sungOn: [{date:"2026-10-11", name:"Nineteenth Sunday after Trinity"}]},
+      { number: 758, title: "The Will of God Is Always Best", instruments: [{ name: "Piano · Organ", file: "hymn-758.html" }], loop: { piano: 6.099, organ: 6.100, brass: 6.1, strings: 6.1, guitar: 6.1 }, section: "Hope and Comfort", sungOn: [{date:"2026-09-20", name:"Sixteenth Sunday after Trinity"}]},
+      { number: 887, title: "Now the Light Has Gone Away", instruments: [{ name: "Piano · Organ", file: "hymn-887.html" }], loop: { piano: 8.799, organ: 8.800, brass: 8.8, strings: 8.8, guitar: 8.8 }, section: "Evening", sungOn: [{date:"2026-11-25", name:"Thanksgiving Day"}]},
+      { number: 895, title: "Now Thank We All Our God", instruments: [{ name: "Piano · Organ", file: "hymn-895.html" }], loop: { piano: 11.799, organ: 11.800, brass: 11.8, strings: 11.8, guitar: 11.8 }, section: "Harvest and Thanksgiving", sungOn: [{date:"2026-11-25", name:"Thanksgiving Day"}]},
+      { number: 905, title: "Come, Thou Almighty King", instruments: [{ name: "Piano · Organ", file: "hymn-905.html" }], loop: { piano: 9.098, organ: 9.100, brass: 9.1, strings: 9.1, guitar: 9.1 }, section: "Beginning of Service", sungOn: [{date:"2026-11-15", name:"Twenty-sixth Sunday after Trinity"}]},
+      { number: 940, title: "Holy God, We Praise Thy Name", instruments: [{ name: "Piano · Organ", file: "hymn-940.html" }], loop: { piano: 12.699, organ: 12.700, brass: 12.7, strings: 12.7, guitar: 12.7 }, section: "Biblical Canticles", sungOn: [{date:"2026-11-25", name:"Thanksgiving Day"}]},
+      { number: 947, title: "All Glory Be to God on High", instruments: [{ name: "Piano · Organ", file: "hymn-947.html" }], loop: { piano: 8.798, organ: 8.800, brass: 8.8, strings: 8.8, guitar: 8.8 }, section: "Biblical Canticles", sungOn: [{date:"2026-11-25", name:"Thanksgiving Day"}]},
     ];
   </script>
   <style>
@@ -593,7 +593,8 @@
     .lbtn:disabled { opacity: 0.4; cursor: default; }
     .lbtn:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
     .lbtn.go-all { border-width: 2px; }
-    .seg { display: inline-flex; }
+    .seg { display: inline-flex; flex-wrap: wrap; }
+    .pa-hint { flex-basis: 100%; margin: 0; font-size: 0.82rem; opacity: 0.75; }
     .seg .lbtn { border-radius: 0; margin-left: -1px; }
     .seg .lbtn:first-child { border-radius: 999px 0 0 999px; margin-left: 0; }
     .seg .lbtn:last-child { border-radius: 0 999px 999px 0; }
@@ -666,12 +667,16 @@
     </form>
     <div id="listen" class="listen" role="group" aria-label="Play all">
       <button type="button" id="playall" class="lbtn go-all">&#9654; Play All</button>
-      <span class="seg" role="group" aria-label="Instrument for Play All">
+      <span class="seg" role="group" aria-label="Instruments for Play All">
         <button type="button" class="lbtn" id="pa-piano" data-i="piano" aria-pressed="true">Piano</button>
         <button type="button" class="lbtn" id="pa-organ" data-i="organ" aria-pressed="false">Organ</button>
         <button type="button" class="lbtn" id="pa-brass" data-i="brass" aria-pressed="false">Brass</button>
+        <button type="button" class="lbtn" id="pa-strings" data-i="strings" aria-pressed="false">Strings</button>
+        <button type="button" class="lbtn" id="pa-guitar" data-i="guitar" aria-pressed="false">Guitar</button>
       </span>
+      <button type="button" id="pa-mix" class="lbtn" aria-pressed="false" title="Mix: tap several instruments to take turns">Mix</button>
       <button type="button" id="pa-shuffle" class="lbtn" aria-pressed="false">Shuffle</button>
+      <p id="pa-hint" class="pa-hint" hidden>Mix: tap instruments to add or remove them.</p>
     </div>
     <div id="np" class="np" hidden>
       <p id="np-line" class="np-line" aria-live="polite"></p>
@@ -1141,7 +1146,9 @@
       // screen off. The 3 s between hymns is real (silent) audio from the same
       // element, so the audio session never ends between tracks.
       var INST_KEY = "lutheran-hymns-inst";           // shared with the hymn pages (piano | organ only)
-      var PA_INST_KEY = "lutheran-hymns-playall-inst"; // Play All's own choice (piano | organ | brass)
+      var PA_INST_KEY = "lutheran-hymns-playall-inst"; // Play All's chosen instrument(s), comma-separated, button order
+      var PA_MIX_KEY = "lutheran-hymns-playall-mix";   // "1" = several instruments may be chosen
+      var PA_ORDER = ["piano", "organ", "brass", "strings", "guitar"];
       var PA_GAP_SEC = 3;
       var pa = document.getElementById("pa");
       var paBtn = document.getElementById("playall");
@@ -1151,16 +1158,22 @@
       var paPause = document.getElementById("pa-pause");
       var paShuffleBtn = document.getElementById("pa-shuffle");
       var shown = [];                 // hymns in the order the list shows them
-      var paInst = "piano";
+      var paSet = ["piano"];          // chosen instruments, always in button order, never empty
+      var paMix = false;
+      function cleanSet(a) { return PA_ORDER.filter(function (i) { return a.indexOf(i) >= 0; }); }
       try {
-        var savedInst = window.localStorage.getItem(PA_INST_KEY) || window.localStorage.getItem(INST_KEY);
-        if (savedInst === "piano" || savedInst === "organ" || savedInst === "brass") paInst = savedInst;
+        var savedInst = window.localStorage.getItem(PA_INST_KEY) || window.localStorage.getItem(INST_KEY) || "";
+        var savedSet = cleanSet(savedInst.split(","));   // an old single value ("brass") is a set of one
+        if (savedSet.length) paSet = savedSet;
+        paMix = window.localStorage.getItem(PA_MIX_KEY) === "1" && paSet.length >= 1;
+        if (!paMix) paSet = paSet.slice(0, 1);
       } catch (e) { /* default */ }
       var paShuffle = false;
       var pq = null;                  // { items: [hymn], order: [index], pos: n }
       var paState = "idle";           // idle | track | gap
       var paSeek = null;              // seconds to land on once the track's metadata is in
       var paCur = null;               // hymn now playing
+      var paCurIns = null;            // the track (instrument) it is playing on
       var paErrTimer = null;
 
       function silenceUrl() {
@@ -1177,9 +1190,21 @@
 
       function mp3Of(h, inst) { return h.instruments[0].file.replace(/\.html$/, "-" + inst + ".mp3"); }
       function loopOf(h, inst) { return h.loop && h.loop[inst] > 0 ? h.loop[inst] : 0; }
-      // a hymn with no brass track yet plays its organ track when Brass is chosen
-      function instOf(h, inst) { return inst === "brass" && !loopOf(h, "brass") ? "organ" : inst; }
-      var INST_NAME = { piano: "Piano", organ: "Organ", brass: "Brass" };
+      // a hymn with no brass / strings / guitar track yet plays its organ track instead
+      function instOf(h, inst) { return inst !== "piano" && inst !== "organ" && !loopOf(h, inst) ? "organ" : inst; }
+      var INST_NAME = { piano: "Piano", organ: "Organ", brass: "Brass", strings: "Strings", guitar: "Guitar" };
+      // which chosen instrument the hymn at queue position p uses
+      function chosenAt(p) {
+        if (paSet.length === 1) return paSet[0];
+        if (!pq) return paSet[0];
+        var c = pq.ins[p];
+        if (c && paSet.indexOf(c) >= 0) return c;
+        c = paShuffle ? paSet[Math.floor(Math.random() * paSet.length)] : paSet[p % paSet.length];
+        pq.ins[p] = c;
+        return c;
+      }
+      function forgetLater() { if (pq) Object.keys(pq.ins).forEach(function (k) { if (+k > pq.pos) delete pq.ins[k]; }); }
+      function paCurInst() { return paCurIns || instOf(paCur, paSet[0]); }
 
       // Hymns added without a loop entry: read it from the hymn's own page in the background.
       HYMNS.forEach(function (h) {
@@ -1192,7 +1217,7 @@
 
       function paInfo(h) {
         var n = pq ? pq.pos + 1 : 1, tot = pq ? pq.order.length : 1;
-        return h.title + " \u00B7 " + INST_NAME[instOf(h, paInst)] + " \u00B7 " + n + " of " + tot + (paShuffle ? " \u00B7 shuffled" : "");
+        return h.title + " \u00B7 " + INST_NAME[paCurInst()] + " \u00B7 " + n + " of " + tot + (paShuffle ? " \u00B7 shuffled" : "");
       }
 
       function setMeta(h) {
@@ -1217,9 +1242,9 @@
 
       function paRefreshBtn() {
         paBtn.disabled = !shown.length;
-        document.getElementById("pa-piano").setAttribute("aria-pressed", paInst === "piano" ? "true" : "false");
-        document.getElementById("pa-organ").setAttribute("aria-pressed", paInst === "organ" ? "true" : "false");
-        document.getElementById("pa-brass").setAttribute("aria-pressed", paInst === "brass" ? "true" : "false");
+        PA_ORDER.forEach(function (i) { document.getElementById("pa-" + i).setAttribute("aria-pressed", paSet.indexOf(i) >= 0 ? "true" : "false"); });
+        document.getElementById("pa-mix").setAttribute("aria-pressed", paMix ? "true" : "false");
+        document.getElementById("pa-hint").hidden = !paMix;
         paShuffleBtn.setAttribute("aria-pressed", paShuffle ? "true" : "false");
       }
 
@@ -1239,8 +1264,9 @@
         pq.pos = p;
         paCur = pq.items[pq.order[p]];
         paState = "track";
-        var ins = instOf(paCur, paInst);
+        var ins = instOf(paCur, chosenAt(p));
         var loop = loopOf(paCur, ins);
+        paCurIns = ins;
         paSeek = loop;
         pa.src = mp3Of(paCur, ins) + (loop ? "#t=" + loop : "");
         pa.playbackRate = 1;
@@ -1280,7 +1306,7 @@
         var items = shown.slice();
         var order = items.map(function (_, i) { return i; });
         if (paShuffle) order = shuffled(order);
-        pq = { items: items, order: order, pos: 0 };
+        pq = { items: items, order: order, pos: 0, ins: {} };
         playAt(0);
       }
 
@@ -1313,26 +1339,64 @@
       document.getElementById("pa-prev").addEventListener("click", paPrev);
       document.getElementById("pa-stop").addEventListener("click", paStop);
       paPause.addEventListener("click", paToggle);
-      [["pa-piano", "piano"], ["pa-organ", "organ"], ["pa-brass", "brass"]].forEach(function (pair) {
-        document.getElementById(pair[0]).addEventListener("click", function () {
-          var was = paInst;
-          paInst = pair[1];
-          try {
-            window.localStorage.setItem(PA_INST_KEY, paInst);
-            if (paInst !== "brass") window.localStorage.setItem(INST_KEY, paInst); // hymn pages only know piano / organ
-          } catch (e) { /* keep in memory */ }
-          paRefreshBtn();
-          if (paState === "track" && instOf(paCur, was) !== instOf(paCur, paInst)) {
-            // same hymn, other instrument, same place in the music
+      function paSaveSet() {
+        try {
+          window.localStorage.setItem(PA_INST_KEY, paSet.join(","));
+          window.localStorage.setItem(PA_MIX_KEY, paMix ? "1" : "0");
+          if (paSet.length === 1 && (paSet[0] === "piano" || paSet[0] === "organ")) window.localStorage.setItem(INST_KEY, paSet[0]); // hymn pages only know piano / organ
+        } catch (e) { /* keep in memory */ }
+      }
+      // after the chosen set changes: later hymns are re-picked; the current hymn moves to a chosen
+      // instrument (same place in the music) only if its own instrument is no longer chosen
+      function paSetChanged() {
+        paSaveSet();
+        paRefreshBtn();
+        if (!pq) return;
+        forgetLater();
+        if (paState === "track" && paCur) {
+          var want = instOf(paCur, chosenAt(pq.pos));
+          if (want !== paCurIns) {
             // never earlier than stanza 1, even if the track had not finished loading
-            var ins2 = instOf(paCur, paInst);
-            var t = Math.max(pa.currentTime || 0, loopOf(paCur, ins2)), playing = !pa.paused;
+            var t = Math.max(pa.currentTime || 0, loopOf(paCur, want)), playing = !pa.paused;
+            paCurIns = want;
             paSeek = t;
-            pa.src = mp3Of(paCur, ins2) + "#t=" + t;
+            pa.src = mp3Of(paCur, want) + "#t=" + t;
             if (playing) paPlay();
-            paShow();
           }
+        }
+        paShow();
+      }
+      PA_ORDER.forEach(function (inst) {
+        document.getElementById("pa-" + inst).addEventListener("click", function () {
+          if (!paMix) {
+            paSet = [inst];
+          } else if (paSet.indexOf(inst) < 0) {
+            paSet = cleanSet(paSet.concat([inst]));
+          } else if (paSet.length > 1) {
+            paSet = paSet.filter(function (i) { return i !== inst; });
+          } else {
+            return; // at least one instrument stays chosen
+          }
+          // keep the current hymn's choice if it is still chosen
+          if (pq && paState === "track" && paSet.length > 1) {
+            var cur = pq.ins[pq.pos] || null;
+            if (!cur || paSet.indexOf(cur) < 0) {
+              delete pq.ins[pq.pos];
+              var still = PA_ORDER.filter(function (i) { return paSet.indexOf(i) >= 0 && instOf(paCur, i) === paCurIns; })[0];
+              if (still) pq.ins[pq.pos] = still;
+            }
+          }
+          paSetChanged();
         });
+      });
+      document.getElementById("pa-mix").addEventListener("click", function () {
+        paMix = !paMix;
+        if (!paMix && paSet.length > 1) {
+          // back to one instrument: keep the one now playing if it is chosen, else the first chosen
+          var keep = pq && paState !== "idle" ? (pq.ins[pq.pos] || paSet[0]) : paSet[0];
+          paSet = [paSet.indexOf(keep) >= 0 ? keep : paSet[0]];
+        }
+        paSetChanged();
       });
       paShuffleBtn.addEventListener("click", function () {
         paShuffle = !paShuffle;
@@ -1343,6 +1407,7 @@
           var rest = pq.order.slice(pq.pos + 1);
           rest = paShuffle ? shuffled(rest) : rest.sort(function (a, b) { return a - b; });
           pq.order = done.concat(rest);
+          forgetLater();
           paShow();
         }
       });
