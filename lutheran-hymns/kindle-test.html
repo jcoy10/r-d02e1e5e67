@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#7b1e2b">
+  <title>Kindle link test · Hymn 351</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f3eadb'/%3E%3Cpath fill='%237b1e2b' d='M14 3h4v26h-4zM5 11h22v4H5z'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&amp;family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --parchment: #f3eadb;
+      --ink: #1c140f;
+      --red: #7b1e2b;
+      --red-deep: #5c1420;
+      --muted: #6d5b4e;
+      --serif: "EB Garamond", "Iowan Old Style", Palatino, "Palatino Linotype", Georgia, serif;
+      --display: "Cormorant Garamond", "EB Garamond", "Iowan Old Style", Palatino, Georgia, serif;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--ink);
+      font-family: var(--serif);
+      font-size: 1.08rem;
+      line-height: 1.45;
+      background-color: var(--parchment);
+      background-image:
+        radial-gradient(ellipse 80% 40% at 50% -8%, rgba(255, 252, 245, 0.95), transparent 70%),
+        linear-gradient(180deg, rgba(123, 30, 43, 0.035), transparent 12rem);
+    }
+    .sheet {
+      width: min(40rem, 100%);
+      margin: 0 auto;
+      padding:
+        calc(1.4rem + env(safe-area-inset-top))
+        max(1.15rem, env(safe-area-inset-right))
+        calc(2.5rem + env(safe-area-inset-bottom))
+        max(1.15rem, env(safe-area-inset-left));
+    }
+    .kicker {
+      margin: 0;
+      font-family: var(--display);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--red-deep);
+      text-align: center;
+    }
+    h1 {
+      margin: 0.45rem 0 0;
+      font-family: var(--display);
+      font-weight: 600;
+      font-size: clamp(2rem, 8vw, 2.7rem);
+      line-height: 1;
+      text-align: center;
+    }
+    .lead {
+      margin: 1rem 0 1.4rem;
+      color: var(--muted);
+    }
+    .item { margin: 0 0 1.15rem; }
+    .item p.why {
+      margin: 0 0 0.4rem;
+      font-size: 0.98rem;
+      color: var(--muted);
+    }
+    a.btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 3.4rem;
+      padding: 0.7rem 1rem;
+      border: 2px solid var(--red);
+      border-radius: 999px;
+      background: var(--red);
+      color: var(--parchment);
+      font-family: var(--display);
+      font-size: 1.25rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-decoration: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+    a.btn:focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
+    a.btn:active { background: var(--red-deep); border-color: var(--red-deep); }
+    .url {
+      margin: 0.4rem 0 0;
+      padding: 0.35rem 0.15rem 0;
+      font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+      font-size: 0.72rem;
+      line-height: 1.35;
+      color: var(--ink);
+      word-break: break-all;
+    }
+  </style>
+</head>
+<body>
+  <main class="sheet">
+    <p class="kicker">Lutheran Hymns</p>
+    <h1>Kindle link test</h1>
+    <p class="lead">Tap each letter on your iPhone and tell me which one, if any, opened the LSB Pew Edition at hymn 351, <i>Creator of the Stars of Night</i>. Some may only open the book or the app. HTTPS links open in a new tab. Kindle app links may ask to open the Kindle app. This page is a one-off test and is not linked from the hymn list.</p>
+
+    <div class="item">
+      <p class="why">A · Kindle app, open the book only (baseline)</p>
+      <a class="btn" href="kindle://book?action=open&amp;asin=B00W6FYNFK">A · Open book in app</a>
+      <p class="url">kindle://book?action=open&amp;asin=B00W6FYNFK</p>
+    </div>
+    <div class="item">
+      <p class="why">B · Kindle app, documented location parameter, using page number 351 (no Kindle location number is available)</p>
+      <a class="btn" href="kindle://book?action=open&amp;asin=B00W6FYNFK&amp;location=351">B · App at location 351</a>
+      <p class="url">kindle://book?action=open&amp;asin=B00W6FYNFK&amp;location=351</p>
+    </div>
+    <div class="item">
+      <p class="why">C · Kindle app, undocumented page parameter, using the real Kindle page number 351</p>
+      <a class="btn" href="kindle://book?action=open&amp;asin=B00W6FYNFK&amp;page=351">C · App at page 351</a>
+      <p class="url">kindle://book?action=open&amp;asin=B00W6FYNFK&amp;page=351</p>
+    </div>
+    <div class="item">
+      <p class="why">D · Kindle app, same as B but with a slash after book/, the form Amazon Notes and Hookmark use</p>
+      <a class="btn" href="kindle://book/?action=open&amp;asin=B00W6FYNFK&amp;location=351">D · App, book/ + location 351</a>
+      <p class="url">kindle://book/?action=open&amp;asin=B00W6FYNFK&amp;location=351</p>
+    </div>
+    <div class="item">
+      <p class="why">E · Kindle for Web, open the book only (baseline)</p>
+      <a class="btn" href="https://read.amazon.com/?asin=B00W6FYNFK" target="_blank" rel="noopener">E · Open book on the web</a>
+      <p class="url">https://read.amazon.com/?asin=B00W6FYNFK</p>
+    </div>
+    <div class="item">
+      <p class="why">F · Kindle for Web, page=351 (undocumented; this book’s page numbers match hymn numbers)</p>
+      <a class="btn" href="https://read.amazon.com/?asin=B00W6FYNFK&amp;page=351" target="_blank" rel="noopener">F · Web at page 351</a>
+      <p class="url">https://read.amazon.com/?asin=B00W6FYNFK&amp;page=351</p>
+    </div>
+    <div class="item">
+      <p class="why">G · Kindle for Web, location=351 (undocumented; same number used as a location)</p>
+      <a class="btn" href="https://read.amazon.com/?asin=B00W6FYNFK&amp;location=351" target="_blank" rel="noopener">G · Web at location 351</a>
+      <p class="url">https://read.amazon.com/?asin=B00W6FYNFK&amp;location=351</p>
+    </div>
+    <div class="item">
+      <p class="why">H · HTTPS handoff reported to open the Kindle app from Safari, plus page=351</p>
+      <a class="btn" href="https://read.amazon.com/?asin=B00W6FYNFK&amp;page=351&amp;ref=sr_rn_kfw" target="_blank" rel="noopener">H · Web, hand off to app at page 351</a>
+      <p class="url">https://read.amazon.com/?asin=B00W6FYNFK&amp;page=351&amp;ref=sr_rn_kfw</p>
+    </div>
+  </main>
+</body>
+</html>
