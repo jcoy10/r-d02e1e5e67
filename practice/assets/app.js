@@ -220,7 +220,7 @@
             </div>
           </div>
         </div>
-        <div class="preview-controls"${(params.get("preview") === "1" || params.get("date")) ? "" : " hidden"}>
+        ${(params.get("preview") === "1" || params.get("date")) ? `<div class="preview-controls">` : `<div class="preview-controls" hidden style="display:none !important">`}
           <label for="date-picker">Preview Day</label>
           <select id="date-picker">
             ${dayOptions.map(o => `<option value="${o.val}" ${o.val === state.selectedDate ? "selected" : ""}>${o.label}</option>`).join("")}
