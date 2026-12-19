@@ -1,0 +1,203 @@
+{
+  "student": "Silas",
+  "slug": "animal-classification",
+  "subject": "Science",
+  "course": "Science_500",
+  "unit": "Animals: Life Cycles",
+  "monarchLesson": "Animal Classification",
+  "scheduledDate": "2027-01-04",
+  "kidFacingSection": "Today's Lessons",
+  "learn": {
+    "curiosityHook": "Scientists know about 1.2 million kinds of animals — how do they decide which group each one belongs to?",
+    "screens": [
+      {
+        "kind": "vocab",
+        "title": "Classification words",
+        "body": [
+          "Tap each word to hear its meaning."
+        ],
+        "tapToHear": "Tap each word to hear its meaning.",
+        "vocab": [
+          {
+            "term": "invertebrate",
+            "definition": "an animal without a backbone"
+          },
+          {
+            "term": "vertebrate",
+            "definition": "an animal with a backbone"
+          },
+          {
+            "term": "zoologist",
+            "definition": "a scientist who studies animals and their behaviors"
+          },
+          {
+            "term": "zoology",
+            "definition": "the study of animals and their behavior"
+          }
+        ]
+      },
+      {
+        "kind": "teach",
+        "title": "How animals are classified",
+        "body": [
+          "God created animals according to their kinds (Genesis 1:20–25). About 1.2 million species are known; there may be up to 50 million.",
+          "Animals move; plants are mostly fixed by roots. Animals and plants depend on each other (carbon dioxide and oxygen, food, pollination by bees and birds).",
+          "Scientists classify animals by how they are made up. The first split is whether the animal has a backbone."
+        ],
+        "tapToHear": "God created animals according to their kinds (Genesis 1:20–25). About 1.2 million species are known; there may be up to 50 million. Animals move; plants are mostly fixed by roots. Animals and plants depend on each other (carbon dioxide and oxygen, food, pollination by bees and birds). Scientists classify animals by how they are made up. The first split is whether the animal has a backbone.",
+        "diagram": {
+          "type": "classification_tree",
+          "spec": "Tree: Animals → Invertebrates (no backbone: insects, jellyfish, snails, spiders, worms) and Vertebrates (backbone) → mammals, birds, fish, amphibians, reptiles. Side labels cold-blooded vs warm-blooded.",
+          "redrawOf": "Monarch classification diagram"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Invertebrates, vertebrates, and body temperature",
+        "body": [
+          "Invertebrates: insects, jellyfish, snails, spiders, worms — the vast majority of animals. Some have joints (hinges), some don't.",
+          "Vertebrates: 5 groups — mammals, birds, fish, amphibians, reptiles.",
+          "Cold-blooded animals depend on the environment (sun or shade); warm-blooded animals make their own body temperature (humans)."
+        ],
+        "tapToHear": "Invertebrates: insects, jellyfish, snails, spiders, worms — the vast majority of animals. Some have joints (hinges), some don't. Vertebrates: 5 groups — mammals, birds, fish, amphibians, reptiles. Cold-blooded animals depend on the environment (sun or shade); warm-blooded animals make their own body temperature (humans).",
+        "faithConnection": {
+          "text": "God made the animals, each according to its kind. \"And God made the beasts of the earth according to their kinds and the livestock according to their kinds, and everything that creeps on the ground according to its kind. And God saw that it was good.\" (Genesis 1:25, ESV)"
+        }
+      },
+      {
+        "kind": "solo_flight",
+        "title": "Solo flight",
+        "prompt": "What is the first split scientists use to classify animals?",
+        "answer": "whether the animal has a backbone",
+        "hintsAllowed": false,
+        "note": "One no-hint check before Monarch.",
+        "accept": [
+          "backbone or not",
+          "whether it has a backbone",
+          "backbone"
+        ],
+        "tapToHear": "What is the first split scientists use to classify animals?"
+      }
+    ],
+    "screenCount": 4,
+    "endOfLessonCheckoff": {
+      "kind": "monarch_checkoff",
+      "label": "I watched/completed this in Monarch",
+      "monarchMedia": [
+        "Audio with transcript",
+        "Classification diagram (click to enlarge)"
+      ],
+      "loggedTo": "Parent Page",
+      "proofQuestion": false
+    }
+  },
+  "dailyReviewBank": {
+    "facts": [
+      {
+        "format": "matching",
+        "subject": "Science",
+        "skill": "classification vocabulary",
+        "prompt": "Match each word to its meaning.",
+        "pairs": [
+          [
+            "invertebrate",
+            "an animal without a backbone"
+          ],
+          [
+            "vertebrate",
+            "an animal with a backbone"
+          ],
+          [
+            "zoologist",
+            "a scientist who studies animals and their behaviors"
+          ],
+          [
+            "zoology",
+            "the study of animals and their behavior"
+          ]
+        ],
+        "tapToHear": "Match each word to its meaning."
+      },
+      {
+        "format": "sorting",
+        "subject": "Science",
+        "skill": "invertebrate vs vertebrate",
+        "prompt": "Sort each animal.",
+        "groups": {
+          "Invertebrate": [
+            "insect",
+            "jellyfish",
+            "snail",
+            "spider",
+            "worm"
+          ],
+          "Vertebrate": [
+            "frog",
+            "bear",
+            "lizard",
+            "wolf",
+            "dolphin"
+          ]
+        },
+        "tapToHear": "Sort each animal."
+      },
+      {
+        "format": "recall_before_choices",
+        "subject": "Science",
+        "skill": "five vertebrate groups",
+        "prompt": "Name the five groups of vertebrates.",
+        "answer": "mammals, birds, fish, amphibians, reptiles",
+        "tapToHear": "Name the five groups of vertebrates."
+      },
+      {
+        "format": "true_false_fix_it",
+        "subject": "Science",
+        "skill": "cold vs warm blooded",
+        "prompt": "True or false? Cold-blooded animals make their own body temperature.",
+        "answer": "False",
+        "fix": "Cold-blooded animals depend on the environment (sun or shade); warm-blooded animals make their own body temperature.",
+        "tapToHear": "True or false? Cold-blooded animals make their own body temperature."
+      }
+    ],
+    "problemSolving": [
+      {
+        "format": "tap_choice",
+        "subject": "Science",
+        "skill": "why classify",
+        "prompt": "How do scientists classify animals?",
+        "answer": "Scientists classify animals by how they are made up, starting with whether they have a backbone.",
+        "rubric": [
+          "answer",
+          "unit detail"
+        ],
+        "tapToHear": "How do scientists classify animals?",
+        "originalFormat": "explain_why",
+        "choices": [
+          "Scientists classify animals by how they are made up, starting with whether they have a backbone.",
+          "Scientists classify animals by where they live, starting with land or water.",
+          "Scientists classify animals by their size, starting with the largest."
+        ],
+        "correctIndex": 0
+      },
+      {
+        "format": "labeling",
+        "subject": "Science",
+        "skill": "classification diagram labels",
+        "prompt": "Label the two main branches of the classification diagram.",
+        "labels": [
+          {
+            "part": "left branch",
+            "label": "Invertebrates — no backbone"
+          },
+          {
+            "part": "right branch",
+            "label": "Vertebrates — backbone"
+          }
+        ],
+        "tapToHear": "Label the two main branches of the classification diagram."
+      }
+    ]
+  },
+  "sourceNotes": "method-notes/silas/animal-classification.md",
+  "statusNote": "Already completed early (75%, Dec 17). Left untouched; content used for Daily Review."
+}

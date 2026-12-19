@@ -1,0 +1,222 @@
+{
+  "student": "Jordyn",
+  "slug": "linear-equations",
+  "subject": "Mathematics",
+  "course": "Algebra I Fundamentals",
+  "unit": "Graphing Linear Functions",
+  "monarchLesson": "Linear Equations",
+  "scheduledDate": "2027-01-06",
+  "kidFacingSection": "Today's Lessons",
+  "learn": {
+    "curiosityHook": "How can one equation, like 2x + 3y − 6 = 0, draw an entire straight line?",
+    "screens": [
+      {
+        "kind": "vocab",
+        "title": "Linear equation words",
+        "body": [
+          "Tap each word to hear its meaning."
+        ],
+        "tapToHear": "Linear equation words.",
+        "vocab": [
+          {
+            "term": "linear equation",
+            "definition": "an open sentence whose graph is a line; the general form for such an equation is Ax + By + C = 0"
+          },
+          {
+            "term": "solution",
+            "definition": "a value or values of the variable that make an algebraic sentence true"
+          },
+          {
+            "term": "x-intercept",
+            "definition": "the point where the line crosses the x-axis"
+          },
+          {
+            "term": "y-intercept",
+            "definition": "the point where the line crosses the y-axis"
+          }
+        ]
+      },
+      {
+        "kind": "teach",
+        "title": "General form and solutions",
+        "body": [
+          "General form Ax + By + C = 0: A and B not both zero; integers; first nonzero coefficient positive; A, B, C relatively prime (divide by the GCF). Clear fractions with the LCD; multiply by −1 to fix the sign.",
+          "To check a solution, substitute (x, y); if the sentence is true, it is a solution.",
+          "Solve for y, use domain values to make ordered pairs, and plot them (usually 3 points)."
+        ],
+        "tapToHear": "General form Ax + By + C = 0: A and B not both zero; integers; first nonzero coefficient positive; A, B, C relatively prime (divide by the GCF). Clear fractions with the LCD; multiply by −1 to fix the sign. To check a solution, substitute (x, y); if the sentence is true, it is a solution. Solve for y, use domain values to make ordered pairs, and plot them (usually 3 points).",
+        "workedExample": {
+          "problem": "Write y = (1/2)x + 3 in general form",
+          "steps": [
+            "Multiply by 2: 2y = x + 6",
+            "Move all terms to one side: −x + 2y − 6 = 0",
+            "Multiply by −1: x − 2y + 6 = 0"
+          ]
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Intercepts and special cases",
+        "body": [
+          "x-intercept: let y = 0. y-intercept: let x = 0.",
+          "x = K is vertical (undefined slope, x-intercept K); y = K is horizontal (y-intercept K).",
+          "A line through the origin: find another point to graph it."
+        ],
+        "tapToHear": "x-intercept: let y = 0. y-intercept: let x = 0. x = K is vertical (undefined slope, x-intercept K); y = K is horizontal (y-intercept K). A line through the origin: find another point to graph it.",
+        "diagram": {
+          "type": "intercepts_graph",
+          "spec": "Grid with line x − 2y + 6 = 0 crossing x-axis at (−6, 0) and y-axis at (0, 3); intercepts marked with dots and labels."
+        }
+      },
+      {
+        "kind": "solo_flight",
+        "title": "Solo flight",
+        "prompt": "What is the y-intercept of 3x + y − 9 = 0?",
+        "answer": "(0, 9)",
+        "hintsAllowed": false,
+        "note": "One no-hint check before Monarch.",
+        "accept": [
+          "(0, 9)",
+          "(0,9)",
+          "9"
+        ],
+        "tapToHear": "What is the y-intercept of 3x + y − 9 = 0?"
+      }
+    ],
+    "screenCount": 4,
+    "endOfLessonCheckoff": {
+      "kind": "monarch_checkoff",
+      "label": "I watched/completed this in Monarch",
+      "monarchMedia": [
+        "Video transcript on general form",
+        "Printable graph paper"
+      ],
+      "loggedTo": "Parent Page",
+      "proofQuestion": false
+    }
+  },
+  "dailyReviewBank": {
+    "facts": [
+      {
+        "format": "matching",
+        "subject": "Mathematics",
+        "skill": "linear equation vocabulary",
+        "prompt": "Match each term to its definition.",
+        "pairs": [
+          [
+            "linear equation",
+            "an open sentence whose graph is a line; the general form for such an equation is Ax + By + C = 0"
+          ],
+          [
+            "solution",
+            "a value or values of the variable that make an algebraic sentence true"
+          ],
+          [
+            "x-intercept",
+            "the point where the line crosses the x-axis"
+          ],
+          [
+            "y-intercept",
+            "the point where the line crosses the y-axis"
+          ]
+        ],
+        "tapToHear": "Match each term to its definition."
+      },
+      {
+        "format": "true_false_fix_it",
+        "subject": "Mathematics",
+        "skill": "intercepts",
+        "prompt": "True or false? To find the x-intercept, let x = 0.",
+        "answer": "False",
+        "fix": "To find the x-intercept, let y = 0; to find the y-intercept, let x = 0.",
+        "tapToHear": "True or false? To find the x-intercept, let x = 0."
+      },
+      {
+        "format": "sorting",
+        "subject": "Mathematics",
+        "skill": "horizontal vs vertical",
+        "prompt": "Sort each equation into Vertical line or Horizontal line.",
+        "groups": {
+          "Vertical line": [
+            "x = 4",
+            "x = −7"
+          ],
+          "Horizontal line": [
+            "y = 2",
+            "y = −5"
+          ]
+        },
+        "tapToHear": "Sort each equation into Vertical line or Horizontal line."
+      }
+    ],
+    "problemSolving": [
+      {
+        "subject": "Mathematics",
+        "skill": "check a solution",
+        "level": "easy",
+        "prompt": "Is (2, 1) a solution of 3x + 2y = 8?",
+        "steps": [
+          {
+            "step": "Substitute x = 2, y = 1",
+            "answer": "3(2) + 2(1)",
+            "hint": "Replace x and y.",
+            "reasonIfShown": "A solution makes the sentence true."
+          },
+          {
+            "step": "Simplify and compare",
+            "answer": "8 = 8",
+            "hint": "6 + 2 = 8.",
+            "reasonIfShown": "True, so yes."
+          }
+        ],
+        "answer": "yes",
+        "mode": "step_by_step"
+      },
+      {
+        "subject": "Mathematics",
+        "skill": "write in general form",
+        "level": "medium",
+        "prompt": "Write 2x − y = 5 in general form.",
+        "steps": [
+          {
+            "step": "Move all terms to one side",
+            "answer": "2x − y − 5 = 0",
+            "hint": "Subtract 5 from both sides.",
+            "reasonIfShown": "General form equals 0."
+          },
+          {
+            "step": "Check the rules",
+            "answer": "2x − y − 5 = 0",
+            "hint": "First coefficient positive; GCF of 2, 1, 5 is 1.",
+            "reasonIfShown": "Already in general form."
+          }
+        ],
+        "answer": "2x − y − 5 = 0",
+        "mode": "step_by_step"
+      },
+      {
+        "subject": "Mathematics",
+        "skill": "find intercepts",
+        "level": "tricky",
+        "prompt": "Find the x-intercept and y-intercept of 4x − 3y = 12.",
+        "steps": [
+          {
+            "step": "x-intercept: let y = 0",
+            "answer": "(3, 0)",
+            "hint": "4x = 12.",
+            "reasonIfShown": "The line crosses the x-axis where y = 0."
+          },
+          {
+            "step": "y-intercept: let x = 0",
+            "answer": "(0, −4)",
+            "hint": "−3y = 12.",
+            "reasonIfShown": "The line crosses the y-axis where x = 0."
+          }
+        ],
+        "answer": "x-intercept (3, 0); y-intercept (0, −4)",
+        "mode": "step_by_step"
+      }
+    ]
+  },
+  "sourceNotes": "method-notes/jordyn/linear-equations.md"
+}

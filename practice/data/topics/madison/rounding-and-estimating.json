@@ -1,0 +1,181 @@
+{
+  "student": "Madison",
+  "slug": "rounding-and-estimating",
+  "subject": "Mathematics",
+  "course": "Mathematics 400",
+  "unit": "Whole Numbers and Fractions",
+  "monarchLesson": "Rounding and Estimating",
+  "scheduledDate": "2027-01-06",
+  "kidFacingSection": "Today's Lessons",
+  "learn": {
+    "curiosityHook": "When is an answer that is close good enough?",
+    "screens": [
+      {
+        "kind": "teach",
+        "title": "What an estimate is",
+        "body": [
+          "An estimate is an answer close to the exact answer, used when the exact answer is not needed.",
+          "To estimate a sum or difference: round each number first (to the nearest ten or hundred), then add or subtract the rounded numbers.",
+          "The estimated answer is the sum of the rounded numbers, not the rounded exact answer."
+        ],
+        "tapToHear": "An estimate is an answer close to the exact answer, used when the exact answer is not needed. To estimate a sum or difference: round each number first (to the nearest ten or hundred), then add or subtract the rounded numbers. The estimated answer is the sum of the rounded numbers, not the rounded exact answer.",
+        "workedExample": {
+          "problem": "Estimate 382 + 149 to the nearest hundred",
+          "steps": [
+            "382 → 400",
+            "149 → 100",
+            "400 + 100 = 500 (estimate)",
+            "Actual: 382 + 149 = 531"
+          ]
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Rounding rule",
+        "body": [
+          "Look at the digit to the right of the place you are rounding to.",
+          "5 or more → round up; 4 or less → keep the digit."
+        ],
+        "tapToHear": "Look at the digit to the right of the place you are rounding to. 5 or more → round up; 4 or less → keep the digit."
+      },
+      {
+        "kind": "solo_flight",
+        "title": "Solo flight",
+        "prompt": "Estimate 617 − 284 by rounding each number to the nearest hundred.",
+        "answer": "300",
+        "hintsAllowed": false,
+        "note": "One no-hint check before Monarch.",
+        "accept": [
+          "300"
+        ],
+        "tapToHear": "Estimate 617 − 284 by rounding each number to the nearest hundred."
+      }
+    ],
+    "screenCount": 3
+  },
+  "dailyReviewBank": {
+    "facts": [
+      {
+        "format": "recall_before_choices",
+        "subject": "Mathematics",
+        "skill": "estimate meaning",
+        "prompt": "What is an estimate?",
+        "answer": "an answer close to the exact answer",
+        "tapToHear": "What is an estimate?"
+      },
+      {
+        "format": "build_it",
+        "subject": "Mathematics",
+        "skill": "estimating steps",
+        "prompt": "Build the steps for estimating a sum or difference.",
+        "stepsInOrder": [
+          "Round each number first",
+          "Add or subtract the rounded numbers"
+        ],
+        "tapToHear": "Build the steps for estimating a sum or difference."
+      },
+      {
+        "format": "true_false_fix_it",
+        "subject": "Mathematics",
+        "skill": "estimated vs rounded actual",
+        "prompt": "True or false? The estimated sum is found by adding first and then rounding the answer.",
+        "answer": "False",
+        "fix": "Round each number first, then add the rounded numbers.",
+        "tapToHear": "True or false? The estimated sum is found by adding first and then rounding the answer."
+      }
+    ],
+    "problemSolving": [
+      {
+        "subject": "Mathematics",
+        "skill": "estimate a sum to the nearest hundred",
+        "level": "easy",
+        "prompt": "Estimate 382 + 149 by rounding to the nearest hundred.",
+        "steps": [
+          {
+            "step": "Round 382",
+            "answer": "400",
+            "hint": "Hundreds: look at tens digit 8.",
+            "reasonIfShown": "8 ≥ 5, round up."
+          },
+          {
+            "step": "Round 149",
+            "answer": "100",
+            "hint": "Hundreds: look at tens digit 4.",
+            "reasonIfShown": "4 < 5, keep."
+          },
+          {
+            "step": "Add the rounded numbers",
+            "answer": "500",
+            "hint": "400 + 100.",
+            "reasonIfShown": "Estimate = sum of rounded numbers."
+          }
+        ],
+        "answer": "about 500",
+        "mode": "step_by_step"
+      },
+      {
+        "subject": "Mathematics",
+        "skill": "estimate a difference to the nearest ten",
+        "level": "medium",
+        "prompt": "Estimate 76 − 28 by rounding to the nearest ten.",
+        "steps": [
+          {
+            "step": "Round 76",
+            "answer": "80",
+            "hint": "Ones digit 6.",
+            "reasonIfShown": "6 ≥ 5, round up."
+          },
+          {
+            "step": "Round 28",
+            "answer": "30",
+            "hint": "Ones digit 8.",
+            "reasonIfShown": "8 ≥ 5, round up."
+          },
+          {
+            "step": "Subtract the rounded numbers",
+            "answer": "50",
+            "hint": "80 − 30.",
+            "reasonIfShown": "Estimate = difference of rounded numbers."
+          }
+        ],
+        "answer": "about 50",
+        "mode": "step_by_step"
+      },
+      {
+        "subject": "Mathematics",
+        "skill": "actual and estimated answers",
+        "level": "tricky",
+        "prompt": "For 2,463 + 1,728: find the actual sum, then estimate by rounding to the nearest thousand.",
+        "steps": [
+          {
+            "step": "Actual sum",
+            "answer": "4,191",
+            "hint": "Add with carrying.",
+            "reasonIfShown": "Exact answer."
+          },
+          {
+            "step": "Round 2,463",
+            "answer": "2,000",
+            "hint": "Hundreds digit 4.",
+            "reasonIfShown": "4 < 5, keep."
+          },
+          {
+            "step": "Round 1,728",
+            "answer": "2,000",
+            "hint": "Hundreds digit 7.",
+            "reasonIfShown": "7 ≥ 5, round up."
+          },
+          {
+            "step": "Estimated sum",
+            "answer": "4,000",
+            "hint": "2,000 + 2,000.",
+            "reasonIfShown": "Close to the actual 4,191."
+          }
+        ],
+        "answer": "actual 4,191; estimate about 4,000",
+        "mode": "step_by_step"
+      }
+    ]
+  },
+  "sourceNotes": "method-notes/madison/rounding-and-estimating.md"
+}

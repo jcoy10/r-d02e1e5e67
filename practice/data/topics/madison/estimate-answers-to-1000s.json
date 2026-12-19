@@ -1,0 +1,191 @@
+{
+  "student": "Madison",
+  "slug": "estimate-answers-to-1000s",
+  "subject": "Mathematics",
+  "course": "Mathematics 400",
+  "unit": "Whole Numbers and Fractions",
+  "monarchLesson": "Estimate Answers to 1,000's",
+  "scheduledDate": "2027-01-08",
+  "kidFacingSection": "Today's Lessons",
+  "learn": {
+    "curiosityHook": "How close can you get to 4,812 − 2,193 without doing the full subtraction?",
+    "screens": [
+      {
+        "kind": "teach",
+        "title": "Round to the nearest thousand",
+        "body": [
+          "Round each 4-digit number to the nearest thousand: look at the hundreds digit.",
+          "5 or more → round up; 4 or less → keep.",
+          "Words: minuend (top number) − subtrahend = difference."
+        ],
+        "tapToHear": "Round each 4-digit number to the nearest thousand: look at the hundreds digit. 5 or more → round up; 4 or less → keep. Words: minuend (top number) − subtrahend = difference.",
+        "workedExample": {
+          "problem": "4,812 → ?",
+          "steps": [
+            "Hundreds digit is 8",
+            "8 ≥ 5 → round up",
+            "4,812 → 5,000"
+          ]
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Estimate sums and differences to thousands",
+        "body": [
+          "Round each number to the nearest thousand, then add or subtract the rounded numbers.",
+          "Then you can compare the estimate with the actual answer.",
+          "Estimate when an exact answer is not needed."
+        ],
+        "tapToHear": "Round each number to the nearest thousand, then add or subtract the rounded numbers. Then you can compare the estimate with the actual answer. Estimate when an exact answer is not needed.",
+        "workedExample": {
+          "problem": "Estimate 4,812 − 2,193",
+          "steps": [
+            "4,812 → 5,000",
+            "2,193 → 2,000",
+            "5,000 − 2,000 = 3,000",
+            "Actual: 2,619"
+          ]
+        }
+      },
+      {
+        "kind": "solo_flight",
+        "title": "Solo flight",
+        "prompt": "Round 6,349 to the nearest thousand.",
+        "answer": "6,000",
+        "hintsAllowed": false,
+        "note": "One no-hint check before Monarch.",
+        "tapToHear": "Round 6,349 to the nearest thousand."
+      }
+    ],
+    "screenCount": 3
+  },
+  "dailyReviewBank": {
+    "facts": [
+      {
+        "format": "build_it",
+        "subject": "Mathematics",
+        "skill": "round to nearest thousand",
+        "prompt": "Build the steps for rounding to the nearest thousand.",
+        "stepsInOrder": [
+          "Look at the hundreds digit",
+          "5 or more → round up; 4 or less → keep",
+          "Change the digits to the right to zeros"
+        ],
+        "tapToHear": "Build the steps for rounding to the nearest thousand."
+      },
+      {
+        "format": "matching",
+        "subject": "Mathematics",
+        "skill": "subtraction words",
+        "prompt": "Match each word to its meaning.",
+        "pairs": [
+          [
+            "minuend",
+            "the top number in subtraction"
+          ],
+          [
+            "difference",
+            "the answer to a subtraction problem"
+          ]
+        ],
+        "tapToHear": "Match each word to its meaning."
+      },
+      {
+        "format": "true_false_fix_it",
+        "subject": "Mathematics",
+        "skill": "rounding digit",
+        "prompt": "True or false? To round to the nearest thousand, look at the tens digit.",
+        "answer": "False",
+        "fix": "Look at the hundreds digit, the place just to the right of thousands.",
+        "tapToHear": "True or false? To round to the nearest thousand, look at the tens digit."
+      }
+    ],
+    "problemSolving": [
+      {
+        "subject": "Mathematics",
+        "skill": "round to nearest thousand",
+        "level": "easy",
+        "prompt": "Round 6,349 to the nearest thousand.",
+        "steps": [
+          {
+            "step": "Look at the hundreds digit",
+            "answer": "3",
+            "hint": "Hundreds digit of 6,349.",
+            "reasonIfShown": "It decides rounding."
+          },
+          {
+            "step": "Round",
+            "answer": "6,000",
+            "hint": "3 < 5, keep.",
+            "reasonIfShown": "Digits to the right become zeros."
+          }
+        ],
+        "answer": "6,000",
+        "mode": "step_by_step"
+      },
+      {
+        "subject": "Mathematics",
+        "skill": "estimate a difference to thousands",
+        "level": "medium",
+        "prompt": "Estimate 4,812 − 2,193 by rounding to the nearest thousand.",
+        "steps": [
+          {
+            "step": "Round 4,812",
+            "answer": "5,000",
+            "hint": "Hundreds digit 8.",
+            "reasonIfShown": "8 ≥ 5, round up."
+          },
+          {
+            "step": "Round 2,193",
+            "answer": "2,000",
+            "hint": "Hundreds digit 1.",
+            "reasonIfShown": "1 < 5, keep."
+          },
+          {
+            "step": "Subtract",
+            "answer": "3,000",
+            "hint": "5,000 − 2,000.",
+            "reasonIfShown": "Estimate = difference of rounded numbers."
+          }
+        ],
+        "answer": "about 3,000",
+        "mode": "step_by_step"
+      },
+      {
+        "subject": "Mathematics",
+        "skill": "estimate a sum to thousands",
+        "level": "tricky",
+        "prompt": "Estimate 3,560 + 2,480 by rounding to the nearest thousand, then find the actual sum.",
+        "steps": [
+          {
+            "step": "Round 3,560",
+            "answer": "4,000",
+            "hint": "Hundreds digit 5.",
+            "reasonIfShown": "5 ≥ 5, round up."
+          },
+          {
+            "step": "Round 2,480",
+            "answer": "2,000",
+            "hint": "Hundreds digit 4.",
+            "reasonIfShown": "4 < 5, keep."
+          },
+          {
+            "step": "Estimated sum",
+            "answer": "6,000",
+            "hint": "4,000 + 2,000.",
+            "reasonIfShown": "Sum of rounded numbers."
+          },
+          {
+            "step": "Actual sum",
+            "answer": "6,040",
+            "hint": "3,560 + 2,480.",
+            "reasonIfShown": "Compare with the estimate."
+          }
+        ],
+        "answer": "estimate about 6,000; actual 6,040",
+        "mode": "step_by_step"
+      }
+    ]
+  },
+  "sourceNotes": "method-notes/madison/estimate-answers-to-1000s.md"
+}

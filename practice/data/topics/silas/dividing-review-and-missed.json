@@ -1,0 +1,153 @@
+{
+  "student": "Silas",
+  "slug": "dividing-review-and-missed",
+  "subject": "Mathematics",
+  "course": "Mathematics 500 / Science_500",
+  "unit": "Dividing Whole Numbers and Decimals / Plants: Life Cycles",
+  "monarchLesson": "Review: Dividing Whole Numbers and Decimals",
+  "scheduledDate": "2027-01-11",
+  "kidFacingSection": "Daily Review",
+  "dailyReviewBank": {
+    "facts": [
+      {
+        "format": "matching",
+        "subject": "Mathematics",
+        "skill": "division review vocabulary",
+        "prompt": "Match each word to its meaning.",
+        "pairs": [
+          [
+            "compatible numbers",
+            "numbers that are easy to compute with"
+          ],
+          [
+            "inverse operations",
+            "opposite operations that undo one another"
+          ],
+          [
+            "remainder",
+            "the amount left over after dividing two numbers"
+          ],
+          [
+            "long division",
+            "a method for dividing with larger numbers that breaks the process into smaller steps"
+          ]
+        ],
+        "tapToHear": "Match each word to its meaning."
+      },
+      {
+        "format": "true_false_fix_it",
+        "subject": "Mathematics",
+        "skill": "remainder rule",
+        "prompt": "True or false? A remainder can be larger than the divisor.",
+        "answer": "False",
+        "fix": "The remainder is always less than the divisor.",
+        "tapToHear": "True or false? A remainder can be larger than the divisor."
+      },
+      {
+        "format": "labeling",
+        "subject": "Science",
+        "skill": "flower parts (missed Dec 16)",
+        "prompt": "Label the flower parts on the diagram (parts shuffled): sepal, petal, stamen (filament, anther), pistil (stigma, style, ovary).",
+        "source": "missed skill Dec 16: Plants: Life Cycles",
+        "tapToHear": "Label the flower parts on the diagram (parts shuffled): sepal, petal, stamen (filament, anther), pistil (stigma, style, ovary)."
+      }
+    ],
+    "problemSolving": [
+      {
+        "subject": "Mathematics",
+        "skill": "estimate a quotient",
+        "level": "easy",
+        "prompt": "Estimate 137 ÷ 7 using compatible numbers.",
+        "steps": [
+          {
+            "step": "Pick a compatible number",
+            "answer": "140",
+            "hint": "137 is close to 140.",
+            "reasonIfShown": "Compatible numbers are easy to divide."
+          },
+          {
+            "step": "Divide",
+            "answer": "20",
+            "hint": "140 ÷ 7.",
+            "reasonIfShown": "Estimated quotient."
+          }
+        ],
+        "answer": "about 20",
+        "mode": "step_by_step"
+      },
+      {
+        "subject": "Mathematics",
+        "skill": "long division with remainder, check",
+        "level": "medium",
+        "prompt": "Divide 95 ÷ 14 and check.",
+        "steps": [
+          {
+            "step": "Divide",
+            "answer": "6 R11",
+            "hint": "14 × 6 = 84; 95 − 84 = 11.",
+            "reasonIfShown": "Remainder must be less than 14."
+          },
+          {
+            "step": "Check",
+            "answer": "6 × 14 + 11 = 95",
+            "hint": "Multiply and add the remainder.",
+            "reasonIfShown": "Checks out."
+          }
+        ],
+        "answer": "6 R11",
+        "mode": "step_by_step"
+      },
+      {
+        "subject": "Mathematics",
+        "skill": "zero in the quotient (decimal)",
+        "level": "tricky",
+        "prompt": "Divide 30.06 ÷ 6.",
+        "steps": [
+          {
+            "step": "Whole part",
+            "answer": "5",
+            "hint": "30 ÷ 6 = 5.",
+            "reasonIfShown": "Divide."
+          },
+          {
+            "step": "Tenths",
+            "answer": "0",
+            "hint": "6 doesn't go into 0 tenths.",
+            "reasonIfShown": "Write 0 in the quotient."
+          },
+          {
+            "step": "Hundredths; decimal straight up",
+            "answer": "5.01",
+            "hint": "6 ÷ 6 = 1.",
+            "reasonIfShown": "Bring the decimal straight up."
+          }
+        ],
+        "answer": "5.01",
+        "mode": "step_by_step"
+      },
+      {
+        "format": "tap_choice",
+        "subject": "Science",
+        "skill": "essay drill (missed Dec 16)",
+        "prompt": "Why do flowers have different shapes and colors, and how does that help plants and pollinators?",
+        "rubric": [
+          "answer: to attract different pollinators",
+          "reason: pollination makes seeds",
+          "unit detail: pollinators get nectar/pollen for food"
+        ],
+        "source": "missed skill Dec 16: Plants: Life Cycles essay",
+        "tapToHear": "Why do flowers have different shapes and colors, and how does that help plants and pollinators?",
+        "originalFormat": "answer_the_question",
+        "answer": "Different shapes and colors attract different pollinators, which carry pollen so plants can make seeds, and the pollinators get nectar and pollen for food.",
+        "choices": [
+          "Different shapes and colors attract different pollinators, which carry pollen so plants can make seeds, and the pollinators get nectar and pollen for food.",
+          "Different shapes and colors scare away pollinators so the flowers are not eaten, and the pollinators find food in the leaves instead.",
+          "Flowers have different shapes and colors only to look pretty, and pollinators visit flowers to rest, not to find food."
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  "sourceNotes": "method-notes/silas/dividing-whole-numbers-and-decimals-review.md",
+  "note": "Review-only topic: unit review look-alike models plus Silas's Dec 16 missed skills; no Learn overlay."
+}

@@ -1,0 +1,191 @@
+{
+  "student": "Madison",
+  "slug": "fractions-equal-to-whole-numbers",
+  "subject": "Mathematics",
+  "course": "Mathematics 400",
+  "unit": "Whole Numbers and Fractions",
+  "monarchLesson": "Fractions Equal to Whole Numbers",
+  "scheduledDate": "2027-01-07",
+  "kidFacingSection": "Today's Lessons",
+  "learn": {
+    "curiosityHook": "How many fifths make one whole — and what happens when you have more than that?",
+    "screens": [
+      {
+        "kind": "vocab",
+        "title": "Fraction words",
+        "body": [
+          "Tap each word to hear its meaning."
+        ],
+        "tapToHear": "Tap each word to hear its meaning.",
+        "vocab": [
+          {
+            "term": "numerator",
+            "definition": "number above the line in a fraction"
+          },
+          {
+            "term": "denominator",
+            "definition": "number below the line in a fraction"
+          },
+          {
+            "term": "represent",
+            "definition": "to stand for something else"
+          }
+        ]
+      },
+      {
+        "kind": "teach",
+        "title": "Fractions equal to 1 whole",
+        "body": [
+          "When the numerator equals the denominator, the fraction equals 1 whole (4/4 = 1).",
+          "Adding fractions with the same denominator: add the numerators and keep the denominator."
+        ],
+        "tapToHear": "When the numerator equals the denominator, the fraction equals 1 whole (4/4 = 1). Adding fractions with the same denominator: add the numerators and keep the denominator.",
+        "diagram": {
+          "type": "fraction_circles",
+          "spec": "Four circles: one split into 4 equal parts all shaded (4/4 = 1); one split into 5 with 3 shaded (3/5); one split into 5 with all 5 shaded plus 3 more shaded in a second circle (8/5); number line 0 to 2 marked in fifths with 8/5 labeled."
+        },
+        "workedExample": {
+          "problem": "2/6 + 3/6",
+          "steps": [
+            "Same denominator: 6",
+            "Add numerators: 2 + 3 = 5",
+            "= 5/6"
+          ]
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Fractions greater than 1 and counting by fractions",
+        "body": [
+          "Fractions can be greater than 1 whole (improper fractions, such as 8/5). Circle models and number lines show this.",
+          "Counting by a unit fraction: 1/5, 2/5, 3/5, 4/5, 5/5, 6/5 …; 1/8, 2/8 … 10/8."
+        ],
+        "tapToHear": "Fractions can be greater than 1 whole (improper fractions, such as 8/5). Circle models and number lines show this. Counting by a unit fraction: 1/5, 2/5, 3/5, 4/5, 5/5, 6/5 …; 1/8, 2/8 … 10/8."
+      },
+      {
+        "kind": "solo_flight",
+        "title": "Solo flight",
+        "prompt": "What whole number does 7/7 equal?",
+        "answer": "1",
+        "hintsAllowed": false,
+        "note": "One no-hint check before Monarch.",
+        "tapToHear": "What whole number does 7/7 equal?"
+      }
+    ],
+    "screenCount": 4
+  },
+  "dailyReviewBank": {
+    "facts": [
+      {
+        "format": "matching",
+        "subject": "Mathematics",
+        "skill": "fraction vocabulary",
+        "prompt": "Match each word to its meaning.",
+        "pairs": [
+          [
+            "numerator",
+            "number above the line in a fraction"
+          ],
+          [
+            "denominator",
+            "number below the line in a fraction"
+          ],
+          [
+            "represent",
+            "to stand for something else"
+          ]
+        ],
+        "tapToHear": "Match each word to its meaning."
+      },
+      {
+        "format": "ordering",
+        "subject": "Mathematics",
+        "skill": "counting by unit fractions",
+        "prompt": "Fill in the missing fractions: 1/5, 2/5, ___, 4/5, ___, 6/5.",
+        "answer": [
+          "3/5",
+          "5/5"
+        ],
+        "tapToHear": "Fill in the missing fractions: 1/5, 2/5, ___, 4/5, ___, 6/5."
+      },
+      {
+        "format": "true_false_fix_it",
+        "subject": "Mathematics",
+        "skill": "adding same denominators",
+        "prompt": "True or false? 1/4 + 2/4 = 3/8.",
+        "answer": "False",
+        "fix": "Add the numerators and keep the denominator: 1/4 + 2/4 = 3/4.",
+        "tapToHear": "True or false? 1/4 + 2/4 = 3/8."
+      }
+    ],
+    "problemSolving": [
+      {
+        "subject": "Mathematics",
+        "skill": "add fractions with the same denominator",
+        "level": "easy",
+        "prompt": "Add 2/7 + 4/7.",
+        "steps": [
+          {
+            "step": "Check denominators",
+            "answer": "same: 7",
+            "hint": "Both are sevenths.",
+            "reasonIfShown": "Same denominator → keep it."
+          },
+          {
+            "step": "Add numerators",
+            "answer": "6/7",
+            "hint": "2 + 4 = 6.",
+            "reasonIfShown": "Add the top numbers only."
+          }
+        ],
+        "answer": "6/7",
+        "mode": "step_by_step"
+      },
+      {
+        "subject": "Mathematics",
+        "skill": "fractions equal to one whole",
+        "level": "medium",
+        "prompt": "What fraction with denominator 9 equals 1 whole? Then add 4/9 + 5/9.",
+        "steps": [
+          {
+            "step": "Numerator = denominator",
+            "answer": "9/9",
+            "hint": "9 parts out of 9.",
+            "reasonIfShown": "Equal numerator and denominator = 1."
+          },
+          {
+            "step": "Add",
+            "answer": "9/9 = 1",
+            "hint": "4 + 5 = 9.",
+            "reasonIfShown": "The sum is 1 whole."
+          }
+        ],
+        "answer": "9/9 = 1",
+        "mode": "step_by_step"
+      },
+      {
+        "subject": "Mathematics",
+        "skill": "improper fractions on a number line",
+        "level": "tricky",
+        "prompt": "Count by eighths from 5/8 three more eighths. Where do you land, and is it more than 1 whole?",
+        "steps": [
+          {
+            "step": "Count three eighths",
+            "answer": "6/8, 7/8, 8/8",
+            "hint": "Start at 5/8.",
+            "reasonIfShown": "Add one eighth each count."
+          },
+          {
+            "step": "Three counts later",
+            "answer": "8/8 = 1",
+            "hint": "5/8 → 6/8 → 7/8 → 8/8.",
+            "reasonIfShown": "8/8 equals 1 whole."
+          }
+        ],
+        "answer": "8/8 = 1",
+        "mode": "step_by_step"
+      }
+    ]
+  },
+  "sourceNotes": "method-notes/madison/fractions-equal-to-whole-numbers.md"
+}

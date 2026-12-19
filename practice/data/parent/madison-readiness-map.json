@@ -1,0 +1,102 @@
+{
+  "student": "Madison",
+  "parentOnly": true,
+  "builtOn": "2026-12-18",
+  "topics": [
+    {
+      "topic": "spelling-lesson-3-synonyms",
+      "feeds": [
+        "Quiz 3: \"Come, Little Leaves\"; Synonyms and Antonyms (Jan 5)",
+        "Spelling Quiz Three (Jan 6)",
+        "Test: Word Play (Jan 13)"
+      ]
+    },
+    {
+      "topic": "water-communities",
+      "feeds": [
+        "Quiz 2: Man and His Environment (Jan 11)",
+        "Quiz 3: Man and His Environment (Jan 15)"
+      ]
+    },
+    {
+      "topic": "land-communities",
+      "feeds": [
+        "Quiz 2: Man and His Environment (Jan 11)",
+        "Quiz 3: Man and His Environment (Jan 15)"
+      ]
+    },
+    {
+      "topic": "multi-digit-addition-and-subtraction",
+      "feeds": [
+        "Quiz 2: Addition and Subtraction, Rounding, and Fractions (Jan 7)",
+        "Quiz 3: Estimation, Relations, and Fractions (Jan 15)"
+      ]
+    },
+    {
+      "topic": "rounding-and-estimating",
+      "feeds": [
+        "Quiz 2: Addition and Subtraction, Rounding, and Fractions (Jan 7)",
+        "Quiz 3: Estimation, Relations, and Fractions (Jan 15)"
+      ]
+    },
+    {
+      "topic": "estimate-answers-to-1000s",
+      "feeds": [
+        "Quiz 3: Estimation, Relations, and Fractions (Jan 15)"
+      ]
+    },
+    {
+      "topic": "fractions-equal-to-whole-numbers",
+      "feeds": [
+        "Quiz 2: Addition and Subtraction, Rounding, and Fractions (Jan 7)",
+        "Quiz 3: Estimation, Relations, and Fractions (Jan 15)"
+      ]
+    },
+    {
+      "topic": "relation-symbols-review",
+      "feeds": [
+        "Quiz 3: Estimation, Relations, and Fractions (Jan 15)"
+      ]
+    },
+    {
+      "topic": "northern-hemisphere-deserts",
+      "feeds": [
+        "Quiz 2: Deserts of the World (Jan 11)",
+        "Quiz 3: Desert Living (Jan 15)"
+      ]
+    },
+    {
+      "topic": "southern-hemisphere-deserts",
+      "feeds": [
+        "Quiz 2: Deserts of the World (Jan 11)",
+        "Quiz 3: Desert Living (Jan 15)"
+      ]
+    },
+    {
+      "topic": "more-about-poetry",
+      "feeds": [
+        "Quiz 4: Poetry (Jan 8)",
+        "Test: Word Play (Jan 13)"
+      ]
+    },
+    {
+      "topic": "spelling-lesson-4-antonyms",
+      "feeds": [
+        "Spelling Quiz Four (Jan 11)",
+        "Test: Word Play (Jan 13)"
+      ]
+    },
+    {
+      "topic": "missed-skills-review",
+      "feeds": [
+        "spaced review of Dec 14–15 misses (Science: Food Chains, Resources; History: Test: Seaport Cities)"
+      ]
+    }
+  ],
+  "gaps": [
+    "Jan 4–5 desert quizzes draw on desert lessons before Jan 4; no method notes for those earlier lessons.",
+    "Jan 12–15 lessons (People of the Desert, Misuse of the Environment, Fractions, Desert: Modern Life, Resource Conservation, Add and Subtract to 10,000's, Environmental Preservation, Check Your Answers, Finding Equivalent Fractions, Nouns and Verbs, Heidi): no method notes yet.",
+    "Word Play review game (Jan 12) question bank is inside the game and not readable.",
+    "Learn overlay for Jan 11–15 not in scope of this pass."
+  ]
+}

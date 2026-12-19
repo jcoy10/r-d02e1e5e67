@@ -1,0 +1,221 @@
+{
+  "student": "Isaiah",
+  "slug": "using-decimals",
+  "subject": "Mathematics",
+  "course": "Mathematics 700 Fundamentals",
+  "unit": "Unit 3: Decimals",
+  "monarchLesson": "Using Decimals",
+  "scheduledDate": "2027-01-05",
+  "kidFacingSection": "Today's Lessons",
+  "learn": {
+    "curiosityHook": "If a jacket is 1/4 off, why is dividing its price by 4 the wrong shortcut?",
+    "screens": [
+      {
+        "kind": "teach",
+        "title": "Get everything in the same form first",
+        "body": [
+          "Before computing, express all values in the same form: fraction → decimal by dividing numerator by denominator, or decimal → fraction by place value and reduce.",
+          "\"of\" means multiply.",
+          "Decimals: add/subtract → line up decimal points; multiply → count total decimal places in the factors; divide → move the decimal in the divisor to make a whole number, move the same places in the dividend.",
+          "Fractions: add/subtract need a common denominator; multiply/divide do not."
+        ],
+        "tapToHear": "Before computing, express all values in the same form: fraction → decimal by dividing numerator by denominator, or decimal → fraction by place value and reduce. \"of\" means multiply. Decimals: add/subtract → line up decimal points; multiply → count total decimal places in the factors; divide → move the decimal in the divisor to make a whole number, move the same places in the dividend. Fractions: add/subtract need a common denominator; multiply/divide do not."
+      },
+      {
+        "kind": "teach",
+        "title": "Discount problems",
+        "body": [
+          "discount = original price × decimal off.",
+          "sale price = original price − discount.",
+          "1/3 off does NOT mean divide the price by 3 — compute the discount, then subtract it."
+        ],
+        "tapToHear": "discount = original price × decimal off. sale price = original price − discount. 1/3 off does NOT mean divide the price by 3 — compute the discount, then subtract it.",
+        "workedExample": {
+          "problem": "1/5 off a $32.50 game",
+          "steps": [
+            "1/5 = 0.2",
+            "discount = 32.50 × 0.2 = $6.50",
+            "sale price = 32.50 − 6.50 = $26.00"
+          ]
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Formula problems",
+        "body": [
+          "Substitute the values into the formula and simplify.",
+          "Rate = distance ÷ time; length = area ÷ width; circumference = 3.14 × diameter; sales tax = rate × price."
+        ],
+        "tapToHear": "Substitute the values into the formula and simplify. Rate = distance ÷ time; length = area ÷ width; circumference = 3.14 × diameter; sales tax = rate × price.",
+        "workedExample": {
+          "problem": "A bike goes 45.5 miles in 1.3 hours. Rate?",
+          "steps": [
+            "Rate = distance ÷ time = 45.5 ÷ 1.3",
+            "= 35 mph"
+          ]
+        }
+      },
+      {
+        "kind": "solo_flight",
+        "title": "Solo flight",
+        "prompt": "A $45.00 backpack is 0.2 off. What is the sale price?",
+        "answer": "$36.00",
+        "hintsAllowed": false,
+        "note": "One no-hint check before Monarch.",
+        "accept": [
+          "36",
+          "36.00",
+          "$36",
+          "$36.00"
+        ],
+        "tapToHear": "A $45.00 backpack is 0.2 off. What is the sale price?"
+      }
+    ],
+    "screenCount": 4,
+    "endOfLessonCheckoff": {
+      "kind": "monarch_checkoff",
+      "label": "I watched/completed this in Monarch",
+      "monarchMedia": [
+        "Video 2:02 (Using Decimals)",
+        "58 s slide video (rate formula)"
+      ],
+      "loggedTo": "Parent Page",
+      "proofQuestion": false
+    }
+  },
+  "dailyReviewBank": {
+    "facts": [
+      {
+        "format": "recall_before_choices",
+        "subject": "Mathematics",
+        "skill": "'of' means multiply",
+        "prompt": "In a math problem, what operation does the word \"of\" tell you to do?",
+        "answer": "multiply",
+        "tapToHear": "In a math problem, what operation does the word \"of\" tell you to do?"
+      },
+      {
+        "format": "build_it",
+        "subject": "Mathematics",
+        "skill": "discount steps",
+        "prompt": "Build the discount steps in order.",
+        "stepsInOrder": [
+          "discount = original price × decimal off",
+          "sale price = original price − discount"
+        ],
+        "fading": [
+          "all steps shown, put in order",
+          "first step shown",
+          "no steps shown"
+        ],
+        "tapToHear": "Build the discount steps in order."
+      },
+      {
+        "format": "matching",
+        "subject": "Mathematics",
+        "skill": "formulas",
+        "prompt": "Match each formula to what it finds.",
+        "pairs": [
+          [
+            "distance ÷ time",
+            "rate"
+          ],
+          [
+            "area ÷ width",
+            "length"
+          ],
+          [
+            "3.14 × diameter",
+            "circumference"
+          ],
+          [
+            "rate × price",
+            "sales tax"
+          ]
+        ],
+        "tapToHear": "Match each formula to what it finds."
+      }
+    ],
+    "problemSolving": [
+      {
+        "subject": "Mathematics",
+        "skill": "discount and sale price",
+        "level": "easy",
+        "prompt": "A $28.00 book is 1/4 off. Find the sale price.",
+        "steps": [
+          {
+            "step": "Write the fraction off as a decimal",
+            "answer": "0.25",
+            "hint": "1/4 = 0.25.",
+            "reasonIfShown": "Same form makes multiplying easy."
+          },
+          {
+            "step": "discount = original × decimal off",
+            "answer": "7.00",
+            "hint": "28 × 0.25.",
+            "reasonIfShown": "One-fourth of 28 is 7."
+          },
+          {
+            "step": "sale price = original − discount",
+            "answer": "21.00",
+            "hint": "28 − 7.",
+            "reasonIfShown": "Subtract the discount from the original price."
+          }
+        ],
+        "answer": "$21.00",
+        "mode": "step_by_step"
+      },
+      {
+        "subject": "Mathematics",
+        "skill": "rate = distance ÷ time",
+        "level": "medium",
+        "prompt": "A train travels 93.6 miles in 1.2 hours. What is its rate in miles per hour?",
+        "steps": [
+          {
+            "step": "Choose the formula",
+            "answer": "rate = distance ÷ time",
+            "hint": "Rate is how far per hour.",
+            "reasonIfShown": "Divide distance by time."
+          },
+          {
+            "step": "Divide",
+            "answer": "78",
+            "hint": "93.6 ÷ 1.2: move both decimals one place → 936 ÷ 12.",
+            "reasonIfShown": "The divisor must be a whole number."
+          }
+        ],
+        "answer": "78 mph",
+        "mode": "step_by_step"
+      },
+      {
+        "subject": "Mathematics",
+        "skill": "decimal + fraction in the same form",
+        "level": "tricky",
+        "prompt": "Add 0.35 + 2/5 and give the answer as a fraction in lowest terms.",
+        "steps": [
+          {
+            "step": "Write both in the same form",
+            "answer": "0.35 = 7/20; 2/5 = 8/20",
+            "hint": "0.35 = 35/100 = 7/20; 2/5 = 8/20.",
+            "reasonIfShown": "Fractions need a common denominator to add."
+          },
+          {
+            "step": "Add",
+            "answer": "15/20",
+            "hint": "7/20 + 8/20.",
+            "reasonIfShown": "Add numerators, keep the denominator."
+          },
+          {
+            "step": "Reduce to lowest terms",
+            "answer": "3/4",
+            "hint": "Divide 15 and 20 by 5.",
+            "reasonIfShown": "Lowest terms means no common factor left."
+          }
+        ],
+        "answer": "3/4",
+        "mode": "step_by_step",
+        "watchFor": "stopped before reducing — see Dec 18 missed skill"
+      }
+    ]
+  },
+  "sourceNotes": "method-notes/isaiah/using-decimals.md"
+}

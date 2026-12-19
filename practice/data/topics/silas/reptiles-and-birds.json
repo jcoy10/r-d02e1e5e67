@@ -1,0 +1,212 @@
+{
+  "student": "Silas",
+  "slug": "reptiles-and-birds",
+  "subject": "Science",
+  "course": "Science_500",
+  "unit": "Animals: Life Cycles",
+  "monarchLesson": "Reptiles and Birds",
+  "scheduledDate": "2027-01-08",
+  "kidFacingSection": "Today's Lessons",
+  "learn": {
+    "curiosityHook": "Why can an iguana fall out of a tree on a cold morning — and how do baby robins learn to fly?",
+    "screens": [
+      {
+        "kind": "vocab",
+        "title": "Reptile and bird words",
+        "body": [
+          "Tap each word to hear its meaning."
+        ],
+        "tapToHear": "Tap each word to hear its meaning.",
+        "vocab": [
+          {
+            "term": "ectothermic",
+            "definition": "any animal whose regulation of body temperature depends on external sources"
+          },
+          {
+            "term": "embryo",
+            "definition": "an unborn or unhatched offspring that is still developing"
+          },
+          {
+            "term": "migrate",
+            "definition": "to move from one region to another according to the seasons"
+          }
+        ]
+      },
+      {
+        "kind": "teach",
+        "title": "Reptiles",
+        "body": [
+          "Reptiles: vertebrates with dry scaly skin and lungs; about 6,500 species (alligators, crocodiles, lizards, snakes, turtles). They don't rely on water to reproduce; eggs are laid on land; young resemble parents; cold-blooded (ectothermic).",
+          "Life cycle: egg → hatchling → juvenile → adult.",
+          "Box turtle: the female digs a sandy hole, lays 3–8 eggs, covers them, and leaves; the sun warms the eggs; the embryo feeds on food stored in the egg; hatch in about 2 months. Box turtles can live up to 100 years.",
+          "Iguanas live in warm climates and bask; in Florida cold snaps (about 40°F) they can't move and fall from trees until they warm up."
+        ],
+        "tapToHear": "Reptiles: vertebrates with dry scaly skin and lungs; about 6,500 species (alligators, crocodiles, lizards, snakes, turtles). They don't rely on water to reproduce; eggs are laid on land; young resemble parents; cold-blooded (ectothermic). Life cycle: egg → hatchling → juvenile → adult. Box turtle: the female digs a sandy hole, lays 3–8 eggs, covers them, and leaves; the sun warms the eggs; the embryo feeds on food stored in the egg; hatch in about 2 months. Box turtles can live up to 100 years. Iguanas live in warm climates and bask; in Florida cold snaps (about 40°F) they can't move and fall from trees until they warm up.",
+        "diagram": {
+          "type": "reptile_life_cycle",
+          "spec": "Circular diagram: egg → hatchling → juvenile → adult, with a box turtle nest drawn under the egg stage (sandy hole, 3–8 eggs)."
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Birds and the robin",
+        "body": [
+          "Birds are the only animals with feathers; they have wings, two legs, lungs, and hard-shelled eggs; about 9,700 species. The ostrich and penguin can't fly.",
+          "Migration: the Arctic tern flies about 11,000 miles each way (about 22,000 round trip).",
+          "Robin: in spring it migrates north and builds a nest of mud and grass; lays 3–6 blue eggs; parents share warming and turning; hatch in about 2 weeks.",
+          "Robin order: birth → parents feed → pushed from nest → stay near nest first summer → migrate south for winter. Most common defense: flying in flocks."
+        ],
+        "tapToHear": "Birds are the only animals with feathers; they have wings, two legs, lungs, and hard-shelled eggs; about 9,700 species. The ostrich and penguin can't fly. Migration: the Arctic tern flies about 11,000 miles each way (about 22,000 round trip). Robin: in spring it migrates north and builds a nest of mud and grass; lays 3–6 blue eggs; parents share warming and turning; hatch in about 2 weeks. Robin order: birth → parents feed → pushed from nest → stay near nest first summer → migrate south for winter. Most common defense: flying in flocks.",
+        "diagram": {
+          "type": "robin_life_cycle",
+          "spec": "Flow: birth (egg) → parents feed → pushed from nest → stay near nest first summer → migrate south for winter."
+        }
+      },
+      {
+        "kind": "solo_flight",
+        "title": "Solo flight",
+        "prompt": "Which animals are the only ones with feathers?",
+        "answer": "birds",
+        "hintsAllowed": false,
+        "note": "One no-hint check before Monarch.",
+        "tapToHear": "Which animals are the only ones with feathers?"
+      }
+    ],
+    "screenCount": 4,
+    "endOfLessonCheckoff": {
+      "kind": "monarch_checkoff",
+      "label": "I watched/completed this in Monarch",
+      "monarchMedia": [
+        "Video 0:45 (reptiles) with transcript",
+        "Photos"
+      ],
+      "loggedTo": "Parent Page",
+      "proofQuestion": false
+    }
+  },
+  "dailyReviewBank": {
+    "facts": [
+      {
+        "format": "matching",
+        "subject": "Science",
+        "skill": "reptile and bird vocabulary",
+        "prompt": "Match each word to its meaning.",
+        "pairs": [
+          [
+            "ectothermic",
+            "any animal whose regulation of body temperature depends on external sources"
+          ],
+          [
+            "embryo",
+            "an unborn or unhatched offspring that is still developing"
+          ],
+          [
+            "migrate",
+            "to move from one region to another according to the seasons"
+          ]
+        ],
+        "tapToHear": "Match each word to its meaning."
+      },
+      {
+        "format": "ordering",
+        "subject": "Science",
+        "skill": "reptile life cycle",
+        "prompt": "Put the reptile life cycle in order.",
+        "items": [
+          "juvenile",
+          "egg",
+          "adult",
+          "hatchling"
+        ],
+        "answer": [
+          "egg",
+          "hatchling",
+          "juvenile",
+          "adult"
+        ],
+        "tapToHear": "Put the reptile life cycle in order."
+      },
+      {
+        "format": "ordering",
+        "subject": "Science",
+        "skill": "robin life cycle",
+        "prompt": "Put the robin's life cycle in order.",
+        "items": [
+          "migrate south for winter",
+          "birth",
+          "pushed from nest",
+          "parents feed",
+          "stay near nest first summer"
+        ],
+        "answer": [
+          "birth",
+          "parents feed",
+          "pushed from nest",
+          "stay near nest first summer",
+          "migrate south for winter"
+        ],
+        "tapToHear": "Put the robin's life cycle in order."
+      },
+      {
+        "format": "true_false_fix_it",
+        "subject": "Science",
+        "skill": "reptile eggs",
+        "prompt": "True or false? Reptiles must lay their eggs in water.",
+        "answer": "False",
+        "fix": "Reptiles don't rely on water to reproduce; their eggs are laid on land.",
+        "tapToHear": "True or false? Reptiles must lay their eggs in water."
+      },
+      {
+        "format": "recall_before_choices",
+        "subject": "Science",
+        "skill": "bird defense",
+        "prompt": "What is the most common defense of birds?",
+        "answer": "flying in flocks",
+        "tapToHear": "What is the most common defense of birds?"
+      }
+    ],
+    "problemSolving": [
+      {
+        "format": "tap_choice",
+        "subject": "Science",
+        "skill": "iguanas in cold",
+        "prompt": "Why do iguanas fall from trees in a cold snap?",
+        "answer": "Iguanas are ectothermic, so in the cold they can't move and fall until they warm up.",
+        "rubric": [
+          "answer",
+          "reason"
+        ],
+        "tapToHear": "Why do iguanas fall from trees in a cold snap?",
+        "originalFormat": "explain_why",
+        "choices": [
+          "Iguanas are endothermic, so they climb down on purpose to find warm rocks.",
+          "Iguanas fall because cold makes the tree branches slippery.",
+          "Iguanas are ectothermic, so in the cold they can't move and fall until they warm up."
+        ],
+        "correctIndex": 2
+      },
+      {
+        "format": "tap_choice",
+        "subject": "Science",
+        "skill": "essay drill: answer, reason, unit detail",
+        "prompt": "How does a box turtle's shell protect it as it grows?",
+        "rubric": [
+          "answer: the shell hardens and protects",
+          "reason: soft shell at hatching",
+          "unit detail: hardens within a year; can retract its head"
+        ],
+        "source": "Silas essay practice style from missed-skills.md",
+        "tapToHear": "How does a box turtle's shell protect it as it grows?",
+        "originalFormat": "answer_the_question",
+        "answer": "A box turtle hatches with a soft shell, and the shell hardens within a year so it can protect the turtle, which can also pull its head inside.",
+        "choices": [
+          "A box turtle hatches with a soft shell, and the shell hardens within a year so it can protect the turtle, which can also pull its head inside.",
+          "A box turtle hatches with a hard shell that slowly softens as it grows, so older turtles hide under rocks.",
+          "A box turtle has no shell when it hatches and grows one only after it becomes an adult."
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  "sourceNotes": "method-notes/silas/reptiles-and-birds.md"
+}

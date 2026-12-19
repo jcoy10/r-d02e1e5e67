@@ -1,0 +1,249 @@
+{
+  "student": "Jordyn",
+  "slug": "nuclear-reactions",
+  "subject": "Science",
+  "course": "Integrated Physics and Chemistry",
+  "unit": "Nuclear Changes (Matter and Change)",
+  "monarchLesson": "Nuclear Reactions",
+  "scheduledDate": "2027-01-05",
+  "kidFacingSection": "Today's Lessons",
+  "learn": {
+    "curiosityHook": "If half of a radioactive sample decays in a set time, why does some of it never seem to disappear?",
+    "screens": [
+      {
+        "kind": "vocab",
+        "title": "Nuclear reaction words",
+        "body": [
+          "Tap each word to hear its meaning."
+        ],
+        "tapToHear": "Nuclear reaction words.",
+        "vocab": [
+          {
+            "term": "transmutation",
+            "definition": "the change of one chemical element into another by nuclear decay or radioactive bombardment"
+          },
+          {
+            "term": "parent element",
+            "definition": "the substance that decays in a nuclear transmutation"
+          },
+          {
+            "term": "daughter element",
+            "definition": "the new element produced along with a decay particle in a nuclear transmutation"
+          },
+          {
+            "term": "half-life",
+            "definition": "the time required for the decay of one-half of the atoms in a sample of radioactive material"
+          }
+        ]
+      },
+      {
+        "kind": "teach",
+        "title": "Balancing nuclear equations",
+        "body": [
+          "Nuclear equations involve only the nucleus.",
+          "Balancing: the sums of mass numbers (A) and atomic numbers (Z; beta = −1) are equal on both sides. Solve for A and Z, then find the element on the periodic table.",
+          "Alpha decay: A − 4, Z − 2. Beta decay: A stays the same, Z + 1."
+        ],
+        "tapToHear": "Nuclear equations involve only the nucleus. Balancing: the sums of mass numbers (A) and atomic numbers (Z; beta = −1) are equal on both sides. Solve for A and Z, then find the element on the periodic table. Alpha decay: A − 4, Z − 2. Beta decay: A stays the same, Z + 1.",
+        "diagram": {
+          "type": "decay_balance",
+          "spec": "Equation ²²⁶₈₈Ra → ⁴₂He + ᴬ_Z ?. Under it: A: 226 = 4 + A → 222; Z: 88 = 2 + Z → 86 → Rn. Alpha and beta rules in small side boxes."
+        },
+        "workedExample": {
+          "problem": "²²⁶₈₈Ra → ⁴₂He + ?",
+          "steps": [
+            "A: 226 − 4 = 222",
+            "Z: 88 − 2 = 86 → radon",
+            "²²²₈₆Rn"
+          ]
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Half-life",
+        "body": [
+          "Remaining after each half-life: 100% → 50 → 25 → 12.5 → 6.25 → 3.12 → 1.56 → less than 1% at 7 half-lives; it is never fully gone.",
+          "Examples: Th-234 24.5 days; Pa-234 1.14 min; U-238 4.5 billion years; C-14 about 5,700 years (carbon dating compares C-14 to C-12)."
+        ],
+        "tapToHear": "Remaining after each half-life: 100% → 50 → 25 → 12.5 → 6.25 → 3.12 → 1.56 → less than 1% at 7 half-lives; it is never fully gone. Examples: Th-234 24.5 days; Pa-234 1.14 min; U-238 4.5 billion years; C-14 about 5,700 years (carbon dating compares C-14 to C-12).",
+        "workedExample": {
+          "problem": "80 g after 3 half-lives",
+          "steps": [
+            "80 → 40 → 20 → 10 g"
+          ]
+        }
+      },
+      {
+        "kind": "solo_flight",
+        "title": "Solo flight",
+        "prompt": "In alpha decay, by how much do the mass number and atomic number of the parent change?",
+        "answer": "mass number −4, atomic number −2",
+        "hintsAllowed": false,
+        "note": "One no-hint check before Monarch.",
+        "tapToHear": "In alpha decay, by how much do the mass number and atomic number of the parent change?"
+      }
+    ],
+    "screenCount": 4,
+    "endOfLessonCheckoff": {
+      "kind": "monarch_checkoff",
+      "label": "I watched/completed this in Monarch",
+      "monarchMedia": [
+        "Video 0:56 \"Nuclear Reactions\"",
+        "Decay diagram",
+        "Periodic table in lesson"
+      ],
+      "loggedTo": "Parent Page",
+      "proofQuestion": false
+    }
+  },
+  "dailyReviewBank": {
+    "facts": [
+      {
+        "format": "matching",
+        "subject": "Science",
+        "skill": "nuclear reaction vocabulary",
+        "prompt": "Match each word to its definition.",
+        "pairs": [
+          [
+            "transmutation",
+            "the change of one chemical element into another by nuclear decay or radioactive bombardment"
+          ],
+          [
+            "parent element",
+            "the substance that decays in a nuclear transmutation"
+          ],
+          [
+            "daughter element",
+            "the new element produced along with a decay particle in a nuclear transmutation"
+          ],
+          [
+            "half-life",
+            "the time required for the decay of one-half of the atoms in a sample of radioactive material"
+          ]
+        ],
+        "tapToHear": "Match each word to its definition."
+      },
+      {
+        "format": "build_it",
+        "subject": "Science",
+        "skill": "balancing rules",
+        "prompt": "Build the balancing rules for alpha and beta decay.",
+        "stepsInOrder": [
+          "Alpha decay: A − 4, Z − 2",
+          "Beta decay: A same, Z + 1"
+        ],
+        "tapToHear": "Build the balancing rules for alpha and beta decay."
+      },
+      {
+        "format": "ordering",
+        "subject": "Science",
+        "skill": "half-life remaining",
+        "prompt": "Put the percent remaining in order as half-lives pass.",
+        "items": [
+          "12.5%",
+          "100%",
+          "25%",
+          "50%",
+          "6.25%"
+        ],
+        "answer": [
+          "100%",
+          "50%",
+          "25%",
+          "12.5%",
+          "6.25%"
+        ],
+        "tapToHear": "Put the percent remaining in order as half-lives pass."
+      },
+      {
+        "format": "recall_before_choices",
+        "subject": "Science",
+        "skill": "carbon dating",
+        "prompt": "About how long is the half-life of C-14?",
+        "answer": "about 5,700 years",
+        "tapToHear": "About how long is the half-life of C-14?"
+      }
+    ],
+    "problemSolving": [
+      {
+        "subject": "Science",
+        "skill": "alpha decay daughter",
+        "level": "medium",
+        "prompt": "Find the daughter element when ²²²₈₆Rn undergoes alpha decay.",
+        "steps": [
+          {
+            "step": "Mass number A − 4",
+            "answer": "218",
+            "hint": "222 − 4.",
+            "reasonIfShown": "Alpha particle carries away 4."
+          },
+          {
+            "step": "Atomic number Z − 2",
+            "answer": "84",
+            "hint": "86 − 2.",
+            "reasonIfShown": "Alpha particle carries away 2 protons."
+          },
+          {
+            "step": "Find the element",
+            "answer": "polonium (Po)",
+            "hint": "Z = 84 on the periodic table.",
+            "reasonIfShown": "Element is identified by atomic number."
+          }
+        ],
+        "answer": "²¹⁸₈₄Po",
+        "mode": "step_by_step"
+      },
+      {
+        "subject": "Science",
+        "skill": "beta decay daughter",
+        "level": "medium",
+        "prompt": "Find the daughter element when ²¹⁰₈₂Pb undergoes beta decay.",
+        "steps": [
+          {
+            "step": "Mass number stays the same",
+            "answer": "210",
+            "hint": "Beta particle has negligible mass.",
+            "reasonIfShown": "A same."
+          },
+          {
+            "step": "Atomic number Z + 1",
+            "answer": "83",
+            "hint": "82 + 1.",
+            "reasonIfShown": "A neutron becomes a proton."
+          },
+          {
+            "step": "Find the element",
+            "answer": "bismuth (Bi)",
+            "hint": "Z = 83.",
+            "reasonIfShown": "Element is identified by atomic number."
+          }
+        ],
+        "answer": "²¹⁰₈₃Bi",
+        "mode": "step_by_step"
+      },
+      {
+        "subject": "Science",
+        "skill": "half-life amount remaining",
+        "level": "tricky",
+        "prompt": "A 96 g sample has a half-life of 5 days. How much remains after 20 days?",
+        "steps": [
+          {
+            "step": "Count half-lives",
+            "answer": "4",
+            "hint": "20 ÷ 5 = 4.",
+            "reasonIfShown": "Each half-life cuts the sample in half."
+          },
+          {
+            "step": "Halve each time",
+            "answer": "96 → 48 → 24 → 12 → 6",
+            "hint": "Four halvings.",
+            "reasonIfShown": "One halving per half-life."
+          }
+        ],
+        "answer": "6 g",
+        "mode": "step_by_step"
+      }
+    ]
+  },
+  "sourceNotes": "method-notes/jordyn/nuclear-reactions.md"
+}

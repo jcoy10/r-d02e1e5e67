@@ -1,0 +1,174 @@
+{
+  "student": "Jordyn",
+  "slug": "effective-transitions",
+  "subject": "Language Arts",
+  "course": "English 1",
+  "unit": "Paragraph Structure and Transitions",
+  "monarchLesson": "Effective Transitions",
+  "scheduledDate": "2027-01-04",
+  "kidFacingSection": "Today's Lessons",
+  "learn": {
+    "curiosityHook": "What holds a paragraph together the way cement holds bricks?",
+    "screens": [
+      {
+        "kind": "vocab",
+        "title": "Transition",
+        "body": [
+          "transition — a word, phrase, or sentence that logically connects one idea to another in a piece of writing",
+          "Monarch's picture: \"Transitions are the cement between bricks.\""
+        ],
+        "tapToHear": "transition — a word, phrase, or sentence that logically connects one idea to another in a piece of writing Monarch's picture: \"Transitions are the cement between bricks.\"",
+        "vocab": [
+          {
+            "term": "transition",
+            "definition": "a word, phrase, or sentence that logically connects one idea to another in a piece of writing"
+          }
+        ]
+      },
+      {
+        "kind": "teach",
+        "title": "Categories of transitions",
+        "body": [
+          "Similarities: also, in the same way, just as, likewise, similarly, so too.",
+          "Differences: although, however, on the other hand, nevertheless, conversely, but, yet.",
+          "Cause & effect: as a result, because, consequently, therefore. Time: after, finally, first/second, in the meantime, next, then.",
+          "Place/position: above, beside, between, here, there. Example: for example, for instance, specifically, to illustrate.",
+          "Add information: besides, furthermore, in addition, what's more. Summarize/conclude: all in all, in conclusion, in short, thus."
+        ],
+        "tapToHear": "Similarities: also, in the same way, just as, likewise, similarly, so too. Differences: although, however, on the other hand, nevertheless, conversely, but, yet. Cause & effect: as a result, because, consequently, therefore. Time: after, finally, first/second, in the meantime, next, then. Place/position: above, beside, between, here, there. Example: for example, for instance, specifically, to illustrate. Add information: besides, furthermore, in addition, what's more. Summarize/conclude: all in all, in conclusion, in short, thus.",
+        "diagram": {
+          "type": "transition_category_chart",
+          "spec": "Eight labeled boxes (Similarities, Differences, Cause & effect, Time, Place/position, Example, Add information, Summarize/conclude), each listing Monarch's example transitions."
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Within and between paragraphs",
+        "body": [
+          "Transitions work within paragraphs and between paragraphs.",
+          "The best transitions between paragraphs reuse important ideas from the previous paragraph.",
+          "If there is no connection, rethink the main points."
+        ],
+        "tapToHear": "Transitions work within paragraphs and between paragraphs. The best transitions between paragraphs reuse important ideas from the previous paragraph. If there is no connection, rethink the main points."
+      },
+      {
+        "kind": "solo_flight",
+        "title": "Solo flight",
+        "prompt": "Which category does \"consequently\" belong to: Time, or Cause & effect?",
+        "answer": "Cause & effect",
+        "hintsAllowed": false,
+        "note": "One no-hint check before Monarch.",
+        "tapToHear": "Which category does \"consequently\" belong to: Time, or Cause & effect?"
+      }
+    ],
+    "screenCount": 4,
+    "endOfLessonCheckoff": {
+      "kind": "monarch_checkoff",
+      "label": "I watched/completed this in Monarch",
+      "monarchMedia": [
+        "Video 1:44 with transcript",
+        "Example essays",
+        "Teacher-graded writing (paragraph with 3+ transitions) — done in Monarch"
+      ],
+      "loggedTo": "Parent Page",
+      "proofQuestion": false
+    }
+  },
+  "dailyReviewBank": {
+    "facts": [
+      {
+        "format": "recall_before_choices",
+        "subject": "Language Arts",
+        "skill": "transition definition",
+        "prompt": "What is a transition?",
+        "answer": "a word, phrase, or sentence that logically connects one idea to another in a piece of writing",
+        "tapToHear": "What is a transition?"
+      },
+      {
+        "format": "sorting",
+        "subject": "Language Arts",
+        "skill": "transition categories",
+        "prompt": "Sort each transition into its category.",
+        "groups": {
+          "Similarities": [
+            "likewise",
+            "similarly"
+          ],
+          "Differences": [
+            "however",
+            "on the other hand"
+          ],
+          "Cause & effect": [
+            "therefore",
+            "as a result"
+          ],
+          "Time": [
+            "next",
+            "in the meantime"
+          ],
+          "Example": [
+            "for instance",
+            "to illustrate"
+          ],
+          "Summarize/conclude": [
+            "in short",
+            "all in all"
+          ]
+        },
+        "tapToHear": "Sort each transition into its category."
+      },
+      {
+        "format": "matching",
+        "subject": "Language Arts",
+        "skill": "pick the transition",
+        "prompt": "Match each pair of ideas to the transition type that connects them.",
+        "pairs": [
+          [
+            "It rained all night. ___ the game was canceled.",
+            "cause & effect (therefore)"
+          ],
+          [
+            "Cats sleep most of the day. ___, dogs need long walks.",
+            "difference (On the other hand)"
+          ],
+          [
+            "Mix the flour. ___ add the eggs.",
+            "time (Next)"
+          ]
+        ],
+        "tapToHear": "Match each pair of ideas to the transition type that connects them."
+      }
+    ],
+    "problemSolving": [
+      {
+        "format": "tap_choice",
+        "subject": "Language Arts",
+        "skill": "between paragraphs",
+        "prompt": "What makes the best transition between two paragraphs?",
+        "answer": "It reuses important ideas from the previous paragraph to connect them logically.",
+        "rubric": [
+          "answer",
+          "reason"
+        ],
+        "tapToHear": "What makes the best transition between two paragraphs?",
+        "originalFormat": "explain_why",
+        "choices": [
+          "It introduces a completely new topic so the reader is surprised.",
+          "It repeats the last sentence of the previous paragraph word for word.",
+          "It reuses important ideas from the previous paragraph to connect them logically."
+        ],
+        "correctIndex": 2
+      },
+      {
+        "format": "true_false_fix_it",
+        "subject": "Language Arts",
+        "skill": "transition fit",
+        "prompt": "True or false? \"For example\" is a good transition to show a contrast.",
+        "answer": "False",
+        "fix": "\"For example\" introduces an example; use a difference transition such as \"however\" for a contrast.",
+        "tapToHear": "True or false? \"For example\" is a good transition to show a contrast."
+      }
+    ]
+  },
+  "sourceNotes": "method-notes/jordyn/effective-transitions.md"
+}

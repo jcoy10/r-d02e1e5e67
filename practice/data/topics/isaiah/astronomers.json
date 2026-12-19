@@ -1,0 +1,291 @@
+{
+  "student": "Isaiah",
+  "slug": "astronomers",
+  "subject": "Science",
+  "course": "General Science I",
+  "unit": "Earth in Space",
+  "monarchLesson": "Astronomers",
+  "scheduledDate": "2027-01-05",
+  "kidFacingSection": "Today's Lessons",
+  "learn": {
+    "curiosityHook": "For about 1,500 years almost everyone believed the Earth sat still at the center — what changed their minds?",
+    "screens": [
+      {
+        "kind": "vocab",
+        "title": "Astronomer words (part 1)",
+        "body": [
+          "Tap each word to hear its meaning."
+        ],
+        "tapToHear": "Astronomer words.",
+        "vocab": [
+          {
+            "term": "heliocentric theory",
+            "definition": "having or representing the sun as the center"
+          },
+          {
+            "term": "ellipse",
+            "definition": "oval having both ends alike"
+          },
+          {
+            "term": "orbit",
+            "definition": "path of the Earth or any planet around the sun"
+          },
+          {
+            "term": "aphelion",
+            "definition": "point in a planet's orbit that is farthest from the sun"
+          },
+          {
+            "term": "perihelion",
+            "definition": "point in a planet's orbit that is nearest the sun"
+          },
+          {
+            "term": "revolution",
+            "definition": "movement around some point in a circle or curve"
+          },
+          {
+            "term": "rotate",
+            "definition": "to move around a center or axis"
+          },
+          {
+            "term": "gravitation",
+            "definition": "force or pull in the universe that makes heavenly bodies tend to move toward each other"
+          }
+        ]
+      },
+      {
+        "kind": "teach",
+        "title": "From Ptolemy to Copernicus",
+        "body": [
+          "Ptolemy (AD 160) taught the geocentric theory, accepted for about 1,500 years.",
+          "Copernicus (1473–1543, Poland) taught the heliocentric theory in his treatise \"On the Revolutions of the Heavenly Bodies\" (1543). He thought orbits were circles, which was inaccurate.",
+          "Principle: the simplest explanation that accounts for all observations and information is usually correct.",
+          "Earth's period of revolution is a year; its rotation is a day. Rotate is not the same as revolve."
+        ],
+        "tapToHear": "Ptolemy (AD 160) taught the geocentric theory, accepted for about 1,500 years. Copernicus (1473–1543, Poland) taught the heliocentric theory in his treatise \"On the Revolutions of the Heavenly Bodies\" (1543). He thought orbits were circles, which was inaccurate. Principle: the simplest explanation that accounts for all observations and information is usually correct. Earth's period of revolution is a year; its rotation is a day. Rotate is not the same as revolve.",
+        "diagram": {
+          "type": "orbit_ellipse",
+          "spec": "Ellipse with the sun at one focus; farthest point labeled aphelion, nearest point labeled perihelion; small Earth with a curved arrow around itself labeled rotate (day) and an arrow along the orbit labeled revolve (year)."
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Brahe, Kepler, Galileo, Newton, and telescopes",
+        "body": [
+          "Tycho Brahe (1546–1601) made very accurate naked-eye data and mapped about 1,000 stars.",
+          "Kepler used Brahe's and Copernicus's data: planets move in an ellipse with the sun at a focus; founder of physical astronomy.",
+          "Galileo (1564–1642), \"Father of Modern Science,\" was the first to use a telescope for astronomy; he saw the moon's surface features and four moons of Jupiter.",
+          "Newton (1642–1727): Law of Universal Gravitation, three Laws of Motion, first reflecting telescope.",
+          "Refracting telescope: a lens gathers and focuses light. Reflecting telescope: a mirror gathers and focuses light. Other tools: spectroscope, radio telescope, camera."
+        ],
+        "tapToHear": "Tycho Brahe (1546–1601) made very accurate naked-eye data and mapped about 1,000 stars. Kepler used Brahe's and Copernicus's data: planets move in an ellipse with the sun at a focus; founder of physical astronomy. Galileo (1564–1642), \"Father of Modern Science,\" was the first to use a telescope for astronomy; he saw the moon's surface features and four moons of Jupiter. Newton (1642–1727): Law of Universal Gravitation, three Laws of Motion, first reflecting telescope. Refracting telescope: a lens gathers and focuses light. Reflecting telescope: a mirror gathers and focuses light. Other tools: spectroscope, radio telescope, camera.",
+        "diagram": {
+          "type": "refracting_vs_reflecting",
+          "spec": "Two tube drawings: refractor with objective lens at the front bending light to the eyepiece; reflector with curved mirror at the back reflecting light to the eyepiece. Labels: objective lens, mirror, eyepiece (ocular)."
+        },
+        "vocab": [
+          {
+            "term": "refracting telescope",
+            "definition": "telescope in which a lens gathers and focuses light and the resulting image is magnified by the eyepiece"
+          },
+          {
+            "term": "reflecting telescope",
+            "definition": "telescope in which a mirror gathers and focuses light and the resulting image is magnified by the eyepiece"
+          },
+          {
+            "term": "eyepiece",
+            "definition": "lens, or set of lenses, in a telescope or microscope that is nearest the eye of the user"
+          },
+          {
+            "term": "ocular",
+            "definition": "eyepiece of a telescope or microscope"
+          }
+        ]
+      },
+      {
+        "kind": "solo_flight",
+        "title": "Solo flight",
+        "prompt": "Which gathers and focuses light in a reflecting telescope: a lens or a mirror?",
+        "answer": "a mirror",
+        "hintsAllowed": false,
+        "note": "One no-hint check before Monarch.",
+        "tapToHear": "Which gathers and focuses light in a reflecting telescope: a lens or a mirror?"
+      }
+    ],
+    "screenCount": 4,
+    "endOfLessonCheckoff": {
+      "kind": "monarch_checkoff",
+      "label": "I watched/completed this in Monarch",
+      "monarchMedia": [
+        "Video 1:43 \"How We Discovered the Sun Is the Center\"",
+        "Long two-part reading with diagrams"
+      ],
+      "loggedTo": "Parent Page",
+      "proofQuestion": false
+    }
+  },
+  "dailyReviewBank": {
+    "facts": [
+      {
+        "format": "matching",
+        "subject": "Science",
+        "skill": "astronomer vocabulary",
+        "prompt": "Match each word to its definition.",
+        "pairs": [
+          [
+            "aphelion",
+            "point in a planet's orbit that is farthest from the sun"
+          ],
+          [
+            "perihelion",
+            "point in a planet's orbit that is nearest the sun"
+          ],
+          [
+            "ellipse",
+            "oval having both ends alike"
+          ],
+          [
+            "heliocentric theory",
+            "having or representing the sun as the center"
+          ],
+          [
+            "treatise",
+            "formal written work dealing with some subject"
+          ]
+        ],
+        "tapToHear": "Match each word to its definition."
+      },
+      {
+        "format": "matching",
+        "subject": "Science",
+        "skill": "astronomers and contributions",
+        "prompt": "Match each astronomer to his contribution.",
+        "pairs": [
+          [
+            "Ptolemy",
+            "geocentric theory"
+          ],
+          [
+            "Copernicus",
+            "heliocentric theory; \"On the Revolutions of the Heavenly Bodies\""
+          ],
+          [
+            "Tycho Brahe",
+            "very accurate naked-eye data; about 1,000 stars mapped"
+          ],
+          [
+            "Kepler",
+            "planets move in an ellipse with the sun at a focus"
+          ],
+          [
+            "Galileo",
+            "first to use a telescope for astronomy"
+          ],
+          [
+            "Newton",
+            "Law of Universal Gravitation; first reflecting telescope"
+          ]
+        ],
+        "tapToHear": "Match each astronomer to his contribution."
+      },
+      {
+        "format": "ordering",
+        "subject": "Science",
+        "skill": "order of astronomers",
+        "prompt": "Put the astronomers in time order.",
+        "items": [
+          "Newton",
+          "Ptolemy",
+          "Kepler",
+          "Copernicus",
+          "Galileo"
+        ],
+        "answer": [
+          "Ptolemy",
+          "Copernicus",
+          "Kepler",
+          "Galileo",
+          "Newton"
+        ],
+        "tapToHear": "Put the astronomers in time order."
+      },
+      {
+        "format": "sorting",
+        "subject": "Science",
+        "skill": "refracting vs reflecting",
+        "prompt": "Sort each clue into Refracting telescope or Reflecting telescope.",
+        "groups": {
+          "Refracting telescope": [
+            "objective lens",
+            "image inverted",
+            "largest about 40-inch (Yerkes)"
+          ],
+          "Reflecting telescope": [
+            "mirror gathers light",
+            "no color edge",
+            "easier to make large mirrors (200-inch Palomar)",
+            "first built by Newton"
+          ]
+        },
+        "tapToHear": "Sort each clue into Refracting telescope or Reflecting telescope."
+      },
+      {
+        "format": "true_false_fix_it",
+        "subject": "Science",
+        "skill": "rotate vs revolve",
+        "prompt": "True or false? The Earth's rotation causes the year.",
+        "answer": "False",
+        "fix": "The Earth's rotation causes the day; its revolution causes the year.",
+        "tapToHear": "True or false? The Earth's rotation causes the year."
+      },
+      {
+        "format": "recall_before_choices",
+        "subject": "Science",
+        "skill": "telescope tools",
+        "prompt": "Which tool tells the composition of stars by their spectrum?",
+        "answer": "spectroscope",
+        "tapToHear": "Which tool tells the composition of stars by their spectrum?"
+      }
+    ],
+    "problemSolving": [
+      {
+        "format": "tap_choice",
+        "subject": "Science",
+        "skill": "simplest explanation",
+        "prompt": "Which statement gives the principle about the simplest explanation?",
+        "answer": "The simplest explanation that accounts for all observations and information is usually correct.",
+        "rubric": [
+          "answer",
+          "unit detail"
+        ],
+        "tapToHear": "Which statement gives the principle about the simplest explanation?",
+        "originalFormat": "explain_why",
+        "choices": [
+          "The simplest explanation that accounts for all observations and information is usually correct.",
+          "The most detailed explanation is usually correct, even if it leaves out some observations.",
+          "The explanation that most scientists agree on is always correct."
+        ],
+        "correctIndex": 0
+      },
+      {
+        "format": "tap_choice",
+        "subject": "Science",
+        "skill": "gravitation",
+        "prompt": "How does distance affect gravitation?",
+        "answer": "Every object pulls every other, and the farther apart they are, the weaker the pull.",
+        "rubric": [
+          "answer",
+          "reason"
+        ],
+        "tapToHear": "How does distance affect gravitation?",
+        "originalFormat": "explain_why",
+        "choices": [
+          "Every object pulls every other, and the farther apart they are, the stronger the pull.",
+          "Every object pulls every other, and the farther apart they are, the weaker the pull.",
+          "Only very large objects pull on other objects, and distance does not change the pull."
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "sourceNotes": "method-notes/isaiah/astronomers.md"
+}

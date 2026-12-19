@@ -1,0 +1,4178 @@
+{
+  "student": "Jordyn",
+  "range": "2027-01-04 to 2027-01-15",
+  "builtOn": "2026-12-18 Friday Night Prep",
+  "organization": {
+    "todaysLessons": "organized by today's Monarch lessons/subjects (Learn)",
+    "dailyReview": "Facts + Problem solving, mixed across subjects",
+    "kidFacingLabels": [
+      "Today's Lessons",
+      "Daily Review",
+      "Bible & Catechism"
+    ]
+  },
+  "topicFiles": [
+    "topics/jordyn/absolute-value-functions.json",
+    "topics/jordyn/effective-transitions.json",
+    "topics/jordyn/environment-and-society.json",
+    "topics/jordyn/historical-perspectives.json",
+    "topics/jordyn/linear-equations.json",
+    "topics/jordyn/nuclear-energy.json",
+    "topics/jordyn/nuclear-reactions.json",
+    "topics/jordyn/radioactivity.json",
+    "topics/jordyn/slope-intercept-form.json",
+    "topics/jordyn/slope.json"
+  ],
+  "days": [
+    {
+      "date": "2027-01-04",
+      "weekday": "Monday",
+      "todaysLessons": {
+        "label": "Today's Lessons",
+        "organizedBy": "today's Monarch lessons/subjects",
+        "groups": [
+          {
+            "subject": "Science",
+            "course": "Integrated Physics and Chemistry",
+            "monarchLesson": "Radioactivity",
+            "topicFile": "topics/jordyn/radioactivity.json",
+            "screenCount": 4,
+            "monarchCheckoff": true
+          },
+          {
+            "subject": "Language Arts",
+            "course": "English 1",
+            "monarchLesson": "Effective Transitions",
+            "topicFile": "topics/jordyn/effective-transitions.json",
+            "screenCount": 4,
+            "monarchCheckoff": true
+          },
+          {
+            "subject": "Mathematics",
+            "course": "Algebra I Fundamentals",
+            "monarchLesson": "Slope",
+            "topicFile": "topics/jordyn/slope.json",
+            "screenCount": 4,
+            "monarchCheckoff": true
+          }
+        ]
+      },
+      "dailyReview": {
+        "label": "Daily Review",
+        "mixed": true,
+        "topicsIncluded": [
+          "radioactivity",
+          "effective-transitions",
+          "slope"
+        ],
+        "facts": {
+          "label": "Facts",
+          "goal": "modest daily goal (set at launch)",
+          "items": [
+            {
+              "format": "matching",
+              "subject": "Science",
+              "skill": "radiation vocabulary",
+              "prompt": "Match each word to its definition.",
+              "pairs": [
+                [
+                  "alpha particle",
+                  "particle radiating from the nucleus of some atoms; identical to a helium nucleus"
+                ],
+                [
+                  "beta particle",
+                  "negative particle identical to an electron but radiating from a decaying nucleus"
+                ],
+                [
+                  "gamma ray",
+                  "high-intensity electromagnetic wave of energy radiating from some decaying nuclei"
+                ],
+                [
+                  "isotope",
+                  "one of two or more atoms of the same element with different masses due to different numbers of neutrons"
+                ]
+              ],
+              "tapToHear": "Match each word to its definition.",
+              "topic": "radioactivity"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Language Arts",
+              "skill": "transition definition",
+              "prompt": "What is a transition?",
+              "answer": "a word, phrase, or sentence that logically connects one idea to another in a piece of writing",
+              "tapToHear": "What is a transition?",
+              "topic": "effective-transitions"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Mathematics",
+              "skill": "slope definition",
+              "prompt": "What is slope?",
+              "answer": "the rate of change of a line; change in y over change in x; rise over run",
+              "tapToHear": "What is slope?",
+              "topic": "slope"
+            },
+            {
+              "format": "sorting",
+              "subject": "Science",
+              "skill": "stopping materials",
+              "prompt": "Sort each by what stops it: Paper or skin / Thin metal / Feet of concrete or lead.",
+              "groups": {
+                "Paper or skin": [
+                  "alpha particle"
+                ],
+                "Thin metal": [
+                  "beta particle"
+                ],
+                "Feet of concrete or lead": [
+                  "gamma ray"
+                ]
+              },
+              "tapToHear": "Sort each by what stops it: Paper or skin / Thin metal / Feet of concrete or lead.",
+              "topic": "radioactivity"
+            },
+            {
+              "format": "sorting",
+              "subject": "Language Arts",
+              "skill": "transition categories",
+              "prompt": "Sort each transition into its category.",
+              "groups": {
+                "Similarities": [
+                  "likewise",
+                  "similarly"
+                ],
+                "Differences": [
+                  "however",
+                  "on the other hand"
+                ],
+                "Cause & effect": [
+                  "therefore",
+                  "as a result"
+                ],
+                "Time": [
+                  "next",
+                  "in the meantime"
+                ],
+                "Example": [
+                  "for instance",
+                  "to illustrate"
+                ],
+                "Summarize/conclude": [
+                  "in short",
+                  "all in all"
+                ]
+              },
+              "tapToHear": "Sort each transition into its category.",
+              "topic": "effective-transitions"
+            },
+            {
+              "format": "matching",
+              "subject": "Mathematics",
+              "skill": "slope types",
+              "prompt": "Match each line to its slope type.",
+              "pairs": [
+                [
+                  "rising left to right",
+                  "positive"
+                ],
+                [
+                  "falling left to right",
+                  "negative"
+                ],
+                [
+                  "horizontal",
+                  "0"
+                ],
+                [
+                  "vertical",
+                  "undefined"
+                ]
+              ],
+              "tapToHear": "Match each line to its slope type.",
+              "topic": "slope"
+            },
+            {
+              "format": "matching",
+              "subject": "Science",
+              "skill": "measuring devices",
+              "prompt": "Match each device to what it shows.",
+              "pairs": [
+                [
+                  "Wilson cloud chamber",
+                  "tracks showing direction, speed, and distance of charged particles"
+                ],
+                [
+                  "Geiger counter",
+                  "intensity of radiation in counts per minute"
+                ]
+              ],
+              "tapToHear": "Match each device to what it shows.",
+              "topic": "radioactivity"
+            },
+            {
+              "format": "matching",
+              "subject": "Language Arts",
+              "skill": "pick the transition",
+              "prompt": "Match each pair of ideas to the transition type that connects them.",
+              "pairs": [
+                [
+                  "It rained all night. ___ the game was canceled.",
+                  "cause & effect (therefore)"
+                ],
+                [
+                  "Cats sleep most of the day. ___, dogs need long walks.",
+                  "difference (On the other hand)"
+                ],
+                [
+                  "Mix the flour. ___ add the eggs.",
+                  "time (Next)"
+                ]
+              ],
+              "tapToHear": "Match each pair of ideas to the transition type that connects them.",
+              "topic": "effective-transitions"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Mathematics",
+              "skill": "two points same slope",
+              "prompt": "True or false? Different pairs of points on the same line can give different slopes.",
+              "answer": "False",
+              "fix": "Any two points on a line give the same slope.",
+              "tapToHear": "True or false? Different pairs of points on the same line can give different slopes.",
+              "topic": "slope"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Science",
+              "skill": "what identifies an element",
+              "prompt": "True or false? Isotopes of the same element have different numbers of protons.",
+              "answer": "False",
+              "fix": "Isotopes have the same number of protons but different numbers of neutrons.",
+              "tapToHear": "True or false? Isotopes of the same element have different numbers of protons.",
+              "topic": "radioactivity"
+            }
+          ],
+          "itemCount": 10
+        },
+        "problemSolving": {
+          "label": "Problem solving",
+          "goal": "modest daily goal (set at launch)",
+          "stepRules": {
+            "layout": "Full worked layout stays on screen and fills in as the student goes; current step highlighted.",
+            "wrongStepBlocks": true,
+            "firstMiss": "hint + retry (same step)",
+            "secondMiss": "show that step's correct value with a one-line reason; student types it in before continuing",
+            "afterHelpedStep": "fresh look-alike problem afterward; skill returns in 1-2 days",
+            "correctedValueCarriesForward": true,
+            "basicFactSlip": "a basic-fact slip inside a procedure goes to the Facts drill, not against the procedure skill",
+            "freshNumbers": "every appearance, including retries and review",
+            "ramp": "easy -> medium -> tricky (IXL-inspired), no score point drops"
+          },
+          "items": [
+            {
+              "format": "tap_choice",
+              "subject": "Science",
+              "skill": "why nuclei are unstable",
+              "prompt": "Why do larger nuclei tend to be unstable?",
+              "answer": "Electric repulsion between protons grows in larger nuclei until it overcomes the strong force.",
+              "rubric": [
+                "answer",
+                "reason"
+              ],
+              "tapToHear": "Why do larger nuclei tend to be unstable?",
+              "topic": "radioactivity",
+              "originalFormat": "explain_why",
+              "choices": [
+                "Electric repulsion between protons grows in larger nuclei until it overcomes the strong force.",
+                "The strong force grows faster than electric repulsion as nuclei get larger.",
+                "Larger nuclei have fewer protons, so there is nothing to hold them together."
+              ],
+              "correctIndex": 0
+            },
+            {
+              "format": "tap_choice",
+              "subject": "Language Arts",
+              "skill": "between paragraphs",
+              "prompt": "What makes the best transition between two paragraphs?",
+              "answer": "It reuses important ideas from the previous paragraph to connect them logically.",
+              "rubric": [
+                "answer",
+                "reason"
+              ],
+              "tapToHear": "What makes the best transition between two paragraphs?",
+              "topic": "effective-transitions",
+              "originalFormat": "explain_why",
+              "choices": [
+                "It introduces a completely new topic so the reader is surprised.",
+                "It reuses important ideas from the previous paragraph to connect them logically.",
+                "It repeats the last sentence of the previous paragraph word for word."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "slope from a graph (rise/run)",
+              "level": "easy",
+              "prompt": "A line rises 6 units as it runs 8 units to the right. What is its slope?",
+              "steps": [
+                {
+                  "step": "Write rise over run",
+                  "answer": "6/8",
+                  "hint": "slope = rise/run.",
+                  "reasonIfShown": "Rise is the change in y; run is the change in x."
+                },
+                {
+                  "step": "Simplify",
+                  "answer": "3/4",
+                  "hint": "Divide by 2.",
+                  "reasonIfShown": "Lowest terms."
+                }
+              ],
+              "answer": "3/4",
+              "mode": "step_by_step",
+              "topic": "slope"
+            },
+            {
+              "subject": "Science",
+              "skill": "count neutrons",
+              "level": "easy",
+              "prompt": "How many neutrons are in carbon-14 (atomic number 6)?",
+              "steps": [
+                {
+                  "step": "Neutrons = atomic mass − atomic number",
+                  "answer": "14 − 6",
+                  "hint": "Subtract.",
+                  "reasonIfShown": "Mass number counts protons + neutrons."
+                },
+                {
+                  "step": "Answer",
+                  "answer": "8",
+                  "hint": "14 − 6 = 8.",
+                  "reasonIfShown": "Carbon-14 has 8 neutrons."
+                }
+              ],
+              "answer": "8",
+              "mode": "step_by_step",
+              "topic": "radioactivity"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Language Arts",
+              "skill": "transition fit",
+              "prompt": "True or false? \"For example\" is a good transition to show a contrast.",
+              "answer": "False",
+              "fix": "\"For example\" introduces an example; use a difference transition such as \"however\" for a contrast.",
+              "tapToHear": "True or false? \"For example\" is a good transition to show a contrast.",
+              "topic": "effective-transitions"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "slope from two points",
+              "level": "medium",
+              "prompt": "Find the slope of the line through (−2, 5) and (4, −7).",
+              "steps": [
+                {
+                  "step": "Subtract y-values",
+                  "answer": "−12",
+                  "hint": "−7 − 5 = −12.",
+                  "reasonIfShown": "Same order for both subtractions."
+                },
+                {
+                  "step": "Subtract x-values",
+                  "answer": "6",
+                  "hint": "4 − (−2) = 6.",
+                  "reasonIfShown": "Subtracting a negative adds."
+                },
+                {
+                  "step": "Divide and simplify",
+                  "answer": "−2",
+                  "hint": "−12/6 = −2.",
+                  "reasonIfShown": "Falling line → negative slope."
+                }
+              ],
+              "answer": "−2",
+              "mode": "step_by_step",
+              "topic": "slope"
+            }
+          ],
+          "itemCount": 6
+        }
+      },
+      "catechismAndScripture": {
+        "label": "Bible & Catechism",
+        "note": "separate section"
+      },
+      "sessionRules": {
+        "timer": false,
+        "softCapMinutes": 20,
+        "overtimeMinutes": 10,
+        "hardStopMinutes": 30,
+        "unfinishedCarryOver": "unfinished items go first next day"
+      }
+    },
+    {
+      "date": "2027-01-05",
+      "weekday": "Tuesday",
+      "todaysLessons": {
+        "label": "Today's Lessons",
+        "organizedBy": "today's Monarch lessons/subjects",
+        "groups": [
+          {
+            "subject": "Science",
+            "course": "Integrated Physics and Chemistry",
+            "monarchLesson": "Nuclear Reactions",
+            "topicFile": "topics/jordyn/nuclear-reactions.json",
+            "screenCount": 4,
+            "monarchCheckoff": true
+          }
+        ]
+      },
+      "dailyReview": {
+        "label": "Daily Review",
+        "mixed": true,
+        "topicsIncluded": [
+          "radioactivity",
+          "effective-transitions",
+          "slope",
+          "nuclear-reactions"
+        ],
+        "facts": {
+          "label": "Facts",
+          "goal": "modest daily goal (set at launch)",
+          "items": [
+            {
+              "format": "matching",
+              "subject": "Science",
+              "skill": "nuclear reaction vocabulary",
+              "prompt": "Match each word to its definition.",
+              "pairs": [
+                [
+                  "transmutation",
+                  "the change of one chemical element into another by nuclear decay or radioactive bombardment"
+                ],
+                [
+                  "parent element",
+                  "the substance that decays in a nuclear transmutation"
+                ],
+                [
+                  "daughter element",
+                  "the new element produced along with a decay particle in a nuclear transmutation"
+                ],
+                [
+                  "half-life",
+                  "the time required for the decay of one-half of the atoms in a sample of radioactive material"
+                ]
+              ],
+              "tapToHear": "Match each word to its definition.",
+              "topic": "nuclear-reactions"
+            },
+            {
+              "format": "sorting",
+              "subject": "Science",
+              "skill": "stopping materials",
+              "prompt": "Sort each by what stops it: Paper or skin / Thin metal / Feet of concrete or lead.",
+              "groups": {
+                "Paper or skin": [
+                  "alpha particle"
+                ],
+                "Thin metal": [
+                  "beta particle"
+                ],
+                "Feet of concrete or lead": [
+                  "gamma ray"
+                ]
+              },
+              "tapToHear": "Sort each by what stops it: Paper or skin / Thin metal / Feet of concrete or lead.",
+              "topic": "radioactivity"
+            },
+            {
+              "format": "sorting",
+              "subject": "Language Arts",
+              "skill": "transition categories",
+              "prompt": "Sort each transition into its category.",
+              "groups": {
+                "Similarities": [
+                  "likewise",
+                  "similarly"
+                ],
+                "Differences": [
+                  "however",
+                  "on the other hand"
+                ],
+                "Cause & effect": [
+                  "therefore",
+                  "as a result"
+                ],
+                "Time": [
+                  "next",
+                  "in the meantime"
+                ],
+                "Example": [
+                  "for instance",
+                  "to illustrate"
+                ],
+                "Summarize/conclude": [
+                  "in short",
+                  "all in all"
+                ]
+              },
+              "tapToHear": "Sort each transition into its category.",
+              "topic": "effective-transitions"
+            },
+            {
+              "format": "matching",
+              "subject": "Mathematics",
+              "skill": "slope types",
+              "prompt": "Match each line to its slope type.",
+              "pairs": [
+                [
+                  "rising left to right",
+                  "positive"
+                ],
+                [
+                  "falling left to right",
+                  "negative"
+                ],
+                [
+                  "horizontal",
+                  "0"
+                ],
+                [
+                  "vertical",
+                  "undefined"
+                ]
+              ],
+              "tapToHear": "Match each line to its slope type.",
+              "topic": "slope"
+            },
+            {
+              "format": "build_it",
+              "subject": "Science",
+              "skill": "balancing rules",
+              "prompt": "Build the balancing rules for alpha and beta decay.",
+              "stepsInOrder": [
+                "Alpha decay: A − 4, Z − 2",
+                "Beta decay: A same, Z + 1"
+              ],
+              "tapToHear": "Build the balancing rules for alpha and beta decay.",
+              "topic": "nuclear-reactions"
+            },
+            {
+              "format": "matching",
+              "subject": "Science",
+              "skill": "measuring devices",
+              "prompt": "Match each device to what it shows.",
+              "pairs": [
+                [
+                  "Wilson cloud chamber",
+                  "tracks showing direction, speed, and distance of charged particles"
+                ],
+                [
+                  "Geiger counter",
+                  "intensity of radiation in counts per minute"
+                ]
+              ],
+              "tapToHear": "Match each device to what it shows.",
+              "topic": "radioactivity"
+            },
+            {
+              "format": "matching",
+              "subject": "Language Arts",
+              "skill": "pick the transition",
+              "prompt": "Match each pair of ideas to the transition type that connects them.",
+              "pairs": [
+                [
+                  "It rained all night. ___ the game was canceled.",
+                  "cause & effect (therefore)"
+                ],
+                [
+                  "Cats sleep most of the day. ___, dogs need long walks.",
+                  "difference (On the other hand)"
+                ],
+                [
+                  "Mix the flour. ___ add the eggs.",
+                  "time (Next)"
+                ]
+              ],
+              "tapToHear": "Match each pair of ideas to the transition type that connects them.",
+              "topic": "effective-transitions"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Mathematics",
+              "skill": "two points same slope",
+              "prompt": "True or false? Different pairs of points on the same line can give different slopes.",
+              "answer": "False",
+              "fix": "Any two points on a line give the same slope.",
+              "tapToHear": "True or false? Different pairs of points on the same line can give different slopes.",
+              "topic": "slope"
+            },
+            {
+              "format": "ordering",
+              "subject": "Science",
+              "skill": "half-life remaining",
+              "prompt": "Put the percent remaining in order as half-lives pass.",
+              "items": [
+                "12.5%",
+                "100%",
+                "25%",
+                "50%",
+                "6.25%"
+              ],
+              "answer": [
+                "100%",
+                "50%",
+                "25%",
+                "12.5%",
+                "6.25%"
+              ],
+              "tapToHear": "Put the percent remaining in order as half-lives pass.",
+              "topic": "nuclear-reactions"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Science",
+              "skill": "what identifies an element",
+              "prompt": "True or false? Isotopes of the same element have different numbers of protons.",
+              "answer": "False",
+              "fix": "Isotopes have the same number of protons but different numbers of neutrons.",
+              "tapToHear": "True or false? Isotopes of the same element have different numbers of protons.",
+              "topic": "radioactivity"
+            }
+          ],
+          "itemCount": 10
+        },
+        "problemSolving": {
+          "label": "Problem solving",
+          "goal": "modest daily goal (set at launch)",
+          "stepRules": {
+            "layout": "Full worked layout stays on screen and fills in as the student goes; current step highlighted.",
+            "wrongStepBlocks": true,
+            "firstMiss": "hint + retry (same step)",
+            "secondMiss": "show that step's correct value with a one-line reason; student types it in before continuing",
+            "afterHelpedStep": "fresh look-alike problem afterward; skill returns in 1-2 days",
+            "correctedValueCarriesForward": true,
+            "basicFactSlip": "a basic-fact slip inside a procedure goes to the Facts drill, not against the procedure skill",
+            "freshNumbers": "every appearance, including retries and review",
+            "ramp": "easy -> medium -> tricky (IXL-inspired), no score point drops"
+          },
+          "items": [
+            {
+              "subject": "Science",
+              "skill": "alpha decay daughter",
+              "level": "medium",
+              "prompt": "Find the daughter element when ²²²₈₆Rn undergoes alpha decay.",
+              "steps": [
+                {
+                  "step": "Mass number A − 4",
+                  "answer": "218",
+                  "hint": "222 − 4.",
+                  "reasonIfShown": "Alpha particle carries away 4."
+                },
+                {
+                  "step": "Atomic number Z − 2",
+                  "answer": "84",
+                  "hint": "86 − 2.",
+                  "reasonIfShown": "Alpha particle carries away 2 protons."
+                },
+                {
+                  "step": "Find the element",
+                  "answer": "polonium (Po)",
+                  "hint": "Z = 84 on the periodic table.",
+                  "reasonIfShown": "Element is identified by atomic number."
+                }
+              ],
+              "answer": "²¹⁸₈₄Po",
+              "mode": "step_by_step",
+              "topic": "nuclear-reactions"
+            },
+            {
+              "subject": "Science",
+              "skill": "count neutrons",
+              "level": "easy",
+              "prompt": "How many neutrons are in carbon-14 (atomic number 6)?",
+              "steps": [
+                {
+                  "step": "Neutrons = atomic mass − atomic number",
+                  "answer": "14 − 6",
+                  "hint": "Subtract.",
+                  "reasonIfShown": "Mass number counts protons + neutrons."
+                },
+                {
+                  "step": "Answer",
+                  "answer": "8",
+                  "hint": "14 − 6 = 8.",
+                  "reasonIfShown": "Carbon-14 has 8 neutrons."
+                }
+              ],
+              "answer": "8",
+              "mode": "step_by_step",
+              "topic": "radioactivity"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Language Arts",
+              "skill": "transition fit",
+              "prompt": "True or false? \"For example\" is a good transition to show a contrast.",
+              "answer": "False",
+              "fix": "\"For example\" introduces an example; use a difference transition such as \"however\" for a contrast.",
+              "tapToHear": "True or false? \"For example\" is a good transition to show a contrast.",
+              "topic": "effective-transitions"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "slope from two points",
+              "level": "medium",
+              "prompt": "Find the slope of the line through (−2, 5) and (4, −7).",
+              "steps": [
+                {
+                  "step": "Subtract y-values",
+                  "answer": "−12",
+                  "hint": "−7 − 5 = −12.",
+                  "reasonIfShown": "Same order for both subtractions."
+                },
+                {
+                  "step": "Subtract x-values",
+                  "answer": "6",
+                  "hint": "4 − (−2) = 6.",
+                  "reasonIfShown": "Subtracting a negative adds."
+                },
+                {
+                  "step": "Divide and simplify",
+                  "answer": "−2",
+                  "hint": "−12/6 = −2.",
+                  "reasonIfShown": "Falling line → negative slope."
+                }
+              ],
+              "answer": "−2",
+              "mode": "step_by_step",
+              "topic": "slope"
+            },
+            {
+              "subject": "Science",
+              "skill": "beta decay daughter",
+              "level": "medium",
+              "prompt": "Find the daughter element when ²¹⁰₈₂Pb undergoes beta decay.",
+              "steps": [
+                {
+                  "step": "Mass number stays the same",
+                  "answer": "210",
+                  "hint": "Beta particle has negligible mass.",
+                  "reasonIfShown": "A same."
+                },
+                {
+                  "step": "Atomic number Z + 1",
+                  "answer": "83",
+                  "hint": "82 + 1.",
+                  "reasonIfShown": "A neutron becomes a proton."
+                },
+                {
+                  "step": "Find the element",
+                  "answer": "bismuth (Bi)",
+                  "hint": "Z = 83.",
+                  "reasonIfShown": "Element is identified by atomic number."
+                }
+              ],
+              "answer": "²¹⁰₈₃Bi",
+              "mode": "step_by_step",
+              "topic": "nuclear-reactions"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "slope as a grade",
+              "level": "tricky",
+              "prompt": "A road drops 15 feet over a horizontal distance of 200 feet. What is its grade, as a percent, and is the slope positive or negative?",
+              "steps": [
+                {
+                  "step": "Write rise over run",
+                  "answer": "−15/200",
+                  "hint": "Drop means negative rise.",
+                  "reasonIfShown": "Going down left to right is negative."
+                },
+                {
+                  "step": "Simplify",
+                  "answer": "−3/40",
+                  "hint": "Divide by 5.",
+                  "reasonIfShown": "Lowest terms."
+                },
+                {
+                  "step": "Write as a percent",
+                  "answer": "−7.5%",
+                  "hint": "3 ÷ 40 = 0.075.",
+                  "reasonIfShown": "Downgrade → negative slope."
+                }
+              ],
+              "answer": "−7.5% (negative)",
+              "mode": "step_by_step",
+              "topic": "slope"
+            }
+          ],
+          "itemCount": 6
+        }
+      },
+      "catechismAndScripture": {
+        "label": "Bible & Catechism",
+        "note": "separate section"
+      },
+      "sessionRules": {
+        "timer": false,
+        "softCapMinutes": 20,
+        "overtimeMinutes": 10,
+        "hardStopMinutes": 30,
+        "unfinishedCarryOver": "unfinished items go first next day"
+      }
+    },
+    {
+      "date": "2027-01-06",
+      "weekday": "Wednesday",
+      "todaysLessons": {
+        "label": "Today's Lessons",
+        "organizedBy": "today's Monarch lessons/subjects",
+        "groups": [
+          {
+            "subject": "History & Geography",
+            "course": "World Geography",
+            "monarchLesson": "Environment and Society",
+            "topicFile": "topics/jordyn/environment-and-society.json",
+            "screenCount": 4,
+            "monarchCheckoff": true
+          },
+          {
+            "subject": "Mathematics",
+            "course": "Algebra I Fundamentals",
+            "monarchLesson": "Linear Equations",
+            "topicFile": "topics/jordyn/linear-equations.json",
+            "screenCount": 4,
+            "monarchCheckoff": true
+          }
+        ]
+      },
+      "dailyReview": {
+        "label": "Daily Review",
+        "mixed": true,
+        "topicsIncluded": [
+          "radioactivity",
+          "effective-transitions",
+          "slope",
+          "nuclear-reactions",
+          "environment-and-society",
+          "linear-equations"
+        ],
+        "facts": {
+          "label": "Facts",
+          "goal": "modest daily goal (set at launch)",
+          "items": [
+            {
+              "format": "sorting",
+              "subject": "Science",
+              "skill": "stopping materials",
+              "prompt": "Sort each by what stops it: Paper or skin / Thin metal / Feet of concrete or lead.",
+              "groups": {
+                "Paper or skin": [
+                  "alpha particle"
+                ],
+                "Thin metal": [
+                  "beta particle"
+                ],
+                "Feet of concrete or lead": [
+                  "gamma ray"
+                ]
+              },
+              "tapToHear": "Sort each by what stops it: Paper or skin / Thin metal / Feet of concrete or lead.",
+              "topic": "radioactivity"
+            },
+            {
+              "format": "sorting",
+              "subject": "Language Arts",
+              "skill": "transition categories",
+              "prompt": "Sort each transition into its category.",
+              "groups": {
+                "Similarities": [
+                  "likewise",
+                  "similarly"
+                ],
+                "Differences": [
+                  "however",
+                  "on the other hand"
+                ],
+                "Cause & effect": [
+                  "therefore",
+                  "as a result"
+                ],
+                "Time": [
+                  "next",
+                  "in the meantime"
+                ],
+                "Example": [
+                  "for instance",
+                  "to illustrate"
+                ],
+                "Summarize/conclude": [
+                  "in short",
+                  "all in all"
+                ]
+              },
+              "tapToHear": "Sort each transition into its category.",
+              "topic": "effective-transitions"
+            },
+            {
+              "format": "matching",
+              "subject": "Mathematics",
+              "skill": "slope types",
+              "prompt": "Match each line to its slope type.",
+              "pairs": [
+                [
+                  "rising left to right",
+                  "positive"
+                ],
+                [
+                  "falling left to right",
+                  "negative"
+                ],
+                [
+                  "horizontal",
+                  "0"
+                ],
+                [
+                  "vertical",
+                  "undefined"
+                ]
+              ],
+              "tapToHear": "Match each line to its slope type.",
+              "topic": "slope"
+            },
+            {
+              "format": "build_it",
+              "subject": "Science",
+              "skill": "balancing rules",
+              "prompt": "Build the balancing rules for alpha and beta decay.",
+              "stepsInOrder": [
+                "Alpha decay: A − 4, Z − 2",
+                "Beta decay: A same, Z + 1"
+              ],
+              "tapToHear": "Build the balancing rules for alpha and beta decay.",
+              "topic": "nuclear-reactions"
+            },
+            {
+              "format": "matching",
+              "subject": "History & Geography",
+              "skill": "programs and agencies",
+              "prompt": "Match each program or agency to its role.",
+              "pairs": [
+                [
+                  "National Organic Program (2002)",
+                  "sets standards for organic farming"
+                ],
+                [
+                  "International Model Forest Program",
+                  "living laboratory for sustainable forest development"
+                ],
+                [
+                  "EPA (1970)",
+                  "enforces environmental regulations"
+                ],
+                [
+                  "U.S. Forest Service",
+                  "created under Teddy Roosevelt"
+                ]
+              ],
+              "tapToHear": "Match each program or agency to its role.",
+              "topic": "environment-and-society"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Mathematics",
+              "skill": "intercepts",
+              "prompt": "True or false? To find the x-intercept, let x = 0.",
+              "answer": "False",
+              "fix": "To find the x-intercept, let y = 0; to find the y-intercept, let x = 0.",
+              "tapToHear": "True or false? To find the x-intercept, let x = 0.",
+              "topic": "linear-equations"
+            },
+            {
+              "format": "matching",
+              "subject": "Science",
+              "skill": "measuring devices",
+              "prompt": "Match each device to what it shows.",
+              "pairs": [
+                [
+                  "Wilson cloud chamber",
+                  "tracks showing direction, speed, and distance of charged particles"
+                ],
+                [
+                  "Geiger counter",
+                  "intensity of radiation in counts per minute"
+                ]
+              ],
+              "tapToHear": "Match each device to what it shows.",
+              "topic": "radioactivity"
+            },
+            {
+              "format": "matching",
+              "subject": "Language Arts",
+              "skill": "pick the transition",
+              "prompt": "Match each pair of ideas to the transition type that connects them.",
+              "pairs": [
+                [
+                  "It rained all night. ___ the game was canceled.",
+                  "cause & effect (therefore)"
+                ],
+                [
+                  "Cats sleep most of the day. ___, dogs need long walks.",
+                  "difference (On the other hand)"
+                ],
+                [
+                  "Mix the flour. ___ add the eggs.",
+                  "time (Next)"
+                ]
+              ],
+              "tapToHear": "Match each pair of ideas to the transition type that connects them.",
+              "topic": "effective-transitions"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Mathematics",
+              "skill": "two points same slope",
+              "prompt": "True or false? Different pairs of points on the same line can give different slopes.",
+              "answer": "False",
+              "fix": "Any two points on a line give the same slope.",
+              "tapToHear": "True or false? Different pairs of points on the same line can give different slopes.",
+              "topic": "slope"
+            },
+            {
+              "format": "ordering",
+              "subject": "Science",
+              "skill": "half-life remaining",
+              "prompt": "Put the percent remaining in order as half-lives pass.",
+              "items": [
+                "12.5%",
+                "100%",
+                "25%",
+                "50%",
+                "6.25%"
+              ],
+              "answer": [
+                "100%",
+                "50%",
+                "25%",
+                "12.5%",
+                "6.25%"
+              ],
+              "tapToHear": "Put the percent remaining in order as half-lives pass.",
+              "topic": "nuclear-reactions"
+            }
+          ],
+          "itemCount": 10
+        },
+        "problemSolving": {
+          "label": "Problem solving",
+          "goal": "modest daily goal (set at launch)",
+          "stepRules": {
+            "layout": "Full worked layout stays on screen and fills in as the student goes; current step highlighted.",
+            "wrongStepBlocks": true,
+            "firstMiss": "hint + retry (same step)",
+            "secondMiss": "show that step's correct value with a one-line reason; student types it in before continuing",
+            "afterHelpedStep": "fresh look-alike problem afterward; skill returns in 1-2 days",
+            "correctedValueCarriesForward": true,
+            "basicFactSlip": "a basic-fact slip inside a procedure goes to the Facts drill, not against the procedure skill",
+            "freshNumbers": "every appearance, including retries and review",
+            "ramp": "easy -> medium -> tricky (IXL-inspired), no score point drops"
+          },
+          "items": [
+            {
+              "subject": "Science",
+              "skill": "count neutrons",
+              "level": "easy",
+              "prompt": "How many neutrons are in carbon-14 (atomic number 6)?",
+              "steps": [
+                {
+                  "step": "Neutrons = atomic mass − atomic number",
+                  "answer": "14 − 6",
+                  "hint": "Subtract.",
+                  "reasonIfShown": "Mass number counts protons + neutrons."
+                },
+                {
+                  "step": "Answer",
+                  "answer": "8",
+                  "hint": "14 − 6 = 8.",
+                  "reasonIfShown": "Carbon-14 has 8 neutrons."
+                }
+              ],
+              "answer": "8",
+              "mode": "step_by_step",
+              "topic": "radioactivity"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Language Arts",
+              "skill": "transition fit",
+              "prompt": "True or false? \"For example\" is a good transition to show a contrast.",
+              "answer": "False",
+              "fix": "\"For example\" introduces an example; use a difference transition such as \"however\" for a contrast.",
+              "tapToHear": "True or false? \"For example\" is a good transition to show a contrast.",
+              "topic": "effective-transitions"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "slope from two points",
+              "level": "medium",
+              "prompt": "Find the slope of the line through (−2, 5) and (4, −7).",
+              "steps": [
+                {
+                  "step": "Subtract y-values",
+                  "answer": "−12",
+                  "hint": "−7 − 5 = −12.",
+                  "reasonIfShown": "Same order for both subtractions."
+                },
+                {
+                  "step": "Subtract x-values",
+                  "answer": "6",
+                  "hint": "4 − (−2) = 6.",
+                  "reasonIfShown": "Subtracting a negative adds."
+                },
+                {
+                  "step": "Divide and simplify",
+                  "answer": "−2",
+                  "hint": "−12/6 = −2.",
+                  "reasonIfShown": "Falling line → negative slope."
+                }
+              ],
+              "answer": "−2",
+              "mode": "step_by_step",
+              "topic": "slope"
+            },
+            {
+              "subject": "Science",
+              "skill": "beta decay daughter",
+              "level": "medium",
+              "prompt": "Find the daughter element when ²¹⁰₈₂Pb undergoes beta decay.",
+              "steps": [
+                {
+                  "step": "Mass number stays the same",
+                  "answer": "210",
+                  "hint": "Beta particle has negligible mass.",
+                  "reasonIfShown": "A same."
+                },
+                {
+                  "step": "Atomic number Z + 1",
+                  "answer": "83",
+                  "hint": "82 + 1.",
+                  "reasonIfShown": "A neutron becomes a proton."
+                },
+                {
+                  "step": "Find the element",
+                  "answer": "bismuth (Bi)",
+                  "hint": "Z = 83.",
+                  "reasonIfShown": "Element is identified by atomic number."
+                }
+              ],
+              "answer": "²¹⁰₈₃Bi",
+              "mode": "step_by_step",
+              "topic": "nuclear-reactions"
+            },
+            {
+              "format": "tap_choice",
+              "subject": "History & Geography",
+              "skill": "Dust Bowl",
+              "prompt": "Which is one way farmers conserve soil?",
+              "answer": "By using crop rotation and careful grazing methods.",
+              "rubric": [
+                "answer",
+                "unit detail"
+              ],
+              "tapToHear": "Which is one way farmers conserve soil?",
+              "topic": "environment-and-society",
+              "originalFormat": "explain_why",
+              "choices": [
+                "By planting the same crop in the same field every year.",
+                "By letting animals graze one field until all the grass is gone.",
+                "By using crop rotation and careful grazing methods."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "write in general form",
+              "level": "medium",
+              "prompt": "Write 2x − y = 5 in general form.",
+              "steps": [
+                {
+                  "step": "Move all terms to one side",
+                  "answer": "2x − y − 5 = 0",
+                  "hint": "Subtract 5 from both sides.",
+                  "reasonIfShown": "General form equals 0."
+                },
+                {
+                  "step": "Check the rules",
+                  "answer": "2x − y − 5 = 0",
+                  "hint": "First coefficient positive; GCF of 2, 1, 5 is 1.",
+                  "reasonIfShown": "Already in general form."
+                }
+              ],
+              "answer": "2x − y − 5 = 0",
+              "mode": "step_by_step",
+              "topic": "linear-equations"
+            }
+          ],
+          "itemCount": 6
+        }
+      },
+      "catechismAndScripture": {
+        "label": "Bible & Catechism",
+        "note": "separate section"
+      },
+      "sessionRules": {
+        "timer": false,
+        "softCapMinutes": 20,
+        "overtimeMinutes": 10,
+        "hardStopMinutes": 30,
+        "unfinishedCarryOver": "unfinished items go first next day"
+      }
+    },
+    {
+      "date": "2027-01-07",
+      "weekday": "Thursday",
+      "todaysLessons": {
+        "label": "Today's Lessons",
+        "organizedBy": "today's Monarch lessons/subjects",
+        "groups": [
+          {
+            "subject": "Science",
+            "course": "Integrated Physics and Chemistry",
+            "monarchLesson": "Nuclear Energy",
+            "topicFile": "topics/jordyn/nuclear-energy.json",
+            "screenCount": 5,
+            "monarchCheckoff": true
+          },
+          {
+            "subject": "History & Geography",
+            "course": "World Geography",
+            "monarchLesson": "Historical Perspectives",
+            "topicFile": "topics/jordyn/historical-perspectives.json",
+            "screenCount": 4,
+            "monarchCheckoff": true
+          },
+          {
+            "subject": "Mathematics",
+            "course": "Algebra I Fundamentals",
+            "monarchLesson": "Slope-Intercept Form",
+            "topicFile": "topics/jordyn/slope-intercept-form.json",
+            "screenCount": 4,
+            "monarchCheckoff": true
+          }
+        ]
+      },
+      "dailyReview": {
+        "label": "Daily Review",
+        "mixed": true,
+        "topicsIncluded": [
+          "radioactivity",
+          "effective-transitions",
+          "slope",
+          "nuclear-reactions",
+          "environment-and-society",
+          "linear-equations",
+          "nuclear-energy",
+          "historical-perspectives",
+          "slope-intercept-form"
+        ],
+        "facts": {
+          "label": "Facts",
+          "goal": "modest daily goal (set at launch)",
+          "items": [
+            {
+              "format": "sorting",
+              "subject": "Science",
+              "skill": "stopping materials",
+              "prompt": "Sort each by what stops it: Paper or skin / Thin metal / Feet of concrete or lead.",
+              "groups": {
+                "Paper or skin": [
+                  "alpha particle"
+                ],
+                "Thin metal": [
+                  "beta particle"
+                ],
+                "Feet of concrete or lead": [
+                  "gamma ray"
+                ]
+              },
+              "tapToHear": "Sort each by what stops it: Paper or skin / Thin metal / Feet of concrete or lead.",
+              "topic": "radioactivity"
+            },
+            {
+              "format": "sorting",
+              "subject": "Language Arts",
+              "skill": "transition categories",
+              "prompt": "Sort each transition into its category.",
+              "groups": {
+                "Similarities": [
+                  "likewise",
+                  "similarly"
+                ],
+                "Differences": [
+                  "however",
+                  "on the other hand"
+                ],
+                "Cause & effect": [
+                  "therefore",
+                  "as a result"
+                ],
+                "Time": [
+                  "next",
+                  "in the meantime"
+                ],
+                "Example": [
+                  "for instance",
+                  "to illustrate"
+                ],
+                "Summarize/conclude": [
+                  "in short",
+                  "all in all"
+                ]
+              },
+              "tapToHear": "Sort each transition into its category.",
+              "topic": "effective-transitions"
+            },
+            {
+              "format": "matching",
+              "subject": "Mathematics",
+              "skill": "slope types",
+              "prompt": "Match each line to its slope type.",
+              "pairs": [
+                [
+                  "rising left to right",
+                  "positive"
+                ],
+                [
+                  "falling left to right",
+                  "negative"
+                ],
+                [
+                  "horizontal",
+                  "0"
+                ],
+                [
+                  "vertical",
+                  "undefined"
+                ]
+              ],
+              "tapToHear": "Match each line to its slope type.",
+              "topic": "slope"
+            },
+            {
+              "format": "build_it",
+              "subject": "Science",
+              "skill": "balancing rules",
+              "prompt": "Build the balancing rules for alpha and beta decay.",
+              "stepsInOrder": [
+                "Alpha decay: A − 4, Z − 2",
+                "Beta decay: A same, Z + 1"
+              ],
+              "tapToHear": "Build the balancing rules for alpha and beta decay.",
+              "topic": "nuclear-reactions"
+            },
+            {
+              "format": "matching",
+              "subject": "History & Geography",
+              "skill": "programs and agencies",
+              "prompt": "Match each program or agency to its role.",
+              "pairs": [
+                [
+                  "National Organic Program (2002)",
+                  "sets standards for organic farming"
+                ],
+                [
+                  "International Model Forest Program",
+                  "living laboratory for sustainable forest development"
+                ],
+                [
+                  "EPA (1970)",
+                  "enforces environmental regulations"
+                ],
+                [
+                  "U.S. Forest Service",
+                  "created under Teddy Roosevelt"
+                ]
+              ],
+              "tapToHear": "Match each program or agency to its role.",
+              "topic": "environment-and-society"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Mathematics",
+              "skill": "intercepts",
+              "prompt": "True or false? To find the x-intercept, let x = 0.",
+              "answer": "False",
+              "fix": "To find the x-intercept, let y = 0; to find the y-intercept, let x = 0.",
+              "tapToHear": "True or false? To find the x-intercept, let x = 0.",
+              "topic": "linear-equations"
+            },
+            {
+              "format": "matching",
+              "subject": "Science",
+              "skill": "reactor components",
+              "prompt": "Match each reactor component to its job.",
+              "pairs": [
+                [
+                  "nuclear fuel (U-235)",
+                  "provides the fissionable material"
+                ],
+                [
+                  "moderator (graphite)",
+                  "slows neutrons"
+                ],
+                [
+                  "control rods",
+                  "absorb neutrons"
+                ],
+                [
+                  "coolant",
+                  "removes heat to make steam"
+                ],
+                [
+                  "shield (concrete + lead)",
+                  "blocks radiation"
+                ]
+              ],
+              "tapToHear": "Match each reactor component to its job.",
+              "topic": "nuclear-energy"
+            },
+            {
+              "format": "ordering",
+              "subject": "History & Geography",
+              "skill": "Mexico timeline",
+              "prompt": "Put these events in Mexico's history in order.",
+              "items": [
+                "independence",
+                "Spanish conquer the Aztecs",
+                "NAFTA",
+                "Mexican-American War"
+              ],
+              "answer": [
+                "Spanish conquer the Aztecs (1519)",
+                "independence (1821)",
+                "Mexican-American War (1846–48)",
+                "NAFTA (1994)"
+              ],
+              "tapToHear": "Put these events in Mexico's history in order.",
+              "topic": "historical-perspectives"
+            },
+            {
+              "format": "build_it",
+              "subject": "Mathematics",
+              "skill": "graphing steps",
+              "prompt": "Build the steps for graphing with slope and y-intercept.",
+              "stepsInOrder": [
+                "Plot (0, b)",
+                "Use rise/run to find a second point",
+                "Draw the line",
+                "Check points in the equation"
+              ],
+              "tapToHear": "Build the steps for graphing with slope and y-intercept.",
+              "topic": "slope-intercept-form"
+            },
+            {
+              "format": "matching",
+              "subject": "Science",
+              "skill": "measuring devices",
+              "prompt": "Match each device to what it shows.",
+              "pairs": [
+                [
+                  "Wilson cloud chamber",
+                  "tracks showing direction, speed, and distance of charged particles"
+                ],
+                [
+                  "Geiger counter",
+                  "intensity of radiation in counts per minute"
+                ]
+              ],
+              "tapToHear": "Match each device to what it shows.",
+              "topic": "radioactivity"
+            }
+          ],
+          "itemCount": 10
+        },
+        "problemSolving": {
+          "label": "Problem solving",
+          "goal": "modest daily goal (set at launch)",
+          "stepRules": {
+            "layout": "Full worked layout stays on screen and fills in as the student goes; current step highlighted.",
+            "wrongStepBlocks": true,
+            "firstMiss": "hint + retry (same step)",
+            "secondMiss": "show that step's correct value with a one-line reason; student types it in before continuing",
+            "afterHelpedStep": "fresh look-alike problem afterward; skill returns in 1-2 days",
+            "correctedValueCarriesForward": true,
+            "basicFactSlip": "a basic-fact slip inside a procedure goes to the Facts drill, not against the procedure skill",
+            "freshNumbers": "every appearance, including retries and review",
+            "ramp": "easy -> medium -> tricky (IXL-inspired), no score point drops"
+          },
+          "items": [
+            {
+              "subject": "Science",
+              "skill": "count neutrons",
+              "level": "easy",
+              "prompt": "How many neutrons are in carbon-14 (atomic number 6)?",
+              "steps": [
+                {
+                  "step": "Neutrons = atomic mass − atomic number",
+                  "answer": "14 − 6",
+                  "hint": "Subtract.",
+                  "reasonIfShown": "Mass number counts protons + neutrons."
+                },
+                {
+                  "step": "Answer",
+                  "answer": "8",
+                  "hint": "14 − 6 = 8.",
+                  "reasonIfShown": "Carbon-14 has 8 neutrons."
+                }
+              ],
+              "answer": "8",
+              "mode": "step_by_step",
+              "topic": "radioactivity"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Language Arts",
+              "skill": "transition fit",
+              "prompt": "True or false? \"For example\" is a good transition to show a contrast.",
+              "answer": "False",
+              "fix": "\"For example\" introduces an example; use a difference transition such as \"however\" for a contrast.",
+              "tapToHear": "True or false? \"For example\" is a good transition to show a contrast.",
+              "topic": "effective-transitions"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "slope from two points",
+              "level": "medium",
+              "prompt": "Find the slope of the line through (−2, 5) and (4, −7).",
+              "steps": [
+                {
+                  "step": "Subtract y-values",
+                  "answer": "−12",
+                  "hint": "−7 − 5 = −12.",
+                  "reasonIfShown": "Same order for both subtractions."
+                },
+                {
+                  "step": "Subtract x-values",
+                  "answer": "6",
+                  "hint": "4 − (−2) = 6.",
+                  "reasonIfShown": "Subtracting a negative adds."
+                },
+                {
+                  "step": "Divide and simplify",
+                  "answer": "−2",
+                  "hint": "−12/6 = −2.",
+                  "reasonIfShown": "Falling line → negative slope."
+                }
+              ],
+              "answer": "−2",
+              "mode": "step_by_step",
+              "topic": "slope"
+            },
+            {
+              "subject": "Science",
+              "skill": "beta decay daughter",
+              "level": "medium",
+              "prompt": "Find the daughter element when ²¹⁰₈₂Pb undergoes beta decay.",
+              "steps": [
+                {
+                  "step": "Mass number stays the same",
+                  "answer": "210",
+                  "hint": "Beta particle has negligible mass.",
+                  "reasonIfShown": "A same."
+                },
+                {
+                  "step": "Atomic number Z + 1",
+                  "answer": "83",
+                  "hint": "82 + 1.",
+                  "reasonIfShown": "A neutron becomes a proton."
+                },
+                {
+                  "step": "Find the element",
+                  "answer": "bismuth (Bi)",
+                  "hint": "Z = 83.",
+                  "reasonIfShown": "Element is identified by atomic number."
+                }
+              ],
+              "answer": "²¹⁰₈₃Bi",
+              "mode": "step_by_step",
+              "topic": "nuclear-reactions"
+            },
+            {
+              "format": "tap_choice",
+              "subject": "History & Geography",
+              "skill": "Dust Bowl",
+              "prompt": "Which is one way farmers conserve soil?",
+              "answer": "By using crop rotation and careful grazing methods.",
+              "rubric": [
+                "answer",
+                "unit detail"
+              ],
+              "tapToHear": "Which is one way farmers conserve soil?",
+              "topic": "environment-and-society",
+              "originalFormat": "explain_why",
+              "choices": [
+                "By using crop rotation and careful grazing methods.",
+                "By planting the same crop in the same field every year.",
+                "By letting animals graze one field until all the grass is gone."
+              ],
+              "correctIndex": 0
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "write in general form",
+              "level": "medium",
+              "prompt": "Write 2x − y = 5 in general form.",
+              "steps": [
+                {
+                  "step": "Move all terms to one side",
+                  "answer": "2x − y − 5 = 0",
+                  "hint": "Subtract 5 from both sides.",
+                  "reasonIfShown": "General form equals 0."
+                },
+                {
+                  "step": "Check the rules",
+                  "answer": "2x − y − 5 = 0",
+                  "hint": "First coefficient positive; GCF of 2, 1, 5 is 1.",
+                  "reasonIfShown": "Already in general form."
+                }
+              ],
+              "answer": "2x − y − 5 = 0",
+              "mode": "step_by_step",
+              "topic": "linear-equations"
+            }
+          ],
+          "itemCount": 6
+        }
+      },
+      "catechismAndScripture": {
+        "label": "Bible & Catechism",
+        "note": "separate section"
+      },
+      "sessionRules": {
+        "timer": false,
+        "softCapMinutes": 20,
+        "overtimeMinutes": 10,
+        "hardStopMinutes": 30,
+        "unfinishedCarryOver": "unfinished items go first next day"
+      }
+    },
+    {
+      "date": "2027-01-08",
+      "weekday": "Friday",
+      "todaysLessons": {
+        "label": "Today's Lessons",
+        "organizedBy": "today's Monarch lessons/subjects",
+        "groups": [
+          {
+            "subject": "Mathematics",
+            "course": "Algebra I Fundamentals",
+            "monarchLesson": "Absolute Value Functions",
+            "topicFile": "topics/jordyn/absolute-value-functions.json",
+            "screenCount": 4,
+            "monarchCheckoff": true
+          }
+        ]
+      },
+      "dailyReview": {
+        "label": "Daily Review",
+        "mixed": true,
+        "topicsIncluded": [
+          "radioactivity",
+          "effective-transitions",
+          "slope",
+          "nuclear-reactions",
+          "environment-and-society",
+          "linear-equations",
+          "nuclear-energy",
+          "historical-perspectives",
+          "slope-intercept-form",
+          "absolute-value-functions"
+        ],
+        "facts": {
+          "label": "Facts",
+          "goal": "modest daily goal (set at launch)",
+          "items": [
+            {
+              "format": "matching",
+              "subject": "Mathematics",
+              "skill": "slope types",
+              "prompt": "Match each line to its slope type.",
+              "pairs": [
+                [
+                  "rising left to right",
+                  "positive"
+                ],
+                [
+                  "falling left to right",
+                  "negative"
+                ],
+                [
+                  "horizontal",
+                  "0"
+                ],
+                [
+                  "vertical",
+                  "undefined"
+                ]
+              ],
+              "tapToHear": "Match each line to its slope type.",
+              "topic": "slope"
+            },
+            {
+              "format": "build_it",
+              "subject": "Science",
+              "skill": "balancing rules",
+              "prompt": "Build the balancing rules for alpha and beta decay.",
+              "stepsInOrder": [
+                "Alpha decay: A − 4, Z − 2",
+                "Beta decay: A same, Z + 1"
+              ],
+              "tapToHear": "Build the balancing rules for alpha and beta decay.",
+              "topic": "nuclear-reactions"
+            },
+            {
+              "format": "matching",
+              "subject": "History & Geography",
+              "skill": "programs and agencies",
+              "prompt": "Match each program or agency to its role.",
+              "pairs": [
+                [
+                  "National Organic Program (2002)",
+                  "sets standards for organic farming"
+                ],
+                [
+                  "International Model Forest Program",
+                  "living laboratory for sustainable forest development"
+                ],
+                [
+                  "EPA (1970)",
+                  "enforces environmental regulations"
+                ],
+                [
+                  "U.S. Forest Service",
+                  "created under Teddy Roosevelt"
+                ]
+              ],
+              "tapToHear": "Match each program or agency to its role.",
+              "topic": "environment-and-society"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Mathematics",
+              "skill": "intercepts",
+              "prompt": "True or false? To find the x-intercept, let x = 0.",
+              "answer": "False",
+              "fix": "To find the x-intercept, let y = 0; to find the y-intercept, let x = 0.",
+              "tapToHear": "True or false? To find the x-intercept, let x = 0.",
+              "topic": "linear-equations"
+            },
+            {
+              "format": "matching",
+              "subject": "Science",
+              "skill": "reactor components",
+              "prompt": "Match each reactor component to its job.",
+              "pairs": [
+                [
+                  "nuclear fuel (U-235)",
+                  "provides the fissionable material"
+                ],
+                [
+                  "moderator (graphite)",
+                  "slows neutrons"
+                ],
+                [
+                  "control rods",
+                  "absorb neutrons"
+                ],
+                [
+                  "coolant",
+                  "removes heat to make steam"
+                ],
+                [
+                  "shield (concrete + lead)",
+                  "blocks radiation"
+                ]
+              ],
+              "tapToHear": "Match each reactor component to its job.",
+              "topic": "nuclear-energy"
+            },
+            {
+              "format": "ordering",
+              "subject": "History & Geography",
+              "skill": "Mexico timeline",
+              "prompt": "Put these events in Mexico's history in order.",
+              "items": [
+                "independence",
+                "Spanish conquer the Aztecs",
+                "NAFTA",
+                "Mexican-American War"
+              ],
+              "answer": [
+                "Spanish conquer the Aztecs (1519)",
+                "independence (1821)",
+                "Mexican-American War (1846–48)",
+                "NAFTA (1994)"
+              ],
+              "tapToHear": "Put these events in Mexico's history in order.",
+              "topic": "historical-perspectives"
+            },
+            {
+              "format": "build_it",
+              "subject": "Mathematics",
+              "skill": "graphing steps",
+              "prompt": "Build the steps for graphing with slope and y-intercept.",
+              "stepsInOrder": [
+                "Plot (0, b)",
+                "Use rise/run to find a second point",
+                "Draw the line",
+                "Check points in the equation"
+              ],
+              "tapToHear": "Build the steps for graphing with slope and y-intercept.",
+              "topic": "slope-intercept-form"
+            },
+            {
+              "format": "sorting",
+              "subject": "Mathematics",
+              "skill": "direction of shifts",
+              "prompt": "Sort each equation by how y = |x| moves.",
+              "groups": {
+                "Up": [
+                  "y = |x| + 6"
+                ],
+                "Down": [
+                  "y = |x| − 3"
+                ],
+                "Left": [
+                  "y = |x + 4|"
+                ],
+                "Right": [
+                  "y = |x − 2|"
+                ]
+              },
+              "tapToHear": "Sort each equation by how y = |x| moves.",
+              "topic": "absolute-value-functions"
+            },
+            {
+              "format": "matching",
+              "subject": "Science",
+              "skill": "measuring devices",
+              "prompt": "Match each device to what it shows.",
+              "pairs": [
+                [
+                  "Wilson cloud chamber",
+                  "tracks showing direction, speed, and distance of charged particles"
+                ],
+                [
+                  "Geiger counter",
+                  "intensity of radiation in counts per minute"
+                ]
+              ],
+              "tapToHear": "Match each device to what it shows.",
+              "topic": "radioactivity"
+            },
+            {
+              "format": "matching",
+              "subject": "Language Arts",
+              "skill": "pick the transition",
+              "prompt": "Match each pair of ideas to the transition type that connects them.",
+              "pairs": [
+                [
+                  "It rained all night. ___ the game was canceled.",
+                  "cause & effect (therefore)"
+                ],
+                [
+                  "Cats sleep most of the day. ___, dogs need long walks.",
+                  "difference (On the other hand)"
+                ],
+                [
+                  "Mix the flour. ___ add the eggs.",
+                  "time (Next)"
+                ]
+              ],
+              "tapToHear": "Match each pair of ideas to the transition type that connects them.",
+              "topic": "effective-transitions"
+            }
+          ],
+          "itemCount": 10
+        },
+        "problemSolving": {
+          "label": "Problem solving",
+          "goal": "modest daily goal (set at launch)",
+          "stepRules": {
+            "layout": "Full worked layout stays on screen and fills in as the student goes; current step highlighted.",
+            "wrongStepBlocks": true,
+            "firstMiss": "hint + retry (same step)",
+            "secondMiss": "show that step's correct value with a one-line reason; student types it in before continuing",
+            "afterHelpedStep": "fresh look-alike problem afterward; skill returns in 1-2 days",
+            "correctedValueCarriesForward": true,
+            "basicFactSlip": "a basic-fact slip inside a procedure goes to the Facts drill, not against the procedure skill",
+            "freshNumbers": "every appearance, including retries and review",
+            "ramp": "easy -> medium -> tricky (IXL-inspired), no score point drops"
+          },
+          "items": [
+            {
+              "subject": "Mathematics",
+              "skill": "slope from two points",
+              "level": "medium",
+              "prompt": "Find the slope of the line through (−2, 5) and (4, −7).",
+              "steps": [
+                {
+                  "step": "Subtract y-values",
+                  "answer": "−12",
+                  "hint": "−7 − 5 = −12.",
+                  "reasonIfShown": "Same order for both subtractions."
+                },
+                {
+                  "step": "Subtract x-values",
+                  "answer": "6",
+                  "hint": "4 − (−2) = 6.",
+                  "reasonIfShown": "Subtracting a negative adds."
+                },
+                {
+                  "step": "Divide and simplify",
+                  "answer": "−2",
+                  "hint": "−12/6 = −2.",
+                  "reasonIfShown": "Falling line → negative slope."
+                }
+              ],
+              "answer": "−2",
+              "mode": "step_by_step",
+              "topic": "slope"
+            },
+            {
+              "subject": "Science",
+              "skill": "beta decay daughter",
+              "level": "medium",
+              "prompt": "Find the daughter element when ²¹⁰₈₂Pb undergoes beta decay.",
+              "steps": [
+                {
+                  "step": "Mass number stays the same",
+                  "answer": "210",
+                  "hint": "Beta particle has negligible mass.",
+                  "reasonIfShown": "A same."
+                },
+                {
+                  "step": "Atomic number Z + 1",
+                  "answer": "83",
+                  "hint": "82 + 1.",
+                  "reasonIfShown": "A neutron becomes a proton."
+                },
+                {
+                  "step": "Find the element",
+                  "answer": "bismuth (Bi)",
+                  "hint": "Z = 83.",
+                  "reasonIfShown": "Element is identified by atomic number."
+                }
+              ],
+              "answer": "²¹⁰₈₃Bi",
+              "mode": "step_by_step",
+              "topic": "nuclear-reactions"
+            },
+            {
+              "format": "tap_choice",
+              "subject": "History & Geography",
+              "skill": "Dust Bowl",
+              "prompt": "Which is one way farmers conserve soil?",
+              "answer": "By using crop rotation and careful grazing methods.",
+              "rubric": [
+                "answer",
+                "unit detail"
+              ],
+              "tapToHear": "Which is one way farmers conserve soil?",
+              "topic": "environment-and-society",
+              "originalFormat": "explain_why",
+              "choices": [
+                "By planting the same crop in the same field every year.",
+                "By using crop rotation and careful grazing methods.",
+                "By letting animals graze one field until all the grass is gone."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "write in general form",
+              "level": "medium",
+              "prompt": "Write 2x − y = 5 in general form.",
+              "steps": [
+                {
+                  "step": "Move all terms to one side",
+                  "answer": "2x − y − 5 = 0",
+                  "hint": "Subtract 5 from both sides.",
+                  "reasonIfShown": "General form equals 0."
+                },
+                {
+                  "step": "Check the rules",
+                  "answer": "2x − y − 5 = 0",
+                  "hint": "First coefficient positive; GCF of 2, 1, 5 is 1.",
+                  "reasonIfShown": "Already in general form."
+                }
+              ],
+              "answer": "2x − y − 5 = 0",
+              "mode": "step_by_step",
+              "topic": "linear-equations"
+            },
+            {
+              "subject": "Science",
+              "skill": "read a fission equation",
+              "level": "medium",
+              "prompt": "In a fission equation, U-235 (atomic number 92) + 1 neutron → Sr-90 (atomic number 38) + Xe + 3 neutrons. What is the atomic number of the Xe nucleus?",
+              "steps": [
+                {
+                  "step": "Total atomic number on the left",
+                  "answer": "92",
+                  "hint": "Neutrons add 0.",
+                  "reasonIfShown": "Atomic numbers balance."
+                },
+                {
+                  "step": "Subtract Sr",
+                  "answer": "54",
+                  "hint": "92 − 38 = 54.",
+                  "reasonIfShown": "Right side must total 92."
+                }
+              ],
+              "answer": "54",
+              "mode": "step_by_step",
+              "topic": "nuclear-energy"
+            },
+            {
+              "format": "tap_choice",
+              "subject": "History & Geography",
+              "skill": "Greenland strategic",
+              "prompt": "Why was Greenland strategically important?",
+              "answer": "Its location between North America and Europe made it useful for defense, with US bases in WWII and a 1951 defense agreement.",
+              "rubric": [
+                "answer",
+                "reason"
+              ],
+              "tapToHear": "Why was Greenland strategically important?",
+              "topic": "historical-perspectives",
+              "originalFormat": "explain_why",
+              "choices": [
+                "Its warm climate and large farms made it important for feeding Europe.",
+                "It was far from both North America and Europe, so no country wanted to defend it.",
+                "Its location between North America and Europe made it useful for defense, with US bases in WWII and a 1951 defense agreement."
+              ],
+              "correctIndex": 2
+            }
+          ],
+          "itemCount": 6
+        }
+      },
+      "catechismAndScripture": {
+        "label": "Bible & Catechism",
+        "note": "separate section"
+      },
+      "sessionRules": {
+        "timer": false,
+        "softCapMinutes": 20,
+        "overtimeMinutes": 10,
+        "hardStopMinutes": 30,
+        "unfinishedCarryOver": "unfinished items go first next day"
+      }
+    },
+    {
+      "date": "2027-01-11",
+      "weekday": "Monday",
+      "todaysLessons": {
+        "label": "Today's Lessons",
+        "organizedBy": "today's Monarch lessons/subjects",
+        "groups": []
+      },
+      "dailyReview": {
+        "label": "Daily Review",
+        "mixed": true,
+        "topicsIncluded": [
+          "radioactivity",
+          "effective-transitions",
+          "slope",
+          "nuclear-reactions",
+          "environment-and-society",
+          "linear-equations",
+          "nuclear-energy",
+          "historical-perspectives",
+          "slope-intercept-form",
+          "absolute-value-functions"
+        ],
+        "facts": {
+          "label": "Facts",
+          "goal": "modest daily goal (set at launch)",
+          "items": [
+            {
+              "format": "true_false_fix_it",
+              "subject": "Mathematics",
+              "skill": "intercepts",
+              "prompt": "True or false? To find the x-intercept, let x = 0.",
+              "answer": "False",
+              "fix": "To find the x-intercept, let y = 0; to find the y-intercept, let x = 0.",
+              "tapToHear": "True or false? To find the x-intercept, let x = 0.",
+              "topic": "linear-equations"
+            },
+            {
+              "format": "matching",
+              "subject": "Science",
+              "skill": "reactor components",
+              "prompt": "Match each reactor component to its job.",
+              "pairs": [
+                [
+                  "nuclear fuel (U-235)",
+                  "provides the fissionable material"
+                ],
+                [
+                  "moderator (graphite)",
+                  "slows neutrons"
+                ],
+                [
+                  "control rods",
+                  "absorb neutrons"
+                ],
+                [
+                  "coolant",
+                  "removes heat to make steam"
+                ],
+                [
+                  "shield (concrete + lead)",
+                  "blocks radiation"
+                ]
+              ],
+              "tapToHear": "Match each reactor component to its job.",
+              "topic": "nuclear-energy"
+            },
+            {
+              "format": "ordering",
+              "subject": "History & Geography",
+              "skill": "Mexico timeline",
+              "prompt": "Put these events in Mexico's history in order.",
+              "items": [
+                "independence",
+                "Spanish conquer the Aztecs",
+                "NAFTA",
+                "Mexican-American War"
+              ],
+              "answer": [
+                "Spanish conquer the Aztecs (1519)",
+                "independence (1821)",
+                "Mexican-American War (1846–48)",
+                "NAFTA (1994)"
+              ],
+              "tapToHear": "Put these events in Mexico's history in order.",
+              "topic": "historical-perspectives"
+            },
+            {
+              "format": "build_it",
+              "subject": "Mathematics",
+              "skill": "graphing steps",
+              "prompt": "Build the steps for graphing with slope and y-intercept.",
+              "stepsInOrder": [
+                "Plot (0, b)",
+                "Use rise/run to find a second point",
+                "Draw the line",
+                "Check points in the equation"
+              ],
+              "tapToHear": "Build the steps for graphing with slope and y-intercept.",
+              "topic": "slope-intercept-form"
+            },
+            {
+              "format": "sorting",
+              "subject": "Mathematics",
+              "skill": "direction of shifts",
+              "prompt": "Sort each equation by how y = |x| moves.",
+              "groups": {
+                "Up": [
+                  "y = |x| + 6"
+                ],
+                "Down": [
+                  "y = |x| − 3"
+                ],
+                "Left": [
+                  "y = |x + 4|"
+                ],
+                "Right": [
+                  "y = |x − 2|"
+                ]
+              },
+              "tapToHear": "Sort each equation by how y = |x| moves.",
+              "topic": "absolute-value-functions"
+            },
+            {
+              "format": "matching",
+              "subject": "Science",
+              "skill": "measuring devices",
+              "prompt": "Match each device to what it shows.",
+              "pairs": [
+                [
+                  "Wilson cloud chamber",
+                  "tracks showing direction, speed, and distance of charged particles"
+                ],
+                [
+                  "Geiger counter",
+                  "intensity of radiation in counts per minute"
+                ]
+              ],
+              "tapToHear": "Match each device to what it shows.",
+              "topic": "radioactivity"
+            },
+            {
+              "format": "matching",
+              "subject": "Science",
+              "skill": "Matter and Change review vocabulary",
+              "prompt": "Match each word to its definition.",
+              "pairs": [
+                [
+                  "hydronium",
+                  "the positive ion that results when a hydrogen ion is bonded to a water molecule (H3O+)"
+                ],
+                [
+                  "hydroxide",
+                  "a negative ion composed of a covalently bonded oxygen and hydrogen, (OH-)"
+                ],
+                [
+                  "ion",
+                  "a charged atom or group of atoms"
+                ],
+                [
+                  "law of conservation of mass",
+                  "principle that during a chemical reaction the total mass of the system is unchanged"
+                ],
+                [
+                  "octet",
+                  "eight electrons in the valence energy level of an atom"
+                ]
+              ],
+              "tapToHear": "Match each word to its definition."
+            },
+            {
+              "format": "sorting",
+              "subject": "Science",
+              "skill": "acids and bases by pH",
+              "prompt": "Sort each pH into Acid, Neutral, or Base.",
+              "groups": {
+                "Acid": [
+                  "pH 2",
+                  "pH 5.5"
+                ],
+                "Neutral": [
+                  "pH 7"
+                ],
+                "Base": [
+                  "pH 9",
+                  "pH 13"
+                ]
+              },
+              "tapToHear": "Sort each pH into Acid, Neutral, or Base."
+            },
+            {
+              "format": "matching",
+              "subject": "History & Geography",
+              "skill": "North America review vocabulary",
+              "prompt": "Match each word to its definition.",
+              "pairs": [
+                [
+                  "archipelago",
+                  "a group of islands clustered together in a large body of water"
+                ],
+                [
+                  "permafrost",
+                  "permanently frozen soil beneath the surface in polar and near-polar areas"
+                ],
+                [
+                  "drainage basin",
+                  "all the land drained by a river and the streams that flow into that river"
+                ],
+                [
+                  "peninsula",
+                  "a land mass surrounded by water on three sides"
+                ],
+                [
+                  "federation",
+                  "a system of government where power is shared between two levels"
+                ],
+                [
+                  "province",
+                  "the political division used in Canada and some other countries"
+                ],
+                [
+                  "rain shadow",
+                  "an area that receives less precipitation because of its location on the leeward side of a mountain"
+                ],
+                [
+                  "tsunami",
+                  "a large wave caused by an underwater earthquake or volcano"
+                ]
+              ],
+              "tapToHear": "Match each word to its definition."
+            },
+            {
+              "format": "matching",
+              "subject": "History & Geography",
+              "skill": "countries in spatial terms",
+              "prompt": "Match each country to its geography.",
+              "pairs": [
+                [
+                  "Canada",
+                  "mountains, plains, and tundra"
+                ],
+                [
+                  "Greenland",
+                  "mountains and permafrost"
+                ],
+                [
+                  "Mexico",
+                  "coastal plains, plateaus, and mountains"
+                ]
+              ],
+              "tapToHear": "Match each country to its geography."
+            }
+          ],
+          "itemCount": 10
+        },
+        "problemSolving": {
+          "label": "Problem solving",
+          "goal": "modest daily goal (set at launch)",
+          "stepRules": {
+            "layout": "Full worked layout stays on screen and fills in as the student goes; current step highlighted.",
+            "wrongStepBlocks": true,
+            "firstMiss": "hint + retry (same step)",
+            "secondMiss": "show that step's correct value with a one-line reason; student types it in before continuing",
+            "afterHelpedStep": "fresh look-alike problem afterward; skill returns in 1-2 days",
+            "correctedValueCarriesForward": true,
+            "basicFactSlip": "a basic-fact slip inside a procedure goes to the Facts drill, not against the procedure skill",
+            "freshNumbers": "every appearance, including retries and review",
+            "ramp": "easy -> medium -> tricky (IXL-inspired), no score point drops"
+          },
+          "items": [
+            {
+              "subject": "Mathematics",
+              "skill": "write in general form",
+              "level": "medium",
+              "prompt": "Write 2x − y = 5 in general form.",
+              "steps": [
+                {
+                  "step": "Move all terms to one side",
+                  "answer": "2x − y − 5 = 0",
+                  "hint": "Subtract 5 from both sides.",
+                  "reasonIfShown": "General form equals 0."
+                },
+                {
+                  "step": "Check the rules",
+                  "answer": "2x − y − 5 = 0",
+                  "hint": "First coefficient positive; GCF of 2, 1, 5 is 1.",
+                  "reasonIfShown": "Already in general form."
+                }
+              ],
+              "answer": "2x − y − 5 = 0",
+              "mode": "step_by_step",
+              "topic": "linear-equations"
+            },
+            {
+              "subject": "Science",
+              "skill": "read a fission equation",
+              "level": "medium",
+              "prompt": "In a fission equation, U-235 (atomic number 92) + 1 neutron → Sr-90 (atomic number 38) + Xe + 3 neutrons. What is the atomic number of the Xe nucleus?",
+              "steps": [
+                {
+                  "step": "Total atomic number on the left",
+                  "answer": "92",
+                  "hint": "Neutrons add 0.",
+                  "reasonIfShown": "Atomic numbers balance."
+                },
+                {
+                  "step": "Subtract Sr",
+                  "answer": "54",
+                  "hint": "92 − 38 = 54.",
+                  "reasonIfShown": "Right side must total 92."
+                }
+              ],
+              "answer": "54",
+              "mode": "step_by_step",
+              "topic": "nuclear-energy"
+            },
+            {
+              "format": "tap_choice",
+              "subject": "History & Geography",
+              "skill": "Greenland strategic",
+              "prompt": "Why was Greenland strategically important?",
+              "answer": "Its location between North America and Europe made it useful for defense, with US bases in WWII and a 1951 defense agreement.",
+              "rubric": [
+                "answer",
+                "reason"
+              ],
+              "tapToHear": "Why was Greenland strategically important?",
+              "topic": "historical-perspectives",
+              "originalFormat": "explain_why",
+              "choices": [
+                "Its location between North America and Europe made it useful for defense, with US bases in WWII and a 1951 defense agreement.",
+                "Its warm climate and large farms made it important for feeding Europe.",
+                "It was far from both North America and Europe, so no country wanted to defend it."
+              ],
+              "correctIndex": 0
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "convert to slope-intercept form",
+              "level": "medium",
+              "prompt": "Write 4x + 2y = 10 in slope-intercept form.",
+              "steps": [
+                {
+                  "step": "Subtract 4x from both sides",
+                  "answer": "2y = −4x + 10",
+                  "hint": "Move the x term.",
+                  "reasonIfShown": "Properties of equality."
+                },
+                {
+                  "step": "Divide every term by 2",
+                  "answer": "y = −2x + 5",
+                  "hint": "Divide by the coefficient of y.",
+                  "reasonIfShown": "Solve for y."
+                }
+              ],
+              "answer": "y = −2x + 5",
+              "mode": "step_by_step",
+              "topic": "slope-intercept-form"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "horizontal translation",
+              "level": "medium",
+              "prompt": "Describe the translation of y = |x + 7|.",
+              "steps": [
+                {
+                  "step": "Where is the number?",
+                  "answer": "inside the bars",
+                  "hint": "+7 is inside.",
+                  "reasonIfShown": "Inside → left or right, opposite sign."
+                },
+                {
+                  "step": "Direction",
+                  "answer": "left 7",
+                  "hint": "Plus inside → left.",
+                  "reasonIfShown": "Vertex (−7, 0)."
+                }
+              ],
+              "answer": "left 7",
+              "mode": "step_by_step",
+              "topic": "absolute-value-functions"
+            },
+            {
+              "subject": "Science",
+              "skill": "half-life count to a fraction remaining",
+              "level": "tricky",
+              "prompt": "A sample has a half-life of 3 hours. After how many hours is 1/8 of the sample left?",
+              "steps": [
+                {
+                  "step": "Count halvings to reach 1/8",
+                  "answer": "3",
+                  "hint": "1 → 1/2 → 1/4 → 1/8.",
+                  "reasonIfShown": "Each half-life halves the sample."
+                },
+                {
+                  "step": "Multiply by the half-life",
+                  "answer": "9 hours",
+                  "hint": "3 × 3.",
+                  "reasonIfShown": "Time = half-lives × length of one half-life."
+                }
+              ],
+              "answer": "9 hours",
+              "mode": "step_by_step"
+            }
+          ],
+          "itemCount": 6
+        },
+        "reviewModelsUsed": [
+          "Matter and Change unit review (question types as look-alike models)",
+          "World Geography North America unit review (question types as look-alike models)"
+        ]
+      },
+      "catechismAndScripture": {
+        "label": "Bible & Catechism",
+        "note": "separate section"
+      },
+      "sessionRules": {
+        "timer": false,
+        "softCapMinutes": 20,
+        "overtimeMinutes": 10,
+        "hardStopMinutes": 30,
+        "unfinishedCarryOver": "unfinished items go first next day"
+      },
+      "note": "Jan 11–15 Learn overlay not built in this pass (full Learn overlay scope is Jan 4–8); Daily Review adds unit-review look-alikes. Jan 12–15 lessons have no method notes yet."
+    },
+    {
+      "date": "2027-01-12",
+      "weekday": "Tuesday",
+      "todaysLessons": {
+        "label": "Today's Lessons",
+        "organizedBy": "today's Monarch lessons/subjects",
+        "groups": []
+      },
+      "dailyReview": {
+        "label": "Daily Review",
+        "mixed": true,
+        "topicsIncluded": [
+          "radioactivity",
+          "effective-transitions",
+          "slope",
+          "nuclear-reactions",
+          "environment-and-society",
+          "linear-equations",
+          "nuclear-energy",
+          "historical-perspectives",
+          "slope-intercept-form",
+          "absolute-value-functions"
+        ],
+        "facts": {
+          "label": "Facts",
+          "goal": "modest daily goal (set at launch)",
+          "items": [
+            {
+              "format": "build_it",
+              "subject": "Mathematics",
+              "skill": "graphing steps",
+              "prompt": "Build the steps for graphing with slope and y-intercept.",
+              "stepsInOrder": [
+                "Plot (0, b)",
+                "Use rise/run to find a second point",
+                "Draw the line",
+                "Check points in the equation"
+              ],
+              "tapToHear": "Build the steps for graphing with slope and y-intercept.",
+              "topic": "slope-intercept-form"
+            },
+            {
+              "format": "sorting",
+              "subject": "Mathematics",
+              "skill": "direction of shifts",
+              "prompt": "Sort each equation by how y = |x| moves.",
+              "groups": {
+                "Up": [
+                  "y = |x| + 6"
+                ],
+                "Down": [
+                  "y = |x| − 3"
+                ],
+                "Left": [
+                  "y = |x + 4|"
+                ],
+                "Right": [
+                  "y = |x − 2|"
+                ]
+              },
+              "tapToHear": "Sort each equation by how y = |x| moves.",
+              "topic": "absolute-value-functions"
+            },
+            {
+              "format": "matching",
+              "subject": "Science",
+              "skill": "measuring devices",
+              "prompt": "Match each device to what it shows.",
+              "pairs": [
+                [
+                  "Wilson cloud chamber",
+                  "tracks showing direction, speed, and distance of charged particles"
+                ],
+                [
+                  "Geiger counter",
+                  "intensity of radiation in counts per minute"
+                ]
+              ],
+              "tapToHear": "Match each device to what it shows.",
+              "topic": "radioactivity"
+            },
+            {
+              "format": "matching",
+              "subject": "Language Arts",
+              "skill": "pick the transition",
+              "prompt": "Match each pair of ideas to the transition type that connects them.",
+              "pairs": [
+                [
+                  "It rained all night. ___ the game was canceled.",
+                  "cause & effect (therefore)"
+                ],
+                [
+                  "Cats sleep most of the day. ___, dogs need long walks.",
+                  "difference (On the other hand)"
+                ],
+                [
+                  "Mix the flour. ___ add the eggs.",
+                  "time (Next)"
+                ]
+              ],
+              "tapToHear": "Match each pair of ideas to the transition type that connects them.",
+              "topic": "effective-transitions"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Mathematics",
+              "skill": "two points same slope",
+              "prompt": "True or false? Different pairs of points on the same line can give different slopes.",
+              "answer": "False",
+              "fix": "Any two points on a line give the same slope.",
+              "tapToHear": "True or false? Different pairs of points on the same line can give different slopes.",
+              "topic": "slope"
+            },
+            {
+              "format": "ordering",
+              "subject": "Science",
+              "skill": "half-life remaining",
+              "prompt": "Put the percent remaining in order as half-lives pass.",
+              "items": [
+                "12.5%",
+                "100%",
+                "25%",
+                "50%",
+                "6.25%"
+              ],
+              "answer": [
+                "100%",
+                "50%",
+                "25%",
+                "12.5%",
+                "6.25%"
+              ],
+              "tapToHear": "Put the percent remaining in order as half-lives pass.",
+              "topic": "nuclear-reactions"
+            },
+            {
+              "format": "matching",
+              "subject": "Science",
+              "skill": "Matter and Change review vocabulary",
+              "prompt": "Match each word to its definition.",
+              "pairs": [
+                [
+                  "hydronium",
+                  "the positive ion that results when a hydrogen ion is bonded to a water molecule (H3O+)"
+                ],
+                [
+                  "hydroxide",
+                  "a negative ion composed of a covalently bonded oxygen and hydrogen, (OH-)"
+                ],
+                [
+                  "ion",
+                  "a charged atom or group of atoms"
+                ],
+                [
+                  "law of conservation of mass",
+                  "principle that during a chemical reaction the total mass of the system is unchanged"
+                ],
+                [
+                  "octet",
+                  "eight electrons in the valence energy level of an atom"
+                ]
+              ],
+              "tapToHear": "Match each word to its definition."
+            },
+            {
+              "format": "sorting",
+              "subject": "Science",
+              "skill": "acids and bases by pH",
+              "prompt": "Sort each pH into Acid, Neutral, or Base.",
+              "groups": {
+                "Acid": [
+                  "pH 2",
+                  "pH 5.5"
+                ],
+                "Neutral": [
+                  "pH 7"
+                ],
+                "Base": [
+                  "pH 9",
+                  "pH 13"
+                ]
+              },
+              "tapToHear": "Sort each pH into Acid, Neutral, or Base."
+            },
+            {
+              "format": "matching",
+              "subject": "History & Geography",
+              "skill": "North America review vocabulary",
+              "prompt": "Match each word to its definition.",
+              "pairs": [
+                [
+                  "archipelago",
+                  "a group of islands clustered together in a large body of water"
+                ],
+                [
+                  "permafrost",
+                  "permanently frozen soil beneath the surface in polar and near-polar areas"
+                ],
+                [
+                  "drainage basin",
+                  "all the land drained by a river and the streams that flow into that river"
+                ],
+                [
+                  "peninsula",
+                  "a land mass surrounded by water on three sides"
+                ],
+                [
+                  "federation",
+                  "a system of government where power is shared between two levels"
+                ],
+                [
+                  "province",
+                  "the political division used in Canada and some other countries"
+                ],
+                [
+                  "rain shadow",
+                  "an area that receives less precipitation because of its location on the leeward side of a mountain"
+                ],
+                [
+                  "tsunami",
+                  "a large wave caused by an underwater earthquake or volcano"
+                ]
+              ],
+              "tapToHear": "Match each word to its definition."
+            },
+            {
+              "format": "matching",
+              "subject": "History & Geography",
+              "skill": "countries in spatial terms",
+              "prompt": "Match each country to its geography.",
+              "pairs": [
+                [
+                  "Canada",
+                  "mountains, plains, and tundra"
+                ],
+                [
+                  "Greenland",
+                  "mountains and permafrost"
+                ],
+                [
+                  "Mexico",
+                  "coastal plains, plateaus, and mountains"
+                ]
+              ],
+              "tapToHear": "Match each country to its geography."
+            }
+          ],
+          "itemCount": 10
+        },
+        "problemSolving": {
+          "label": "Problem solving",
+          "goal": "modest daily goal (set at launch)",
+          "stepRules": {
+            "layout": "Full worked layout stays on screen and fills in as the student goes; current step highlighted.",
+            "wrongStepBlocks": true,
+            "firstMiss": "hint + retry (same step)",
+            "secondMiss": "show that step's correct value with a one-line reason; student types it in before continuing",
+            "afterHelpedStep": "fresh look-alike problem afterward; skill returns in 1-2 days",
+            "correctedValueCarriesForward": true,
+            "basicFactSlip": "a basic-fact slip inside a procedure goes to the Facts drill, not against the procedure skill",
+            "freshNumbers": "every appearance, including retries and review",
+            "ramp": "easy -> medium -> tricky (IXL-inspired), no score point drops"
+          },
+          "items": [
+            {
+              "subject": "Mathematics",
+              "skill": "convert to slope-intercept form",
+              "level": "medium",
+              "prompt": "Write 4x + 2y = 10 in slope-intercept form.",
+              "steps": [
+                {
+                  "step": "Subtract 4x from both sides",
+                  "answer": "2y = −4x + 10",
+                  "hint": "Move the x term.",
+                  "reasonIfShown": "Properties of equality."
+                },
+                {
+                  "step": "Divide every term by 2",
+                  "answer": "y = −2x + 5",
+                  "hint": "Divide by the coefficient of y.",
+                  "reasonIfShown": "Solve for y."
+                }
+              ],
+              "answer": "y = −2x + 5",
+              "mode": "step_by_step",
+              "topic": "slope-intercept-form"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "horizontal translation",
+              "level": "medium",
+              "prompt": "Describe the translation of y = |x + 7|.",
+              "steps": [
+                {
+                  "step": "Where is the number?",
+                  "answer": "inside the bars",
+                  "hint": "+7 is inside.",
+                  "reasonIfShown": "Inside → left or right, opposite sign."
+                },
+                {
+                  "step": "Direction",
+                  "answer": "left 7",
+                  "hint": "Plus inside → left.",
+                  "reasonIfShown": "Vertex (−7, 0)."
+                }
+              ],
+              "answer": "left 7",
+              "mode": "step_by_step",
+              "topic": "absolute-value-functions"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "slope as a grade",
+              "level": "tricky",
+              "prompt": "A road drops 15 feet over a horizontal distance of 200 feet. What is its grade, as a percent, and is the slope positive or negative?",
+              "steps": [
+                {
+                  "step": "Write rise over run",
+                  "answer": "−15/200",
+                  "hint": "Drop means negative rise.",
+                  "reasonIfShown": "Going down left to right is negative."
+                },
+                {
+                  "step": "Simplify",
+                  "answer": "−3/40",
+                  "hint": "Divide by 5.",
+                  "reasonIfShown": "Lowest terms."
+                },
+                {
+                  "step": "Write as a percent",
+                  "answer": "−7.5%",
+                  "hint": "3 ÷ 40 = 0.075.",
+                  "reasonIfShown": "Downgrade → negative slope."
+                }
+              ],
+              "answer": "−7.5% (negative)",
+              "mode": "step_by_step",
+              "topic": "slope"
+            },
+            {
+              "subject": "Science",
+              "skill": "half-life amount remaining",
+              "level": "tricky",
+              "prompt": "A 96 g sample has a half-life of 5 days. How much remains after 20 days?",
+              "steps": [
+                {
+                  "step": "Count half-lives",
+                  "answer": "4",
+                  "hint": "20 ÷ 5 = 4.",
+                  "reasonIfShown": "Each half-life cuts the sample in half."
+                },
+                {
+                  "step": "Halve each time",
+                  "answer": "96 → 48 → 24 → 12 → 6",
+                  "hint": "Four halvings.",
+                  "reasonIfShown": "One halving per half-life."
+                }
+              ],
+              "answer": "6 g",
+              "mode": "step_by_step",
+              "topic": "nuclear-reactions"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "find intercepts",
+              "level": "tricky",
+              "prompt": "Find the x-intercept and y-intercept of 4x − 3y = 12.",
+              "steps": [
+                {
+                  "step": "x-intercept: let y = 0",
+                  "answer": "(3, 0)",
+                  "hint": "4x = 12.",
+                  "reasonIfShown": "The line crosses the x-axis where y = 0."
+                },
+                {
+                  "step": "y-intercept: let x = 0",
+                  "answer": "(0, −4)",
+                  "hint": "−3y = 12.",
+                  "reasonIfShown": "The line crosses the y-axis where x = 0."
+                }
+              ],
+              "answer": "x-intercept (3, 0); y-intercept (0, −4)",
+              "mode": "step_by_step",
+              "topic": "linear-equations"
+            },
+            {
+              "subject": "Science",
+              "skill": "half-life count to a fraction remaining",
+              "level": "tricky",
+              "prompt": "A sample has a half-life of 3 hours. After how many hours is 1/8 of the sample left?",
+              "steps": [
+                {
+                  "step": "Count halvings to reach 1/8",
+                  "answer": "3",
+                  "hint": "1 → 1/2 → 1/4 → 1/8.",
+                  "reasonIfShown": "Each half-life halves the sample."
+                },
+                {
+                  "step": "Multiply by the half-life",
+                  "answer": "9 hours",
+                  "hint": "3 × 3.",
+                  "reasonIfShown": "Time = half-lives × length of one half-life."
+                }
+              ],
+              "answer": "9 hours",
+              "mode": "step_by_step"
+            }
+          ],
+          "itemCount": 6
+        },
+        "reviewModelsUsed": [
+          "Matter and Change unit review (question types as look-alike models)",
+          "World Geography North America unit review (question types as look-alike models)"
+        ]
+      },
+      "catechismAndScripture": {
+        "label": "Bible & Catechism",
+        "note": "separate section"
+      },
+      "sessionRules": {
+        "timer": false,
+        "softCapMinutes": 20,
+        "overtimeMinutes": 10,
+        "hardStopMinutes": 30,
+        "unfinishedCarryOver": "unfinished items go first next day"
+      },
+      "note": "Jan 11–15 Learn overlay not built in this pass (full Learn overlay scope is Jan 4–8); Daily Review adds unit-review look-alikes. Jan 12–15 lessons have no method notes yet."
+    },
+    {
+      "date": "2027-01-13",
+      "weekday": "Wednesday",
+      "todaysLessons": {
+        "label": "Today's Lessons",
+        "organizedBy": "today's Monarch lessons/subjects",
+        "groups": []
+      },
+      "dailyReview": {
+        "label": "Daily Review",
+        "mixed": true,
+        "topicsIncluded": [
+          "radioactivity",
+          "effective-transitions",
+          "slope",
+          "nuclear-reactions",
+          "environment-and-society",
+          "linear-equations",
+          "nuclear-energy",
+          "historical-perspectives",
+          "slope-intercept-form",
+          "absolute-value-functions"
+        ],
+        "facts": {
+          "label": "Facts",
+          "goal": "modest daily goal (set at launch)",
+          "items": [
+            {
+              "format": "matching",
+              "subject": "Language Arts",
+              "skill": "pick the transition",
+              "prompt": "Match each pair of ideas to the transition type that connects them.",
+              "pairs": [
+                [
+                  "It rained all night. ___ the game was canceled.",
+                  "cause & effect (therefore)"
+                ],
+                [
+                  "Cats sleep most of the day. ___, dogs need long walks.",
+                  "difference (On the other hand)"
+                ],
+                [
+                  "Mix the flour. ___ add the eggs.",
+                  "time (Next)"
+                ]
+              ],
+              "tapToHear": "Match each pair of ideas to the transition type that connects them.",
+              "topic": "effective-transitions"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Mathematics",
+              "skill": "two points same slope",
+              "prompt": "True or false? Different pairs of points on the same line can give different slopes.",
+              "answer": "False",
+              "fix": "Any two points on a line give the same slope.",
+              "tapToHear": "True or false? Different pairs of points on the same line can give different slopes.",
+              "topic": "slope"
+            },
+            {
+              "format": "ordering",
+              "subject": "Science",
+              "skill": "half-life remaining",
+              "prompt": "Put the percent remaining in order as half-lives pass.",
+              "items": [
+                "12.5%",
+                "100%",
+                "25%",
+                "50%",
+                "6.25%"
+              ],
+              "answer": [
+                "100%",
+                "50%",
+                "25%",
+                "12.5%",
+                "6.25%"
+              ],
+              "tapToHear": "Put the percent remaining in order as half-lives pass.",
+              "topic": "nuclear-reactions"
+            },
+            {
+              "format": "sorting",
+              "subject": "History & Geography",
+              "skill": "ways to conserve",
+              "prompt": "Which actions help conserve freshwater?",
+              "items": [
+                "fix leaks",
+                "leave taps running",
+                "water early or late",
+                "collect rainwater",
+                "dump waste in rivers"
+              ],
+              "answer": [
+                "fix leaks",
+                "water early or late",
+                "collect rainwater"
+              ],
+              "tapToHear": "Which actions help conserve freshwater?",
+              "topic": "environment-and-society"
+            },
+            {
+              "format": "sorting",
+              "subject": "Mathematics",
+              "skill": "horizontal vs vertical",
+              "prompt": "Sort each equation into Vertical line or Horizontal line.",
+              "groups": {
+                "Vertical line": [
+                  "x = 4",
+                  "x = −7"
+                ],
+                "Horizontal line": [
+                  "y = 2",
+                  "y = −5"
+                ]
+              },
+              "tapToHear": "Sort each equation into Vertical line or Horizontal line.",
+              "topic": "linear-equations"
+            },
+            {
+              "format": "sorting",
+              "subject": "Science",
+              "skill": "pros and cons of nuclear power",
+              "prompt": "Sort each into Advantage or Disadvantage of nuclear power.",
+              "groups": {
+                "Advantage": [
+                  "little CO₂",
+                  "no air pollutants"
+                ],
+                "Disadvantage": [
+                  "radiation exposure",
+                  "waste storage for at least 10,000 years",
+                  "heated cooling water harms aquatic life",
+                  "accident risk"
+                ]
+              },
+              "tapToHear": "Sort each into Advantage or Disadvantage of nuclear power.",
+              "topic": "nuclear-energy"
+            },
+            {
+              "format": "matching",
+              "subject": "Science",
+              "skill": "Matter and Change review vocabulary",
+              "prompt": "Match each word to its definition.",
+              "pairs": [
+                [
+                  "hydronium",
+                  "the positive ion that results when a hydrogen ion is bonded to a water molecule (H3O+)"
+                ],
+                [
+                  "hydroxide",
+                  "a negative ion composed of a covalently bonded oxygen and hydrogen, (OH-)"
+                ],
+                [
+                  "ion",
+                  "a charged atom or group of atoms"
+                ],
+                [
+                  "law of conservation of mass",
+                  "principle that during a chemical reaction the total mass of the system is unchanged"
+                ],
+                [
+                  "octet",
+                  "eight electrons in the valence energy level of an atom"
+                ]
+              ],
+              "tapToHear": "Match each word to its definition."
+            },
+            {
+              "format": "sorting",
+              "subject": "Science",
+              "skill": "acids and bases by pH",
+              "prompt": "Sort each pH into Acid, Neutral, or Base.",
+              "groups": {
+                "Acid": [
+                  "pH 2",
+                  "pH 5.5"
+                ],
+                "Neutral": [
+                  "pH 7"
+                ],
+                "Base": [
+                  "pH 9",
+                  "pH 13"
+                ]
+              },
+              "tapToHear": "Sort each pH into Acid, Neutral, or Base."
+            },
+            {
+              "format": "matching",
+              "subject": "History & Geography",
+              "skill": "North America review vocabulary",
+              "prompt": "Match each word to its definition.",
+              "pairs": [
+                [
+                  "archipelago",
+                  "a group of islands clustered together in a large body of water"
+                ],
+                [
+                  "permafrost",
+                  "permanently frozen soil beneath the surface in polar and near-polar areas"
+                ],
+                [
+                  "drainage basin",
+                  "all the land drained by a river and the streams that flow into that river"
+                ],
+                [
+                  "peninsula",
+                  "a land mass surrounded by water on three sides"
+                ],
+                [
+                  "federation",
+                  "a system of government where power is shared between two levels"
+                ],
+                [
+                  "province",
+                  "the political division used in Canada and some other countries"
+                ],
+                [
+                  "rain shadow",
+                  "an area that receives less precipitation because of its location on the leeward side of a mountain"
+                ],
+                [
+                  "tsunami",
+                  "a large wave caused by an underwater earthquake or volcano"
+                ]
+              ],
+              "tapToHear": "Match each word to its definition."
+            },
+            {
+              "format": "matching",
+              "subject": "History & Geography",
+              "skill": "countries in spatial terms",
+              "prompt": "Match each country to its geography.",
+              "pairs": [
+                [
+                  "Canada",
+                  "mountains, plains, and tundra"
+                ],
+                [
+                  "Greenland",
+                  "mountains and permafrost"
+                ],
+                [
+                  "Mexico",
+                  "coastal plains, plateaus, and mountains"
+                ]
+              ],
+              "tapToHear": "Match each country to its geography."
+            }
+          ],
+          "itemCount": 10
+        },
+        "problemSolving": {
+          "label": "Problem solving",
+          "goal": "modest daily goal (set at launch)",
+          "stepRules": {
+            "layout": "Full worked layout stays on screen and fills in as the student goes; current step highlighted.",
+            "wrongStepBlocks": true,
+            "firstMiss": "hint + retry (same step)",
+            "secondMiss": "show that step's correct value with a one-line reason; student types it in before continuing",
+            "afterHelpedStep": "fresh look-alike problem afterward; skill returns in 1-2 days",
+            "correctedValueCarriesForward": true,
+            "basicFactSlip": "a basic-fact slip inside a procedure goes to the Facts drill, not against the procedure skill",
+            "freshNumbers": "every appearance, including retries and review",
+            "ramp": "easy -> medium -> tricky (IXL-inspired), no score point drops"
+          },
+          "items": [
+            {
+              "subject": "Science",
+              "skill": "half-life amount remaining",
+              "level": "tricky",
+              "prompt": "A 96 g sample has a half-life of 5 days. How much remains after 20 days?",
+              "steps": [
+                {
+                  "step": "Count half-lives",
+                  "answer": "4",
+                  "hint": "20 ÷ 5 = 4.",
+                  "reasonIfShown": "Each half-life cuts the sample in half."
+                },
+                {
+                  "step": "Halve each time",
+                  "answer": "96 → 48 → 24 → 12 → 6",
+                  "hint": "Four halvings.",
+                  "reasonIfShown": "One halving per half-life."
+                }
+              ],
+              "answer": "6 g",
+              "mode": "step_by_step",
+              "topic": "nuclear-reactions"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "find intercepts",
+              "level": "tricky",
+              "prompt": "Find the x-intercept and y-intercept of 4x − 3y = 12.",
+              "steps": [
+                {
+                  "step": "x-intercept: let y = 0",
+                  "answer": "(3, 0)",
+                  "hint": "4x = 12.",
+                  "reasonIfShown": "The line crosses the x-axis where y = 0."
+                },
+                {
+                  "step": "y-intercept: let x = 0",
+                  "answer": "(0, −4)",
+                  "hint": "−3y = 12.",
+                  "reasonIfShown": "The line crosses the y-axis where x = 0."
+                }
+              ],
+              "answer": "x-intercept (3, 0); y-intercept (0, −4)",
+              "mode": "step_by_step",
+              "topic": "linear-equations"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "convert with fractions",
+              "level": "tricky",
+              "prompt": "Write 3x − 4y = 8 in slope-intercept form.",
+              "steps": [
+                {
+                  "step": "Subtract 3x from both sides",
+                  "answer": "−4y = −3x + 8",
+                  "hint": "Move the x term.",
+                  "reasonIfShown": "Keep signs."
+                },
+                {
+                  "step": "Divide every term by −4",
+                  "answer": "y = (3/4)x − 2",
+                  "hint": "−3 ÷ −4 = 3/4; 8 ÷ −4 = −2.",
+                  "reasonIfShown": "Dividing by a negative changes signs."
+                }
+              ],
+              "answer": "y = (3/4)x − 2",
+              "mode": "step_by_step",
+              "topic": "slope-intercept-form"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "combined translation, table of values",
+              "level": "tricky",
+              "prompt": "Find the vertex of y = |x − 3| + 2 and give y when x = 1.",
+              "steps": [
+                {
+                  "step": "Horizontal shift",
+                  "answer": "right 3",
+                  "hint": "−3 inside.",
+                  "reasonIfShown": "Vertex x = 3."
+                },
+                {
+                  "step": "Vertical shift",
+                  "answer": "up 2",
+                  "hint": "+2 outside.",
+                  "reasonIfShown": "Vertex (3, 2)."
+                },
+                {
+                  "step": "Evaluate at x = 1",
+                  "answer": "4",
+                  "hint": "|1 − 3| + 2 = 2 + 2.",
+                  "reasonIfShown": "Table of values checks the graph."
+                }
+              ],
+              "answer": "vertex (3, 2); y = 4",
+              "mode": "step_by_step",
+              "topic": "absolute-value-functions"
+            },
+            {
+              "format": "tap_choice",
+              "subject": "Science",
+              "skill": "why nuclei are unstable",
+              "prompt": "Why do larger nuclei tend to be unstable?",
+              "answer": "Electric repulsion between protons grows in larger nuclei until it overcomes the strong force.",
+              "rubric": [
+                "answer",
+                "reason"
+              ],
+              "tapToHear": "Why do larger nuclei tend to be unstable?",
+              "topic": "radioactivity",
+              "originalFormat": "explain_why",
+              "choices": [
+                "The strong force grows faster than electric repulsion as nuclei get larger.",
+                "Electric repulsion between protons grows in larger nuclei until it overcomes the strong force.",
+                "Larger nuclei have fewer protons, so there is nothing to hold them together."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "subject": "Science",
+              "skill": "half-life count to a fraction remaining",
+              "level": "tricky",
+              "prompt": "A sample has a half-life of 3 hours. After how many hours is 1/8 of the sample left?",
+              "steps": [
+                {
+                  "step": "Count halvings to reach 1/8",
+                  "answer": "3",
+                  "hint": "1 → 1/2 → 1/4 → 1/8.",
+                  "reasonIfShown": "Each half-life halves the sample."
+                },
+                {
+                  "step": "Multiply by the half-life",
+                  "answer": "9 hours",
+                  "hint": "3 × 3.",
+                  "reasonIfShown": "Time = half-lives × length of one half-life."
+                }
+              ],
+              "answer": "9 hours",
+              "mode": "step_by_step"
+            }
+          ],
+          "itemCount": 6
+        },
+        "reviewModelsUsed": [
+          "Matter and Change unit review (question types as look-alike models)",
+          "World Geography North America unit review (question types as look-alike models)"
+        ]
+      },
+      "catechismAndScripture": {
+        "label": "Bible & Catechism",
+        "note": "separate section"
+      },
+      "sessionRules": {
+        "timer": false,
+        "softCapMinutes": 20,
+        "overtimeMinutes": 10,
+        "hardStopMinutes": 30,
+        "unfinishedCarryOver": "unfinished items go first next day"
+      },
+      "note": "Jan 11–15 Learn overlay not built in this pass (full Learn overlay scope is Jan 4–8); Daily Review adds unit-review look-alikes. Jan 12–15 lessons have no method notes yet."
+    },
+    {
+      "date": "2027-01-14",
+      "weekday": "Thursday",
+      "todaysLessons": {
+        "label": "Today's Lessons",
+        "organizedBy": "today's Monarch lessons/subjects",
+        "groups": []
+      },
+      "dailyReview": {
+        "label": "Daily Review",
+        "mixed": true,
+        "topicsIncluded": [
+          "radioactivity",
+          "effective-transitions",
+          "slope",
+          "nuclear-reactions",
+          "environment-and-society",
+          "linear-equations",
+          "nuclear-energy",
+          "historical-perspectives",
+          "slope-intercept-form",
+          "absolute-value-functions"
+        ],
+        "facts": {
+          "label": "Facts",
+          "goal": "modest daily goal (set at launch)",
+          "items": [
+            {
+              "format": "sorting",
+              "subject": "History & Geography",
+              "skill": "ways to conserve",
+              "prompt": "Which actions help conserve freshwater?",
+              "items": [
+                "fix leaks",
+                "leave taps running",
+                "water early or late",
+                "collect rainwater",
+                "dump waste in rivers"
+              ],
+              "answer": [
+                "fix leaks",
+                "water early or late",
+                "collect rainwater"
+              ],
+              "tapToHear": "Which actions help conserve freshwater?",
+              "topic": "environment-and-society"
+            },
+            {
+              "format": "sorting",
+              "subject": "Mathematics",
+              "skill": "horizontal vs vertical",
+              "prompt": "Sort each equation into Vertical line or Horizontal line.",
+              "groups": {
+                "Vertical line": [
+                  "x = 4",
+                  "x = −7"
+                ],
+                "Horizontal line": [
+                  "y = 2",
+                  "y = −5"
+                ]
+              },
+              "tapToHear": "Sort each equation into Vertical line or Horizontal line.",
+              "topic": "linear-equations"
+            },
+            {
+              "format": "sorting",
+              "subject": "Science",
+              "skill": "pros and cons of nuclear power",
+              "prompt": "Sort each into Advantage or Disadvantage of nuclear power.",
+              "groups": {
+                "Advantage": [
+                  "little CO₂",
+                  "no air pollutants"
+                ],
+                "Disadvantage": [
+                  "radiation exposure",
+                  "waste storage for at least 10,000 years",
+                  "heated cooling water harms aquatic life",
+                  "accident risk"
+                ]
+              },
+              "tapToHear": "Sort each into Advantage or Disadvantage of nuclear power.",
+              "topic": "nuclear-energy"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "History & Geography",
+              "skill": "first inhabitants",
+              "prompt": "True or false? The first inhabitants of Greenland were the Vikings.",
+              "answer": "False",
+              "fix": "The first inhabitants of Greenland were the Inuit; Eric the Red, a Viking, formed the first European settlement.",
+              "tapToHear": "True or false? The first inhabitants of Greenland were the Vikings.",
+              "topic": "historical-perspectives"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Mathematics",
+              "skill": "vertical lines",
+              "prompt": "True or false? x = 6 can be written in slope-intercept form.",
+              "answer": "False",
+              "fix": "x = 6 is vertical; it is not a function and cannot be written in slope-intercept form.",
+              "tapToHear": "True or false? x = 6 can be written in slope-intercept form.",
+              "topic": "slope-intercept-form"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Mathematics",
+              "skill": "inside the bars",
+              "prompt": "True or false? y = |x + 3| moves the graph of y = |x| right 3.",
+              "answer": "False",
+              "fix": "Inside the bars works in the opposite direction: y = |x + 3| moves left 3.",
+              "tapToHear": "True or false? y = |x + 3| moves the graph of y = |x| right 3.",
+              "topic": "absolute-value-functions"
+            },
+            {
+              "format": "matching",
+              "subject": "Science",
+              "skill": "Matter and Change review vocabulary",
+              "prompt": "Match each word to its definition.",
+              "pairs": [
+                [
+                  "hydronium",
+                  "the positive ion that results when a hydrogen ion is bonded to a water molecule (H3O+)"
+                ],
+                [
+                  "hydroxide",
+                  "a negative ion composed of a covalently bonded oxygen and hydrogen, (OH-)"
+                ],
+                [
+                  "ion",
+                  "a charged atom or group of atoms"
+                ],
+                [
+                  "law of conservation of mass",
+                  "principle that during a chemical reaction the total mass of the system is unchanged"
+                ],
+                [
+                  "octet",
+                  "eight electrons in the valence energy level of an atom"
+                ]
+              ],
+              "tapToHear": "Match each word to its definition."
+            },
+            {
+              "format": "sorting",
+              "subject": "Science",
+              "skill": "acids and bases by pH",
+              "prompt": "Sort each pH into Acid, Neutral, or Base.",
+              "groups": {
+                "Acid": [
+                  "pH 2",
+                  "pH 5.5"
+                ],
+                "Neutral": [
+                  "pH 7"
+                ],
+                "Base": [
+                  "pH 9",
+                  "pH 13"
+                ]
+              },
+              "tapToHear": "Sort each pH into Acid, Neutral, or Base."
+            },
+            {
+              "format": "matching",
+              "subject": "History & Geography",
+              "skill": "North America review vocabulary",
+              "prompt": "Match each word to its definition.",
+              "pairs": [
+                [
+                  "archipelago",
+                  "a group of islands clustered together in a large body of water"
+                ],
+                [
+                  "permafrost",
+                  "permanently frozen soil beneath the surface in polar and near-polar areas"
+                ],
+                [
+                  "drainage basin",
+                  "all the land drained by a river and the streams that flow into that river"
+                ],
+                [
+                  "peninsula",
+                  "a land mass surrounded by water on three sides"
+                ],
+                [
+                  "federation",
+                  "a system of government where power is shared between two levels"
+                ],
+                [
+                  "province",
+                  "the political division used in Canada and some other countries"
+                ],
+                [
+                  "rain shadow",
+                  "an area that receives less precipitation because of its location on the leeward side of a mountain"
+                ],
+                [
+                  "tsunami",
+                  "a large wave caused by an underwater earthquake or volcano"
+                ]
+              ],
+              "tapToHear": "Match each word to its definition."
+            },
+            {
+              "format": "matching",
+              "subject": "History & Geography",
+              "skill": "countries in spatial terms",
+              "prompt": "Match each country to its geography.",
+              "pairs": [
+                [
+                  "Canada",
+                  "mountains, plains, and tundra"
+                ],
+                [
+                  "Greenland",
+                  "mountains and permafrost"
+                ],
+                [
+                  "Mexico",
+                  "coastal plains, plateaus, and mountains"
+                ]
+              ],
+              "tapToHear": "Match each country to its geography."
+            }
+          ],
+          "itemCount": 10
+        },
+        "problemSolving": {
+          "label": "Problem solving",
+          "goal": "modest daily goal (set at launch)",
+          "stepRules": {
+            "layout": "Full worked layout stays on screen and fills in as the student goes; current step highlighted.",
+            "wrongStepBlocks": true,
+            "firstMiss": "hint + retry (same step)",
+            "secondMiss": "show that step's correct value with a one-line reason; student types it in before continuing",
+            "afterHelpedStep": "fresh look-alike problem afterward; skill returns in 1-2 days",
+            "correctedValueCarriesForward": true,
+            "basicFactSlip": "a basic-fact slip inside a procedure goes to the Facts drill, not against the procedure skill",
+            "freshNumbers": "every appearance, including retries and review",
+            "ramp": "easy -> medium -> tricky (IXL-inspired), no score point drops"
+          },
+          "items": [
+            {
+              "subject": "Mathematics",
+              "skill": "combined translation, table of values",
+              "level": "tricky",
+              "prompt": "Find the vertex of y = |x − 3| + 2 and give y when x = 1.",
+              "steps": [
+                {
+                  "step": "Horizontal shift",
+                  "answer": "right 3",
+                  "hint": "−3 inside.",
+                  "reasonIfShown": "Vertex x = 3."
+                },
+                {
+                  "step": "Vertical shift",
+                  "answer": "up 2",
+                  "hint": "+2 outside.",
+                  "reasonIfShown": "Vertex (3, 2)."
+                },
+                {
+                  "step": "Evaluate at x = 1",
+                  "answer": "4",
+                  "hint": "|1 − 3| + 2 = 2 + 2.",
+                  "reasonIfShown": "Table of values checks the graph."
+                }
+              ],
+              "answer": "vertex (3, 2); y = 4",
+              "mode": "step_by_step",
+              "topic": "absolute-value-functions"
+            },
+            {
+              "format": "tap_choice",
+              "subject": "Science",
+              "skill": "why nuclei are unstable",
+              "prompt": "Why do larger nuclei tend to be unstable?",
+              "answer": "Electric repulsion between protons grows in larger nuclei until it overcomes the strong force.",
+              "rubric": [
+                "answer",
+                "reason"
+              ],
+              "tapToHear": "Why do larger nuclei tend to be unstable?",
+              "topic": "radioactivity",
+              "originalFormat": "explain_why",
+              "choices": [
+                "The strong force grows faster than electric repulsion as nuclei get larger.",
+                "Larger nuclei have fewer protons, so there is nothing to hold them together.",
+                "Electric repulsion between protons grows in larger nuclei until it overcomes the strong force."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "format": "tap_choice",
+              "subject": "Language Arts",
+              "skill": "between paragraphs",
+              "prompt": "What makes the best transition between two paragraphs?",
+              "answer": "It reuses important ideas from the previous paragraph to connect them logically.",
+              "rubric": [
+                "answer",
+                "reason"
+              ],
+              "tapToHear": "What makes the best transition between two paragraphs?",
+              "topic": "effective-transitions",
+              "originalFormat": "explain_why",
+              "choices": [
+                "It reuses important ideas from the previous paragraph to connect them logically.",
+                "It introduces a completely new topic so the reader is surprised.",
+                "It repeats the last sentence of the previous paragraph word for word."
+              ],
+              "correctIndex": 0
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "slope from a graph (rise/run)",
+              "level": "easy",
+              "prompt": "A line rises 6 units as it runs 8 units to the right. What is its slope?",
+              "steps": [
+                {
+                  "step": "Write rise over run",
+                  "answer": "6/8",
+                  "hint": "slope = rise/run.",
+                  "reasonIfShown": "Rise is the change in y; run is the change in x."
+                },
+                {
+                  "step": "Simplify",
+                  "answer": "3/4",
+                  "hint": "Divide by 2.",
+                  "reasonIfShown": "Lowest terms."
+                }
+              ],
+              "answer": "3/4",
+              "mode": "step_by_step",
+              "topic": "slope"
+            },
+            {
+              "subject": "Science",
+              "skill": "alpha decay daughter",
+              "level": "medium",
+              "prompt": "Find the daughter element when ²²²₈₆Rn undergoes alpha decay.",
+              "steps": [
+                {
+                  "step": "Mass number A − 4",
+                  "answer": "218",
+                  "hint": "222 − 4.",
+                  "reasonIfShown": "Alpha particle carries away 4."
+                },
+                {
+                  "step": "Atomic number Z − 2",
+                  "answer": "84",
+                  "hint": "86 − 2.",
+                  "reasonIfShown": "Alpha particle carries away 2 protons."
+                },
+                {
+                  "step": "Find the element",
+                  "answer": "polonium (Po)",
+                  "hint": "Z = 84 on the periodic table.",
+                  "reasonIfShown": "Element is identified by atomic number."
+                }
+              ],
+              "answer": "²¹⁸₈₄Po",
+              "mode": "step_by_step",
+              "topic": "nuclear-reactions"
+            },
+            {
+              "subject": "Science",
+              "skill": "half-life count to a fraction remaining",
+              "level": "tricky",
+              "prompt": "A sample has a half-life of 3 hours. After how many hours is 1/8 of the sample left?",
+              "steps": [
+                {
+                  "step": "Count halvings to reach 1/8",
+                  "answer": "3",
+                  "hint": "1 → 1/2 → 1/4 → 1/8.",
+                  "reasonIfShown": "Each half-life halves the sample."
+                },
+                {
+                  "step": "Multiply by the half-life",
+                  "answer": "9 hours",
+                  "hint": "3 × 3.",
+                  "reasonIfShown": "Time = half-lives × length of one half-life."
+                }
+              ],
+              "answer": "9 hours",
+              "mode": "step_by_step"
+            }
+          ],
+          "itemCount": 6
+        },
+        "reviewModelsUsed": [
+          "Matter and Change unit review (question types as look-alike models)",
+          "World Geography North America unit review (question types as look-alike models)"
+        ]
+      },
+      "catechismAndScripture": {
+        "label": "Bible & Catechism",
+        "note": "separate section"
+      },
+      "sessionRules": {
+        "timer": false,
+        "softCapMinutes": 20,
+        "overtimeMinutes": 10,
+        "hardStopMinutes": 30,
+        "unfinishedCarryOver": "unfinished items go first next day"
+      },
+      "note": "Jan 11–15 Learn overlay not built in this pass (full Learn overlay scope is Jan 4–8); Daily Review adds unit-review look-alikes. Jan 12–15 lessons have no method notes yet."
+    },
+    {
+      "date": "2027-01-15",
+      "weekday": "Friday",
+      "todaysLessons": {
+        "label": "Today's Lessons",
+        "organizedBy": "today's Monarch lessons/subjects",
+        "groups": []
+      },
+      "dailyReview": {
+        "label": "Daily Review",
+        "mixed": true,
+        "topicsIncluded": [
+          "radioactivity",
+          "effective-transitions",
+          "slope",
+          "nuclear-reactions",
+          "environment-and-society",
+          "linear-equations",
+          "nuclear-energy",
+          "historical-perspectives",
+          "slope-intercept-form",
+          "absolute-value-functions"
+        ],
+        "facts": {
+          "label": "Facts",
+          "goal": "modest daily goal (set at launch)",
+          "items": [
+            {
+              "format": "true_false_fix_it",
+              "subject": "History & Geography",
+              "skill": "first inhabitants",
+              "prompt": "True or false? The first inhabitants of Greenland were the Vikings.",
+              "answer": "False",
+              "fix": "The first inhabitants of Greenland were the Inuit; Eric the Red, a Viking, formed the first European settlement.",
+              "tapToHear": "True or false? The first inhabitants of Greenland were the Vikings.",
+              "topic": "historical-perspectives"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Mathematics",
+              "skill": "vertical lines",
+              "prompt": "True or false? x = 6 can be written in slope-intercept form.",
+              "answer": "False",
+              "fix": "x = 6 is vertical; it is not a function and cannot be written in slope-intercept form.",
+              "tapToHear": "True or false? x = 6 can be written in slope-intercept form.",
+              "topic": "slope-intercept-form"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Mathematics",
+              "skill": "inside the bars",
+              "prompt": "True or false? y = |x + 3| moves the graph of y = |x| right 3.",
+              "answer": "False",
+              "fix": "Inside the bars works in the opposite direction: y = |x + 3| moves left 3.",
+              "tapToHear": "True or false? y = |x + 3| moves the graph of y = |x| right 3.",
+              "topic": "absolute-value-functions"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Science",
+              "skill": "what identifies an element",
+              "prompt": "True or false? Isotopes of the same element have different numbers of protons.",
+              "answer": "False",
+              "fix": "Isotopes have the same number of protons but different numbers of neutrons.",
+              "tapToHear": "True or false? Isotopes of the same element have different numbers of protons.",
+              "topic": "radioactivity"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Science",
+              "skill": "carbon dating",
+              "prompt": "About how long is the half-life of C-14?",
+              "answer": "about 5,700 years",
+              "tapToHear": "About how long is the half-life of C-14?",
+              "topic": "nuclear-reactions"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "History & Geography",
+              "skill": "biodiversity threats",
+              "prompt": "Name two threats to biodiversity.",
+              "answer": "habitat destruction and non-native species",
+              "tapToHear": "Name two threats to biodiversity.",
+              "topic": "environment-and-society"
+            },
+            {
+              "format": "matching",
+              "subject": "Science",
+              "skill": "Matter and Change review vocabulary",
+              "prompt": "Match each word to its definition.",
+              "pairs": [
+                [
+                  "hydronium",
+                  "the positive ion that results when a hydrogen ion is bonded to a water molecule (H3O+)"
+                ],
+                [
+                  "hydroxide",
+                  "a negative ion composed of a covalently bonded oxygen and hydrogen, (OH-)"
+                ],
+                [
+                  "ion",
+                  "a charged atom or group of atoms"
+                ],
+                [
+                  "law of conservation of mass",
+                  "principle that during a chemical reaction the total mass of the system is unchanged"
+                ],
+                [
+                  "octet",
+                  "eight electrons in the valence energy level of an atom"
+                ]
+              ],
+              "tapToHear": "Match each word to its definition."
+            },
+            {
+              "format": "sorting",
+              "subject": "Science",
+              "skill": "acids and bases by pH",
+              "prompt": "Sort each pH into Acid, Neutral, or Base.",
+              "groups": {
+                "Acid": [
+                  "pH 2",
+                  "pH 5.5"
+                ],
+                "Neutral": [
+                  "pH 7"
+                ],
+                "Base": [
+                  "pH 9",
+                  "pH 13"
+                ]
+              },
+              "tapToHear": "Sort each pH into Acid, Neutral, or Base."
+            },
+            {
+              "format": "matching",
+              "subject": "History & Geography",
+              "skill": "North America review vocabulary",
+              "prompt": "Match each word to its definition.",
+              "pairs": [
+                [
+                  "archipelago",
+                  "a group of islands clustered together in a large body of water"
+                ],
+                [
+                  "permafrost",
+                  "permanently frozen soil beneath the surface in polar and near-polar areas"
+                ],
+                [
+                  "drainage basin",
+                  "all the land drained by a river and the streams that flow into that river"
+                ],
+                [
+                  "peninsula",
+                  "a land mass surrounded by water on three sides"
+                ],
+                [
+                  "federation",
+                  "a system of government where power is shared between two levels"
+                ],
+                [
+                  "province",
+                  "the political division used in Canada and some other countries"
+                ],
+                [
+                  "rain shadow",
+                  "an area that receives less precipitation because of its location on the leeward side of a mountain"
+                ],
+                [
+                  "tsunami",
+                  "a large wave caused by an underwater earthquake or volcano"
+                ]
+              ],
+              "tapToHear": "Match each word to its definition."
+            },
+            {
+              "format": "matching",
+              "subject": "History & Geography",
+              "skill": "countries in spatial terms",
+              "prompt": "Match each country to its geography.",
+              "pairs": [
+                [
+                  "Canada",
+                  "mountains, plains, and tundra"
+                ],
+                [
+                  "Greenland",
+                  "mountains and permafrost"
+                ],
+                [
+                  "Mexico",
+                  "coastal plains, plateaus, and mountains"
+                ]
+              ],
+              "tapToHear": "Match each country to its geography."
+            }
+          ],
+          "itemCount": 10
+        },
+        "problemSolving": {
+          "label": "Problem solving",
+          "goal": "modest daily goal (set at launch)",
+          "stepRules": {
+            "layout": "Full worked layout stays on screen and fills in as the student goes; current step highlighted.",
+            "wrongStepBlocks": true,
+            "firstMiss": "hint + retry (same step)",
+            "secondMiss": "show that step's correct value with a one-line reason; student types it in before continuing",
+            "afterHelpedStep": "fresh look-alike problem afterward; skill returns in 1-2 days",
+            "correctedValueCarriesForward": true,
+            "basicFactSlip": "a basic-fact slip inside a procedure goes to the Facts drill, not against the procedure skill",
+            "freshNumbers": "every appearance, including retries and review",
+            "ramp": "easy -> medium -> tricky (IXL-inspired), no score point drops"
+          },
+          "items": [
+            {
+              "subject": "Mathematics",
+              "skill": "slope from a graph (rise/run)",
+              "level": "easy",
+              "prompt": "A line rises 6 units as it runs 8 units to the right. What is its slope?",
+              "steps": [
+                {
+                  "step": "Write rise over run",
+                  "answer": "6/8",
+                  "hint": "slope = rise/run.",
+                  "reasonIfShown": "Rise is the change in y; run is the change in x."
+                },
+                {
+                  "step": "Simplify",
+                  "answer": "3/4",
+                  "hint": "Divide by 2.",
+                  "reasonIfShown": "Lowest terms."
+                }
+              ],
+              "answer": "3/4",
+              "mode": "step_by_step",
+              "topic": "slope"
+            },
+            {
+              "subject": "Science",
+              "skill": "alpha decay daughter",
+              "level": "medium",
+              "prompt": "Find the daughter element when ²²²₈₆Rn undergoes alpha decay.",
+              "steps": [
+                {
+                  "step": "Mass number A − 4",
+                  "answer": "218",
+                  "hint": "222 − 4.",
+                  "reasonIfShown": "Alpha particle carries away 4."
+                },
+                {
+                  "step": "Atomic number Z − 2",
+                  "answer": "84",
+                  "hint": "86 − 2.",
+                  "reasonIfShown": "Alpha particle carries away 2 protons."
+                },
+                {
+                  "step": "Find the element",
+                  "answer": "polonium (Po)",
+                  "hint": "Z = 84 on the periodic table.",
+                  "reasonIfShown": "Element is identified by atomic number."
+                }
+              ],
+              "answer": "²¹⁸₈₄Po",
+              "mode": "step_by_step",
+              "topic": "nuclear-reactions"
+            },
+            {
+              "format": "tap_choice",
+              "subject": "History & Geography",
+              "skill": "balance",
+              "prompt": "Why must environmental protection be balanced with economic development?",
+              "answer": "People need resources and jobs, but resources must be used responsibly so they last.",
+              "rubric": [
+                "answer",
+                "reason"
+              ],
+              "tapToHear": "Why must environmental protection be balanced with economic development?",
+              "topic": "environment-and-society",
+              "originalFormat": "explain_why",
+              "choices": [
+                "Economic development always helps the environment, so no balance is needed.",
+                "People need resources and jobs, but resources must be used responsibly so they last.",
+                "People do not need natural resources, so development can simply stop."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "check a solution",
+              "level": "easy",
+              "prompt": "Is (2, 1) a solution of 3x + 2y = 8?",
+              "steps": [
+                {
+                  "step": "Substitute x = 2, y = 1",
+                  "answer": "3(2) + 2(1)",
+                  "hint": "Replace x and y.",
+                  "reasonIfShown": "A solution makes the sentence true."
+                },
+                {
+                  "step": "Simplify and compare",
+                  "answer": "8 = 8",
+                  "hint": "6 + 2 = 8.",
+                  "reasonIfShown": "True, so yes."
+                }
+              ],
+              "answer": "yes",
+              "mode": "step_by_step",
+              "topic": "linear-equations"
+            },
+            {
+              "format": "tap_choice",
+              "subject": "Science",
+              "skill": "chain reaction",
+              "prompt": "How does a chain reaction keep going?",
+              "answer": "Neutrons released by one fission split more nuclei, which release more neutrons, an on-going series of reactions.",
+              "rubric": [
+                "answer",
+                "reason"
+              ],
+              "tapToHear": "How does a chain reaction keep going?",
+              "topic": "nuclear-energy",
+              "originalFormat": "explain_why",
+              "choices": [
+                "Protons released by one fission join together to form larger nuclei, which absorb neutrons.",
+                "Each fission uses up all the neutrons, so a new reaction must be started each time.",
+                "Neutrons released by one fission split more nuclei, which release more neutrons, an on-going series of reactions."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "subject": "Science",
+              "skill": "half-life count to a fraction remaining",
+              "level": "tricky",
+              "prompt": "A sample has a half-life of 3 hours. After how many hours is 1/8 of the sample left?",
+              "steps": [
+                {
+                  "step": "Count halvings to reach 1/8",
+                  "answer": "3",
+                  "hint": "1 → 1/2 → 1/4 → 1/8.",
+                  "reasonIfShown": "Each half-life halves the sample."
+                },
+                {
+                  "step": "Multiply by the half-life",
+                  "answer": "9 hours",
+                  "hint": "3 × 3.",
+                  "reasonIfShown": "Time = half-lives × length of one half-life."
+                }
+              ],
+              "answer": "9 hours",
+              "mode": "step_by_step"
+            }
+          ],
+          "itemCount": 6
+        },
+        "reviewModelsUsed": [
+          "Matter and Change unit review (question types as look-alike models)",
+          "World Geography North America unit review (question types as look-alike models)"
+        ]
+      },
+      "catechismAndScripture": {
+        "label": "Bible & Catechism",
+        "note": "separate section"
+      },
+      "sessionRules": {
+        "timer": false,
+        "softCapMinutes": 20,
+        "overtimeMinutes": 10,
+        "hardStopMinutes": 30,
+        "unfinishedCarryOver": "unfinished items go first next day"
+      },
+      "note": "Jan 11–15 Learn overlay not built in this pass (full Learn overlay scope is Jan 4–8); Daily Review adds unit-review look-alikes. Jan 12–15 lessons have no method notes yet."
+    }
+  ],
+  "parentOnly": {
+    "assessmentsByDay": {
+      "2027-01-04": [
+        "World Geography — Quiz 2: Human Geography"
+      ],
+      "2027-01-05": [
+        "Algebra I Fundamentals — Quiz 2: Patterns",
+        "English 1 — Essay: Short Essay (due)"
+      ],
+      "2027-01-06": [
+        "English 1 — Quiz 3: Paragraph Structure and Transitions",
+        "Integrated Physics and Chemistry — Experiment: Half-Life (due)"
+      ],
+      "2027-01-07": [
+        "English 1 — Test: Words and Writing Paragraphs"
+      ],
+      "2027-01-08": [
+        "Integrated Physics and Chemistry — Quiz 3: Nuclear Changes",
+        "World Geography — Project: Analyze It! (due)"
+      ],
+      "2027-01-11": [
+        "Integrated Physics and Chemistry — Review: Matter and Change",
+        "World Geography — Quiz 3: Uses of Geography",
+        "Algebra I Fundamentals — Quiz 3: Graphing Linear Functions"
+      ],
+      "2027-01-12": [
+        "Integrated Physics and Chemistry — Test: Matter and Change",
+        "World Geography — Review"
+      ],
+      "2027-01-13": [
+        "World Geography — Test"
+      ],
+      "2027-01-14": [],
+      "2027-01-15": [
+        "Algebra I Fundamentals — Quiz 4: Writing Linear Equations",
+        "Integrated Physics and Chemistry — Experiment: Comparing Hardness and Density of Solids (due)"
+      ]
+    },
+    "note": "Quiz/test names are parent-only; kid-facing content never names a quiz or test."
+  }
+}

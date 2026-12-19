@@ -1,0 +1,241 @@
+{
+  "student": "Isaiah",
+  "slug": "the-metric-system",
+  "subject": "Mathematics",
+  "course": "Mathematics 700 Fundamentals",
+  "unit": "Unit 3: Decimals",
+  "monarchLesson": "The Metric System",
+  "scheduledDate": "2027-01-07",
+  "kidFacingSection": "Today's Lessons",
+  "learn": {
+    "curiosityHook": "Why can a scientist in Japan and a scientist in Brazil measure with the exact same units?",
+    "screens": [
+      {
+        "kind": "vocab",
+        "title": "The SI",
+        "body": [
+          "International System of Units — the primary system of measurement used by most countries in the world; the modern metric system of measurement; abbreviated SI"
+        ],
+        "tapToHear": "International System of Units — the primary system of measurement used by most countries in the world; the modern metric system of measurement; abbreviated SI",
+        "vocab": [
+          {
+            "term": "International System of Units",
+            "definition": "the primary system of measurement used by most countries in the world; the modern metric system of measurement; abbreviated SI"
+          }
+        ]
+      },
+      {
+        "kind": "teach",
+        "title": "The prefix table",
+        "body": [
+          "kilo (k) 1,000 · hecto (h) 100 · deka (da) 10 · base 1 · deci (d) 0.1 · centi (c) 0.01 · milli (m) 0.001.",
+          "Memory aid: \"King Henry Doesn't/Died Uniquely/Usually Drink(ing) Chocolate Milk\".",
+          "Base units used: meter (length), liter (volume), gram (mass). Mass is not affected by gravity; weight is."
+        ],
+        "tapToHear": "kilo (k) 1,000 · hecto (h) 100 · deka (da) 10 · base 1 · deci (d) 0.1 · centi (c) 0.01 · milli (m) 0.001. Memory aid: \"King Henry Doesn't/Died Uniquely/Usually Drink(ing) Chocolate Milk\". Base units used: meter (length), liter (volume), gram (mass). Mass is not affected by gravity; weight is.",
+        "diagram": {
+          "type": "metric_prefix_ladder",
+          "spec": "Seven boxes left to right: km/kg/kL | h | da | base (m, L, g) | d | c | m, with first letters K H D _ D C M under them; arrows: larger→smaller moves right (multiply), smaller→larger moves left (divide)."
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Convert by moving the decimal",
+        "body": [
+          "Larger → smaller unit = multiply (decimal moves right). Smaller → larger unit = divide (decimal moves left).",
+          "Count the steps in the table = the number of places to move the decimal.",
+          "Multiply or divide by a power of 10 = move the decimal by the number of zeros."
+        ],
+        "tapToHear": "Larger → smaller unit = multiply (decimal moves right). Smaller → larger unit = divide (decimal moves left). Count the steps in the table = the number of places to move the decimal. Multiply or divide by a power of 10 = move the decimal by the number of zeros.",
+        "workedExample": {
+          "problem": "4.6 m = ___ cm",
+          "steps": [
+            "m → cm is 2 steps down (right)",
+            "Decimal moves 2 places right",
+            "4.6 m = 460 cm"
+          ]
+        }
+      },
+      {
+        "kind": "solo_flight",
+        "title": "Solo flight",
+        "prompt": "How many millimeters are in 3.2 centimeters?",
+        "answer": "32",
+        "hintsAllowed": false,
+        "note": "One no-hint check before Monarch.",
+        "accept": [
+          "32",
+          "32 mm"
+        ],
+        "tapToHear": "How many millimeters are in 3.2 centimeters?"
+      }
+    ],
+    "screenCount": 4,
+    "endOfLessonCheckoff": {
+      "kind": "monarch_checkoff",
+      "label": "I watched/completed this in Monarch",
+      "monarchMedia": [
+        "Video 2:42",
+        "Slide video 0:32",
+        "Interactive powers-of-10 practice activity",
+        "Prefix table (copy to notebook)"
+      ],
+      "loggedTo": "Parent Page",
+      "proofQuestion": false
+    }
+  },
+  "dailyReviewBank": {
+    "facts": [
+      {
+        "format": "ordering",
+        "subject": "Mathematics",
+        "skill": "metric prefixes",
+        "prompt": "Put the prefixes in order from largest to smallest.",
+        "items": [
+          "milli",
+          "kilo",
+          "deci",
+          "hecto",
+          "centi",
+          "deka",
+          "base"
+        ],
+        "answer": [
+          "kilo",
+          "hecto",
+          "deka",
+          "base",
+          "deci",
+          "centi",
+          "milli"
+        ],
+        "tapToHear": "Put the prefixes in order from largest to smallest."
+      },
+      {
+        "format": "recall_before_choices",
+        "subject": "Mathematics",
+        "skill": "SI abbreviation",
+        "prompt": "What do the letters SI stand for?",
+        "answer": "International System of Units",
+        "tapToHear": "What do the letters SI stand for?"
+      },
+      {
+        "format": "true_false_fix_it",
+        "subject": "Mathematics",
+        "skill": "dal vs dl",
+        "prompt": "True or false? dl means dekaliter.",
+        "answer": "False",
+        "fix": "dl = deciliter (0.1 L); dal = dekaliter (10 L).",
+        "tapToHear": "True or false? dl means dekaliter."
+      },
+      {
+        "format": "matching",
+        "subject": "Mathematics",
+        "skill": "base units",
+        "prompt": "Match each base unit to what it measures.",
+        "pairs": [
+          [
+            "meter",
+            "length"
+          ],
+          [
+            "liter",
+            "volume"
+          ],
+          [
+            "gram",
+            "mass"
+          ]
+        ],
+        "tapToHear": "Match each base unit to what it measures."
+      }
+    ],
+    "problemSolving": [
+      {
+        "subject": "Mathematics",
+        "skill": "metric conversion, larger → smaller",
+        "level": "easy",
+        "prompt": "Convert 5.3 m to centimeters.",
+        "steps": [
+          {
+            "step": "Count steps in the prefix table",
+            "answer": "2",
+            "hint": "m → dm → cm.",
+            "reasonIfShown": "Each step is one decimal place."
+          },
+          {
+            "step": "Direction: larger to smaller → multiply",
+            "answer": "right 2",
+            "hint": "Decimal moves right.",
+            "reasonIfShown": "Smaller units need more of them."
+          },
+          {
+            "step": "Move the decimal",
+            "answer": "530",
+            "hint": "5.3 → 530.",
+            "reasonIfShown": "Two places right."
+          }
+        ],
+        "answer": "530 cm",
+        "mode": "step_by_step"
+      },
+      {
+        "subject": "Mathematics",
+        "skill": "metric conversion, smaller → larger",
+        "level": "medium",
+        "prompt": "Convert 275 mL to liters.",
+        "steps": [
+          {
+            "step": "Count steps",
+            "answer": "3",
+            "hint": "mL → cL → dL → L.",
+            "reasonIfShown": "Three steps."
+          },
+          {
+            "step": "Direction: smaller to larger → divide",
+            "answer": "left 3",
+            "hint": "Decimal moves left.",
+            "reasonIfShown": "Larger units need fewer of them."
+          },
+          {
+            "step": "Move the decimal",
+            "answer": "0.275",
+            "hint": "275 → 0.275.",
+            "reasonIfShown": "Three places left."
+          }
+        ],
+        "answer": "0.275 L",
+        "mode": "step_by_step"
+      },
+      {
+        "subject": "Mathematics",
+        "skill": "metric conversion across many prefixes",
+        "level": "tricky",
+        "prompt": "Convert 2.4 hg to centigrams.",
+        "steps": [
+          {
+            "step": "Count steps",
+            "answer": "4",
+            "hint": "hg → dag → g → dg → cg.",
+            "reasonIfShown": "Four steps."
+          },
+          {
+            "step": "Direction",
+            "answer": "right 4",
+            "hint": "hg is larger than cg.",
+            "reasonIfShown": "Larger → smaller = multiply."
+          },
+          {
+            "step": "Move the decimal",
+            "answer": "24000",
+            "hint": "2.4 → 24,000.",
+            "reasonIfShown": "Four places right."
+          }
+        ],
+        "answer": "24,000 cg",
+        "mode": "step_by_step"
+      }
+    ]
+  },
+  "sourceNotes": "method-notes/isaiah/the-metric-system.md"
+}

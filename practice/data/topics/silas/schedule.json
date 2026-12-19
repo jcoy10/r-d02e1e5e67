@@ -1,0 +1,3529 @@
+{
+  "student": "Silas",
+  "range": "2027-01-04 to 2027-01-15",
+  "builtOn": "2026-12-18 Friday Night Prep",
+  "organization": {
+    "todaysLessons": "organized by today's Monarch lessons/subjects (Learn)",
+    "dailyReview": "Facts + Problem solving, mixed across subjects",
+    "kidFacingLabels": [
+      "Today's Lessons",
+      "Daily Review",
+      "Bible & Catechism"
+    ]
+  },
+  "topicFiles": [
+    "topics/silas/a-new-nation.json",
+    "topics/silas/animal-classification.json",
+    "topics/silas/democracy.json",
+    "topics/silas/dividing-by-powers-of-ten.json",
+    "topics/silas/dividing-decimals-by-whole-numbers.json",
+    "topics/silas/dividing-review-and-missed.json",
+    "topics/silas/dividing-with-money.json",
+    "topics/silas/main-idea-and-supporting-details.json",
+    "topics/silas/mammals.json",
+    "topics/silas/reptiles-and-birds.json",
+    "topics/silas/vertebrates.json",
+    "topics/silas/victory-declared.json"
+  ],
+  "days": [
+    {
+      "date": "2027-01-04",
+      "weekday": "Monday",
+      "todaysLessons": {
+        "label": "Today's Lessons",
+        "organizedBy": "today's Monarch lessons/subjects",
+        "groups": [
+          {
+            "subject": "Science",
+            "course": "Science_500",
+            "monarchLesson": "Animal Classification",
+            "topicFile": "topics/silas/animal-classification.json",
+            "screenCount": 4,
+            "monarchCheckoff": true
+          }
+        ]
+      },
+      "dailyReview": {
+        "label": "Daily Review",
+        "mixed": true,
+        "topicsIncluded": [
+          "animal-classification"
+        ],
+        "facts": {
+          "label": "Facts",
+          "goal": "modest daily goal (set at launch)",
+          "items": [
+            {
+              "format": "matching",
+              "subject": "Science",
+              "skill": "classification vocabulary",
+              "prompt": "Match each word to its meaning.",
+              "pairs": [
+                [
+                  "invertebrate",
+                  "an animal without a backbone"
+                ],
+                [
+                  "vertebrate",
+                  "an animal with a backbone"
+                ],
+                [
+                  "zoologist",
+                  "a scientist who studies animals and their behaviors"
+                ],
+                [
+                  "zoology",
+                  "the study of animals and their behavior"
+                ]
+              ],
+              "tapToHear": "Match each word to its meaning.",
+              "topic": "animal-classification"
+            },
+            {
+              "format": "sorting",
+              "subject": "Science",
+              "skill": "invertebrate vs vertebrate",
+              "prompt": "Sort each animal.",
+              "groups": {
+                "Invertebrate": [
+                  "insect",
+                  "jellyfish",
+                  "snail",
+                  "spider",
+                  "worm"
+                ],
+                "Vertebrate": [
+                  "frog",
+                  "bear",
+                  "lizard",
+                  "wolf",
+                  "dolphin"
+                ]
+              },
+              "tapToHear": "Sort each animal.",
+              "topic": "animal-classification"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Science",
+              "skill": "five vertebrate groups",
+              "prompt": "Name the five groups of vertebrates.",
+              "answer": "mammals, birds, fish, amphibians, reptiles",
+              "tapToHear": "Name the five groups of vertebrates.",
+              "topic": "animal-classification"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Science",
+              "skill": "cold vs warm blooded",
+              "prompt": "True or false? Cold-blooded animals make their own body temperature.",
+              "answer": "False",
+              "fix": "Cold-blooded animals depend on the environment (sun or shade); warm-blooded animals make their own body temperature.",
+              "tapToHear": "True or false? Cold-blooded animals make their own body temperature.",
+              "topic": "animal-classification"
+            }
+          ],
+          "itemCount": 4
+        },
+        "problemSolving": {
+          "label": "Problem solving",
+          "goal": "modest daily goal (set at launch)",
+          "stepRules": {
+            "layout": "Full worked layout stays on screen and fills in as the student goes; current step highlighted.",
+            "wrongStepBlocks": true,
+            "firstMiss": "hint + retry (same step)",
+            "secondMiss": "show that step's correct value with a one-line reason; student types it in before continuing",
+            "afterHelpedStep": "fresh look-alike problem afterward; skill returns in 1-2 days",
+            "correctedValueCarriesForward": true,
+            "basicFactSlip": "a basic-fact slip inside a procedure goes to the Facts drill, not against the procedure skill",
+            "freshNumbers": "every appearance, including retries and review",
+            "ramp": "easy -> medium -> tricky (IXL-inspired), no score point drops"
+          },
+          "items": [
+            {
+              "format": "tap_choice",
+              "subject": "Science",
+              "skill": "why classify",
+              "prompt": "How do scientists classify animals?",
+              "answer": "Scientists classify animals by how they are made up, starting with whether they have a backbone.",
+              "rubric": [
+                "answer",
+                "unit detail"
+              ],
+              "tapToHear": "How do scientists classify animals?",
+              "topic": "animal-classification",
+              "originalFormat": "explain_why",
+              "choices": [
+                "Scientists classify animals by where they live, starting with land or water.",
+                "Scientists classify animals by how they are made up, starting with whether they have a backbone.",
+                "Scientists classify animals by their size, starting with the largest."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "format": "labeling",
+              "subject": "Science",
+              "skill": "classification diagram labels",
+              "prompt": "Label the two main branches of the classification diagram.",
+              "labels": [
+                {
+                  "part": "left branch",
+                  "label": "Invertebrates — no backbone"
+                },
+                {
+                  "part": "right branch",
+                  "label": "Vertebrates — backbone"
+                }
+              ],
+              "tapToHear": "Label the two main branches of the classification diagram.",
+              "topic": "animal-classification"
+            }
+          ],
+          "itemCount": 2
+        }
+      },
+      "catechismAndScripture": {
+        "label": "Bible & Catechism",
+        "note": "separate section"
+      },
+      "sessionRules": {
+        "timer": false,
+        "softCapMinutes": 20,
+        "overtimeMinutes": 10,
+        "hardStopMinutes": 30,
+        "unfinishedCarryOver": "unfinished items go first next day"
+      },
+      "note": "Today's science lesson was already completed early at 75%; its Learn mini-lesson is still offered as review, and Daily Review includes it."
+    },
+    {
+      "date": "2027-01-05",
+      "weekday": "Tuesday",
+      "todaysLessons": {
+        "label": "Today's Lessons",
+        "organizedBy": "today's Monarch lessons/subjects",
+        "groups": [
+          {
+            "subject": "Mathematics",
+            "course": "Mathematics 500",
+            "monarchLesson": "Dividing by Powers of Ten",
+            "topicFile": "topics/silas/dividing-by-powers-of-ten.json",
+            "screenCount": 3,
+            "monarchCheckoff": true
+          },
+          {
+            "subject": "Science",
+            "course": "Science_500",
+            "monarchLesson": "Vertebrates",
+            "topicFile": "topics/silas/vertebrates.json",
+            "screenCount": 4,
+            "monarchCheckoff": true
+          }
+        ]
+      },
+      "dailyReview": {
+        "label": "Daily Review",
+        "mixed": true,
+        "topicsIncluded": [
+          "animal-classification",
+          "dividing-by-powers-of-ten",
+          "vertebrates"
+        ],
+        "facts": {
+          "label": "Facts",
+          "goal": "modest daily goal (set at launch)",
+          "items": [
+            {
+              "format": "sorting",
+              "subject": "Science",
+              "skill": "invertebrate vs vertebrate",
+              "prompt": "Sort each animal.",
+              "groups": {
+                "Invertebrate": [
+                  "insect",
+                  "jellyfish",
+                  "snail",
+                  "spider",
+                  "worm"
+                ],
+                "Vertebrate": [
+                  "frog",
+                  "bear",
+                  "lizard",
+                  "wolf",
+                  "dolphin"
+                ]
+              },
+              "tapToHear": "Sort each animal.",
+              "topic": "animal-classification"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Mathematics",
+              "skill": "direction",
+              "prompt": "True or false? Dividing by 100 moves the decimal point to the right.",
+              "answer": "False",
+              "fix": "Dividing by 100 moves the decimal point 2 places to the left; multiplying moves it right.",
+              "tapToHear": "True or false? Dividing by 100 moves the decimal point to the right.",
+              "topic": "dividing-by-powers-of-ten"
+            },
+            {
+              "format": "matching",
+              "subject": "Science",
+              "skill": "vertebrate categories",
+              "prompt": "Sort these animals into their vertebrate category.",
+              "pairs": [
+                [
+                  "frog",
+                  "amphibian"
+                ],
+                [
+                  "bear",
+                  "mammal"
+                ],
+                [
+                  "lizard",
+                  "reptile"
+                ],
+                [
+                  "dolphin",
+                  "mammal"
+                ]
+              ],
+              "tapToHear": "Sort these animals into their vertebrate category.",
+              "topic": "vertebrates"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Science",
+              "skill": "five vertebrate groups",
+              "prompt": "Name the five groups of vertebrates.",
+              "answer": "mammals, birds, fish, amphibians, reptiles",
+              "tapToHear": "Name the five groups of vertebrates.",
+              "topic": "animal-classification"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Mathematics",
+              "skill": "inverse operations",
+              "prompt": "Dividing by powers of ten is the inverse of what operation?",
+              "answer": "multiplying by powers of ten",
+              "tapToHear": "Dividing by powers of ten is the inverse of what operation?",
+              "topic": "dividing-by-powers-of-ten"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Science",
+              "skill": "vertebrate definition",
+              "prompt": "What is a vertebrate?",
+              "answer": "an animal with a backbone",
+              "tapToHear": "What is a vertebrate?",
+              "topic": "vertebrates"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Science",
+              "skill": "cold vs warm blooded",
+              "prompt": "True or false? Cold-blooded animals make their own body temperature.",
+              "answer": "False",
+              "fix": "Cold-blooded animals depend on the environment (sun or shade); warm-blooded animals make their own body temperature.",
+              "tapToHear": "True or false? Cold-blooded animals make their own body temperature.",
+              "topic": "animal-classification"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Science",
+              "skill": "beginning of life",
+              "prompt": "True or false? All vertebrates begin as fertilized egg cells.",
+              "answer": "True",
+              "tapToHear": "True or false? All vertebrates begin as fertilized egg cells.",
+              "topic": "vertebrates"
+            },
+            {
+              "format": "matching",
+              "subject": "Science",
+              "skill": "classification vocabulary",
+              "prompt": "Match each word to its meaning.",
+              "pairs": [
+                [
+                  "invertebrate",
+                  "an animal without a backbone"
+                ],
+                [
+                  "vertebrate",
+                  "an animal with a backbone"
+                ],
+                [
+                  "zoologist",
+                  "a scientist who studies animals and their behaviors"
+                ],
+                [
+                  "zoology",
+                  "the study of animals and their behavior"
+                ]
+              ],
+              "tapToHear": "Match each word to its meaning.",
+              "topic": "animal-classification"
+            },
+            {
+              "format": "matching",
+              "subject": "Mathematics",
+              "skill": "powers of ten moves",
+              "prompt": "Match each divisor to how far the decimal point moves left.",
+              "pairs": [
+                [
+                  "÷10",
+                  "1 place"
+                ],
+                [
+                  "÷100",
+                  "2 places"
+                ],
+                [
+                  "÷1,000",
+                  "3 places"
+                ]
+              ],
+              "tapToHear": "Match each divisor to how far the decimal point moves left.",
+              "topic": "dividing-by-powers-of-ten"
+            }
+          ],
+          "itemCount": 10
+        },
+        "problemSolving": {
+          "label": "Problem solving",
+          "goal": "modest daily goal (set at launch)",
+          "stepRules": {
+            "layout": "Full worked layout stays on screen and fills in as the student goes; current step highlighted.",
+            "wrongStepBlocks": true,
+            "firstMiss": "hint + retry (same step)",
+            "secondMiss": "show that step's correct value with a one-line reason; student types it in before continuing",
+            "afterHelpedStep": "fresh look-alike problem afterward; skill returns in 1-2 days",
+            "correctedValueCarriesForward": true,
+            "basicFactSlip": "a basic-fact slip inside a procedure goes to the Facts drill, not against the procedure skill",
+            "freshNumbers": "every appearance, including retries and review",
+            "ramp": "easy -> medium -> tricky (IXL-inspired), no score point drops"
+          },
+          "items": [
+            {
+              "format": "labeling",
+              "subject": "Science",
+              "skill": "classification diagram labels",
+              "prompt": "Label the two main branches of the classification diagram.",
+              "labels": [
+                {
+                  "part": "left branch",
+                  "label": "Invertebrates — no backbone"
+                },
+                {
+                  "part": "right branch",
+                  "label": "Vertebrates — backbone"
+                }
+              ],
+              "tapToHear": "Label the two main branches of the classification diagram.",
+              "topic": "animal-classification"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "divide a decimal by 100",
+              "level": "medium",
+              "prompt": "Divide 35.6 ÷ 100.",
+              "steps": [
+                {
+                  "step": "Places to move",
+                  "answer": "2 left",
+                  "hint": "÷100 → 2 places.",
+                  "reasonIfShown": "Each zero in the divisor is one place."
+                },
+                {
+                  "step": "Move the decimal, add placeholder",
+                  "answer": "0.356",
+                  "hint": "35.6 → 3.56 → 0.356.",
+                  "reasonIfShown": "Use zeros as placeholders."
+                }
+              ],
+              "answer": "0.356",
+              "mode": "step_by_step",
+              "topic": "dividing-by-powers-of-ten"
+            },
+            {
+              "format": "tap_choice",
+              "subject": "Science",
+              "skill": "backbone job",
+              "prompt": "What does the backbone do?",
+              "answer": "The backbone connects to other bones that protect organs and give the body shape.",
+              "rubric": [
+                "answer",
+                "unit detail"
+              ],
+              "tapToHear": "What does the backbone do?",
+              "topic": "vertebrates",
+              "originalFormat": "explain_why",
+              "choices": [
+                "The backbone pumps blood through the body and helps it breathe.",
+                "The backbone stores food and water for the animal.",
+                "The backbone connects to other bones that protect organs and give the body shape."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "leading zero after moving",
+              "level": "tricky",
+              "prompt": "Divide 8.9 ÷ 1,000.",
+              "steps": [
+                {
+                  "step": "Places to move",
+                  "answer": "3 left",
+                  "hint": "÷1,000 → 3 places.",
+                  "reasonIfShown": "Three zeros in 1,000."
+                },
+                {
+                  "step": "Move and write the leading 0",
+                  "answer": "0.0089",
+                  "hint": "8.9 → 0.89 → 0.089 → 0.0089.",
+                  "reasonIfShown": "No digit left of the decimal → write 0."
+                }
+              ],
+              "answer": "0.0089",
+              "mode": "step_by_step",
+              "topic": "dividing-by-powers-of-ten"
+            },
+            {
+              "format": "tap_choice",
+              "subject": "Science",
+              "skill": "why classify",
+              "prompt": "How do scientists classify animals?",
+              "answer": "Scientists classify animals by how they are made up, starting with whether they have a backbone.",
+              "rubric": [
+                "answer",
+                "unit detail"
+              ],
+              "tapToHear": "How do scientists classify animals?",
+              "topic": "animal-classification",
+              "originalFormat": "explain_why",
+              "choices": [
+                "Scientists classify animals by how they are made up, starting with whether they have a backbone.",
+                "Scientists classify animals by where they live, starting with land or water.",
+                "Scientists classify animals by their size, starting with the largest."
+              ],
+              "correctIndex": 0
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "divide whole number ending in zero",
+              "level": "easy",
+              "prompt": "Divide 7,200 ÷ 10.",
+              "steps": [
+                {
+                  "step": "Count zeros to remove",
+                  "answer": "1",
+                  "hint": "÷10 → one zero.",
+                  "reasonIfShown": "Remove zeros from the end."
+                },
+                {
+                  "step": "Remove the zero",
+                  "answer": "720",
+                  "hint": "7,200 → 720.",
+                  "reasonIfShown": "One zero removed."
+                }
+              ],
+              "answer": "720",
+              "mode": "step_by_step",
+              "topic": "dividing-by-powers-of-ten"
+            }
+          ],
+          "itemCount": 6
+        }
+      },
+      "catechismAndScripture": {
+        "label": "Bible & Catechism",
+        "note": "separate section"
+      },
+      "sessionRules": {
+        "timer": false,
+        "softCapMinutes": 20,
+        "overtimeMinutes": 10,
+        "hardStopMinutes": 30,
+        "unfinishedCarryOver": "unfinished items go first next day"
+      },
+      "note": "Today's science lesson was already completed early at 75%; its Learn mini-lesson is still offered as review, and Daily Review includes it."
+    },
+    {
+      "date": "2027-01-06",
+      "weekday": "Wednesday",
+      "todaysLessons": {
+        "label": "Today's Lessons",
+        "organizedBy": "today's Monarch lessons/subjects",
+        "groups": [
+          {
+            "subject": "Mathematics",
+            "course": "Mathematics 500",
+            "monarchLesson": "Dividing Decimals by Whole Numbers",
+            "topicFile": "topics/silas/dividing-decimals-by-whole-numbers.json",
+            "screenCount": 3,
+            "monarchCheckoff": true
+          },
+          {
+            "subject": "Science",
+            "course": "Science_500",
+            "monarchLesson": "Mammals",
+            "topicFile": "topics/silas/mammals.json",
+            "screenCount": 4,
+            "monarchCheckoff": true
+          },
+          {
+            "subject": "History & Geography",
+            "course": "History and Geography 5th Grade",
+            "monarchLesson": "Victory Declared",
+            "topicFile": "topics/silas/victory-declared.json",
+            "screenCount": 4,
+            "monarchCheckoff": true
+          }
+        ]
+      },
+      "dailyReview": {
+        "label": "Daily Review",
+        "mixed": true,
+        "topicsIncluded": [
+          "animal-classification",
+          "dividing-by-powers-of-ten",
+          "vertebrates",
+          "dividing-decimals-by-whole-numbers",
+          "mammals",
+          "victory-declared"
+        ],
+        "facts": {
+          "label": "Facts",
+          "goal": "modest daily goal (set at launch)",
+          "items": [
+            {
+              "format": "sorting",
+              "subject": "Science",
+              "skill": "invertebrate vs vertebrate",
+              "prompt": "Sort each animal.",
+              "groups": {
+                "Invertebrate": [
+                  "insect",
+                  "jellyfish",
+                  "snail",
+                  "spider",
+                  "worm"
+                ],
+                "Vertebrate": [
+                  "frog",
+                  "bear",
+                  "lizard",
+                  "wolf",
+                  "dolphin"
+                ]
+              },
+              "tapToHear": "Sort each animal.",
+              "topic": "animal-classification"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Mathematics",
+              "skill": "direction",
+              "prompt": "True or false? Dividing by 100 moves the decimal point to the right.",
+              "answer": "False",
+              "fix": "Dividing by 100 moves the decimal point 2 places to the left; multiplying moves it right.",
+              "tapToHear": "True or false? Dividing by 100 moves the decimal point to the right.",
+              "topic": "dividing-by-powers-of-ten"
+            },
+            {
+              "format": "matching",
+              "subject": "Science",
+              "skill": "vertebrate categories",
+              "prompt": "Sort these animals into their vertebrate category.",
+              "pairs": [
+                [
+                  "frog",
+                  "amphibian"
+                ],
+                [
+                  "bear",
+                  "mammal"
+                ],
+                [
+                  "lizard",
+                  "reptile"
+                ],
+                [
+                  "dolphin",
+                  "mammal"
+                ]
+              ],
+              "tapToHear": "Sort these animals into their vertebrate category.",
+              "topic": "vertebrates"
+            },
+            {
+              "format": "build_it",
+              "subject": "Mathematics",
+              "skill": "decimal long division last step",
+              "prompt": "What is the final step when dividing decimals with long division?",
+              "answer": [
+                "bring",
+                "the",
+                "decimal",
+                "point",
+                "straight",
+                "up",
+                "from",
+                "the",
+                "dividend",
+                "into",
+                "the",
+                "quotient"
+              ],
+              "monarchExactWording": true,
+              "tapToHear": "What is the final step when dividing decimals with long division?",
+              "topic": "dividing-decimals-by-whole-numbers",
+              "items": [
+                "quotient",
+                "the",
+                "into",
+                "dividend",
+                "the",
+                "from",
+                "up",
+                "straight",
+                "point",
+                "decimal",
+                "the",
+                "bring"
+              ]
+            },
+            {
+              "format": "sorting",
+              "subject": "Science",
+              "skill": "antlers vs horns",
+              "prompt": "Sort each clue into Antlers or Horns.",
+              "groups": {
+                "Antlers": [
+                  "bone covered in velvet-like skin",
+                  "shed yearly",
+                  "usually only males",
+                  "deer, moose, elk"
+                ],
+                "Horns": [
+                  "bone covered in keratin",
+                  "not shed",
+                  "males and females",
+                  "goats, rhinos, antelope"
+                ]
+              },
+              "tapToHear": "Sort each clue into Antlers or Horns.",
+              "topic": "mammals"
+            },
+            {
+              "format": "ordering",
+              "subject": "History & Geography",
+              "skill": "end of the war timeline",
+              "prompt": "Put these events in order.",
+              "items": [
+                "Treaty of Paris signed",
+                "Cornwallis surrenders at Yorktown",
+                "Articles of Confederation written",
+                "King's Mountain victory"
+              ],
+              "answer": [
+                "King's Mountain victory",
+                "Articles of Confederation written (1781)",
+                "Cornwallis surrenders at Yorktown (Oct 19, 1781)",
+                "Treaty of Paris signed (1783)"
+              ],
+              "tapToHear": "Put these events in order.",
+              "topic": "victory-declared"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Science",
+              "skill": "five vertebrate groups",
+              "prompt": "Name the five groups of vertebrates.",
+              "answer": "mammals, birds, fish, amphibians, reptiles",
+              "tapToHear": "Name the five groups of vertebrates.",
+              "topic": "animal-classification"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Mathematics",
+              "skill": "inverse operations",
+              "prompt": "Dividing by powers of ten is the inverse of what operation?",
+              "answer": "multiplying by powers of ten",
+              "tapToHear": "Dividing by powers of ten is the inverse of what operation?",
+              "topic": "dividing-by-powers-of-ten"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Science",
+              "skill": "vertebrate definition",
+              "prompt": "What is a vertebrate?",
+              "answer": "an animal with a backbone",
+              "tapToHear": "What is a vertebrate?",
+              "topic": "vertebrates"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Mathematics",
+              "skill": "trailing zeros",
+              "prompt": "True or false? 0.4 and 0.40 have different values.",
+              "answer": "False",
+              "fix": "Trailing zeros don't change a decimal's value: 0.4 = 0.40.",
+              "tapToHear": "True or false? 0.4 and 0.40 have different values.",
+              "topic": "dividing-decimals-by-whole-numbers"
+            }
+          ],
+          "itemCount": 10
+        },
+        "problemSolving": {
+          "label": "Problem solving",
+          "goal": "modest daily goal (set at launch)",
+          "stepRules": {
+            "layout": "Full worked layout stays on screen and fills in as the student goes; current step highlighted.",
+            "wrongStepBlocks": true,
+            "firstMiss": "hint + retry (same step)",
+            "secondMiss": "show that step's correct value with a one-line reason; student types it in before continuing",
+            "afterHelpedStep": "fresh look-alike problem afterward; skill returns in 1-2 days",
+            "correctedValueCarriesForward": true,
+            "basicFactSlip": "a basic-fact slip inside a procedure goes to the Facts drill, not against the procedure skill",
+            "freshNumbers": "every appearance, including retries and review",
+            "ramp": "easy -> medium -> tricky (IXL-inspired), no score point drops"
+          },
+          "items": [
+            {
+              "format": "labeling",
+              "subject": "Science",
+              "skill": "classification diagram labels",
+              "prompt": "Label the two main branches of the classification diagram.",
+              "labels": [
+                {
+                  "part": "left branch",
+                  "label": "Invertebrates — no backbone"
+                },
+                {
+                  "part": "right branch",
+                  "label": "Vertebrates — backbone"
+                }
+              ],
+              "tapToHear": "Label the two main branches of the classification diagram.",
+              "topic": "animal-classification"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "divide a decimal by 100",
+              "level": "medium",
+              "prompt": "Divide 35.6 ÷ 100.",
+              "steps": [
+                {
+                  "step": "Places to move",
+                  "answer": "2 left",
+                  "hint": "÷100 → 2 places.",
+                  "reasonIfShown": "Each zero in the divisor is one place."
+                },
+                {
+                  "step": "Move the decimal, add placeholder",
+                  "answer": "0.356",
+                  "hint": "35.6 → 3.56 → 0.356.",
+                  "reasonIfShown": "Use zeros as placeholders."
+                }
+              ],
+              "answer": "0.356",
+              "mode": "step_by_step",
+              "topic": "dividing-by-powers-of-ten"
+            },
+            {
+              "format": "tap_choice",
+              "subject": "Science",
+              "skill": "backbone job",
+              "prompt": "What does the backbone do?",
+              "answer": "The backbone connects to other bones that protect organs and give the body shape.",
+              "rubric": [
+                "answer",
+                "unit detail"
+              ],
+              "tapToHear": "What does the backbone do?",
+              "topic": "vertebrates",
+              "originalFormat": "explain_why",
+              "choices": [
+                "The backbone pumps blood through the body and helps it breathe.",
+                "The backbone connects to other bones that protect organs and give the body shape.",
+                "The backbone stores food and water for the animal."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "zero in the quotient",
+              "level": "medium",
+              "prompt": "Divide 48.24 ÷ 8.",
+              "steps": [
+                {
+                  "step": "Estimate",
+                  "answer": "about 6",
+                  "hint": "48 ÷ 8 = 6.",
+                  "reasonIfShown": "Estimate first."
+                },
+                {
+                  "step": "Whole part",
+                  "answer": "6",
+                  "hint": "48 ÷ 8 = 6.",
+                  "reasonIfShown": "Divide."
+                },
+                {
+                  "step": "Tenths",
+                  "answer": "0",
+                  "hint": "8 doesn't go into 2 tenths → write 0.",
+                  "reasonIfShown": "Zero holds the place."
+                },
+                {
+                  "step": "Hundredths; decimal straight up",
+                  "answer": "6.03",
+                  "hint": "24 ÷ 8 = 3.",
+                  "reasonIfShown": "Decimal straight up."
+                }
+              ],
+              "answer": "6.03",
+              "mode": "step_by_step",
+              "topic": "dividing-decimals-by-whole-numbers"
+            },
+            {
+              "format": "tap_choice",
+              "subject": "Science",
+              "skill": "endothermic adaptations",
+              "prompt": "How does a polar bear stay warm?",
+              "answer": "It has thick fur and a layer of fat that keep in its body heat.",
+              "rubric": [
+                "answer",
+                "reason"
+              ],
+              "tapToHear": "How does a polar bear stay warm?",
+              "topic": "mammals",
+              "originalFormat": "explain_why",
+              "choices": [
+                "It has thin fur so the sun can warm its skin directly.",
+                "It stays warm by swimming in warm ocean currents.",
+                "It has thick fur and a layer of fat that keep in its body heat."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "format": "tap_choice",
+              "subject": "History & Geography",
+              "skill": "weak Congress",
+              "prompt": "Why was the Continental Congress weak?",
+              "answer": "It had little power: it could not collect taxes or keep an army.",
+              "rubric": [
+                "answer",
+                "unit detail"
+              ],
+              "tapToHear": "Why was the Continental Congress weak?",
+              "topic": "victory-declared",
+              "originalFormat": "explain_why",
+              "choices": [
+                "It had little power: it could not collect taxes or keep an army.",
+                "It had too much power over the states, so the states refused to join.",
+                "It could collect taxes but chose not to pay for an army."
+              ],
+              "correctIndex": 0
+            }
+          ],
+          "itemCount": 6
+        }
+      },
+      "catechismAndScripture": {
+        "label": "Bible & Catechism",
+        "note": "separate section"
+      },
+      "sessionRules": {
+        "timer": false,
+        "softCapMinutes": 20,
+        "overtimeMinutes": 10,
+        "hardStopMinutes": 30,
+        "unfinishedCarryOver": "unfinished items go first next day"
+      }
+    },
+    {
+      "date": "2027-01-07",
+      "weekday": "Thursday",
+      "todaysLessons": {
+        "label": "Today's Lessons",
+        "organizedBy": "today's Monarch lessons/subjects",
+        "groups": [
+          {
+            "subject": "Mathematics",
+            "course": "Mathematics 500",
+            "monarchLesson": "Dividing with Money",
+            "topicFile": "topics/silas/dividing-with-money.json",
+            "screenCount": 3,
+            "monarchCheckoff": false
+          },
+          {
+            "subject": "History & Geography",
+            "course": "History and Geography 5th Grade",
+            "monarchLesson": "A New Nation",
+            "topicFile": "topics/silas/a-new-nation.json",
+            "screenCount": 4,
+            "monarchCheckoff": true
+          }
+        ]
+      },
+      "dailyReview": {
+        "label": "Daily Review",
+        "mixed": true,
+        "topicsIncluded": [
+          "animal-classification",
+          "dividing-by-powers-of-ten",
+          "vertebrates",
+          "dividing-decimals-by-whole-numbers",
+          "mammals",
+          "victory-declared",
+          "dividing-with-money",
+          "a-new-nation"
+        ],
+        "facts": {
+          "label": "Facts",
+          "goal": "modest daily goal (set at launch)",
+          "items": [
+            {
+              "format": "true_false_fix_it",
+              "subject": "Mathematics",
+              "skill": "direction",
+              "prompt": "True or false? Dividing by 100 moves the decimal point to the right.",
+              "answer": "False",
+              "fix": "Dividing by 100 moves the decimal point 2 places to the left; multiplying moves it right.",
+              "tapToHear": "True or false? Dividing by 100 moves the decimal point to the right.",
+              "topic": "dividing-by-powers-of-ten"
+            },
+            {
+              "format": "matching",
+              "subject": "Science",
+              "skill": "vertebrate categories",
+              "prompt": "Sort these animals into their vertebrate category.",
+              "pairs": [
+                [
+                  "frog",
+                  "amphibian"
+                ],
+                [
+                  "bear",
+                  "mammal"
+                ],
+                [
+                  "lizard",
+                  "reptile"
+                ],
+                [
+                  "dolphin",
+                  "mammal"
+                ]
+              ],
+              "tapToHear": "Sort these animals into their vertebrate category.",
+              "topic": "vertebrates"
+            },
+            {
+              "format": "build_it",
+              "subject": "Mathematics",
+              "skill": "decimal long division last step",
+              "prompt": "What is the final step when dividing decimals with long division?",
+              "answer": [
+                "bring",
+                "the",
+                "decimal",
+                "point",
+                "straight",
+                "up",
+                "from",
+                "the",
+                "dividend",
+                "into",
+                "the",
+                "quotient"
+              ],
+              "monarchExactWording": true,
+              "tapToHear": "What is the final step when dividing decimals with long division?",
+              "topic": "dividing-decimals-by-whole-numbers",
+              "items": [
+                "quotient",
+                "the",
+                "into",
+                "dividend",
+                "the",
+                "from",
+                "up",
+                "straight",
+                "point",
+                "decimal",
+                "the",
+                "bring"
+              ]
+            },
+            {
+              "format": "sorting",
+              "subject": "Science",
+              "skill": "antlers vs horns",
+              "prompt": "Sort each clue into Antlers or Horns.",
+              "groups": {
+                "Antlers": [
+                  "bone covered in velvet-like skin",
+                  "shed yearly",
+                  "usually only males",
+                  "deer, moose, elk"
+                ],
+                "Horns": [
+                  "bone covered in keratin",
+                  "not shed",
+                  "males and females",
+                  "goats, rhinos, antelope"
+                ]
+              },
+              "tapToHear": "Sort each clue into Antlers or Horns.",
+              "topic": "mammals"
+            },
+            {
+              "format": "ordering",
+              "subject": "History & Geography",
+              "skill": "end of the war timeline",
+              "prompt": "Put these events in order.",
+              "items": [
+                "Treaty of Paris signed",
+                "Cornwallis surrenders at Yorktown",
+                "Articles of Confederation written",
+                "King's Mountain victory"
+              ],
+              "answer": [
+                "King's Mountain victory",
+                "Articles of Confederation written (1781)",
+                "Cornwallis surrenders at Yorktown (Oct 19, 1781)",
+                "Treaty of Paris signed (1783)"
+              ],
+              "tapToHear": "Put these events in order.",
+              "topic": "victory-declared"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Mathematics",
+              "skill": "unit price",
+              "prompt": "How do you find the unit price?",
+              "answer": "divide the cost by the quantity",
+              "tapToHear": "How do you find the unit price?",
+              "topic": "dividing-with-money"
+            },
+            {
+              "format": "sorting",
+              "subject": "History & Geography",
+              "skill": "Articles weaknesses",
+              "prompt": "Which of these were weaknesses of the Articles of Confederation?",
+              "items": [
+                "no executive",
+                "Congress couldn't tax",
+                "a strong president",
+                "army had no commander-in-chief",
+                "couldn't enforce laws"
+              ],
+              "answer": [
+                "no executive",
+                "Congress couldn't tax",
+                "army had no commander-in-chief",
+                "couldn't enforce laws"
+              ],
+              "tapToHear": "Which of these were weaknesses of the Articles of Confederation?",
+              "topic": "a-new-nation"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Science",
+              "skill": "five vertebrate groups",
+              "prompt": "Name the five groups of vertebrates.",
+              "answer": "mammals, birds, fish, amphibians, reptiles",
+              "tapToHear": "Name the five groups of vertebrates.",
+              "topic": "animal-classification"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Mathematics",
+              "skill": "inverse operations",
+              "prompt": "Dividing by powers of ten is the inverse of what operation?",
+              "answer": "multiplying by powers of ten",
+              "tapToHear": "Dividing by powers of ten is the inverse of what operation?",
+              "topic": "dividing-by-powers-of-ten"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Science",
+              "skill": "vertebrate definition",
+              "prompt": "What is a vertebrate?",
+              "answer": "an animal with a backbone",
+              "tapToHear": "What is a vertebrate?",
+              "topic": "vertebrates"
+            }
+          ],
+          "itemCount": 10
+        },
+        "problemSolving": {
+          "label": "Problem solving",
+          "goal": "modest daily goal (set at launch)",
+          "stepRules": {
+            "layout": "Full worked layout stays on screen and fills in as the student goes; current step highlighted.",
+            "wrongStepBlocks": true,
+            "firstMiss": "hint + retry (same step)",
+            "secondMiss": "show that step's correct value with a one-line reason; student types it in before continuing",
+            "afterHelpedStep": "fresh look-alike problem afterward; skill returns in 1-2 days",
+            "correctedValueCarriesForward": true,
+            "basicFactSlip": "a basic-fact slip inside a procedure goes to the Facts drill, not against the procedure skill",
+            "freshNumbers": "every appearance, including retries and review",
+            "ramp": "easy -> medium -> tricky (IXL-inspired), no score point drops"
+          },
+          "items": [
+            {
+              "subject": "Mathematics",
+              "skill": "divide a decimal by 100",
+              "level": "medium",
+              "prompt": "Divide 35.6 ÷ 100.",
+              "steps": [
+                {
+                  "step": "Places to move",
+                  "answer": "2 left",
+                  "hint": "÷100 → 2 places.",
+                  "reasonIfShown": "Each zero in the divisor is one place."
+                },
+                {
+                  "step": "Move the decimal, add placeholder",
+                  "answer": "0.356",
+                  "hint": "35.6 → 3.56 → 0.356.",
+                  "reasonIfShown": "Use zeros as placeholders."
+                }
+              ],
+              "answer": "0.356",
+              "mode": "step_by_step",
+              "topic": "dividing-by-powers-of-ten"
+            },
+            {
+              "format": "tap_choice",
+              "subject": "Science",
+              "skill": "backbone job",
+              "prompt": "What does the backbone do?",
+              "answer": "The backbone connects to other bones that protect organs and give the body shape.",
+              "rubric": [
+                "answer",
+                "unit detail"
+              ],
+              "tapToHear": "What does the backbone do?",
+              "topic": "vertebrates",
+              "originalFormat": "explain_why",
+              "choices": [
+                "The backbone pumps blood through the body and helps it breathe.",
+                "The backbone connects to other bones that protect organs and give the body shape.",
+                "The backbone stores food and water for the animal."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "zero in the quotient",
+              "level": "medium",
+              "prompt": "Divide 48.24 ÷ 8.",
+              "steps": [
+                {
+                  "step": "Estimate",
+                  "answer": "about 6",
+                  "hint": "48 ÷ 8 = 6.",
+                  "reasonIfShown": "Estimate first."
+                },
+                {
+                  "step": "Whole part",
+                  "answer": "6",
+                  "hint": "48 ÷ 8 = 6.",
+                  "reasonIfShown": "Divide."
+                },
+                {
+                  "step": "Tenths",
+                  "answer": "0",
+                  "hint": "8 doesn't go into 2 tenths → write 0.",
+                  "reasonIfShown": "Zero holds the place."
+                },
+                {
+                  "step": "Hundredths; decimal straight up",
+                  "answer": "6.03",
+                  "hint": "24 ÷ 8 = 3.",
+                  "reasonIfShown": "Decimal straight up."
+                }
+              ],
+              "answer": "6.03",
+              "mode": "step_by_step",
+              "topic": "dividing-decimals-by-whole-numbers"
+            },
+            {
+              "format": "tap_choice",
+              "subject": "Science",
+              "skill": "endothermic adaptations",
+              "prompt": "How does a polar bear stay warm?",
+              "answer": "It has thick fur and a layer of fat that keep in its body heat.",
+              "rubric": [
+                "answer",
+                "reason"
+              ],
+              "tapToHear": "How does a polar bear stay warm?",
+              "topic": "mammals",
+              "originalFormat": "explain_why",
+              "choices": [
+                "It has thin fur so the sun can warm its skin directly.",
+                "It stays warm by swimming in warm ocean currents.",
+                "It has thick fur and a layer of fat that keep in its body heat."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "format": "tap_choice",
+              "subject": "History & Geography",
+              "skill": "weak Congress",
+              "prompt": "Why was the Continental Congress weak?",
+              "answer": "It had little power: it could not collect taxes or keep an army.",
+              "rubric": [
+                "answer",
+                "unit detail"
+              ],
+              "tapToHear": "Why was the Continental Congress weak?",
+              "topic": "victory-declared",
+              "originalFormat": "explain_why",
+              "choices": [
+                "It had little power: it could not collect taxes or keep an army.",
+                "It had too much power over the states, so the states refused to join.",
+                "It could collect taxes but chose not to pay for an army."
+              ],
+              "correctIndex": 0
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "unit price and better buy",
+              "level": "medium",
+              "prompt": "A 10 oz bag of nuts costs $4.50. A 16 oz bag costs $6.40. Which is the better buy?",
+              "steps": [
+                {
+                  "step": "Unit price of 10 oz bag",
+                  "answer": "$0.45",
+                  "hint": "4.50 ÷ 10.",
+                  "reasonIfShown": "÷10 moves the decimal one place left."
+                },
+                {
+                  "step": "Unit price of 16 oz bag",
+                  "answer": "$0.40",
+                  "hint": "6.40 ÷ 16.",
+                  "reasonIfShown": "Cost ÷ ounces."
+                },
+                {
+                  "step": "Compare",
+                  "answer": "16 oz bag",
+                  "hint": "$0.40 < $0.45.",
+                  "reasonIfShown": "Lower unit price = better buy."
+                }
+              ],
+              "answer": "the 16 oz bag ($0.40 per oz)",
+              "mode": "step_by_step",
+              "topic": "dividing-with-money"
+            }
+          ],
+          "itemCount": 6
+        }
+      },
+      "catechismAndScripture": {
+        "label": "Bible & Catechism",
+        "note": "separate section"
+      },
+      "sessionRules": {
+        "timer": false,
+        "softCapMinutes": 20,
+        "overtimeMinutes": 10,
+        "hardStopMinutes": 30,
+        "unfinishedCarryOver": "unfinished items go first next day"
+      }
+    },
+    {
+      "date": "2027-01-08",
+      "weekday": "Friday",
+      "todaysLessons": {
+        "label": "Today's Lessons",
+        "organizedBy": "today's Monarch lessons/subjects",
+        "groups": [
+          {
+            "subject": "Science",
+            "course": "Science_500",
+            "monarchLesson": "Reptiles and Birds",
+            "topicFile": "topics/silas/reptiles-and-birds.json",
+            "screenCount": 4,
+            "monarchCheckoff": true
+          },
+          {
+            "subject": "History & Geography",
+            "course": "History and Geography 5th Grade",
+            "monarchLesson": "Democracy",
+            "topicFile": "topics/silas/democracy.json",
+            "screenCount": 4,
+            "monarchCheckoff": true
+          },
+          {
+            "subject": "Language Arts",
+            "course": "Language Arts 5th Grade",
+            "monarchLesson": "Main Idea and Supporting Details",
+            "topicFile": "topics/silas/main-idea-and-supporting-details.json",
+            "screenCount": 4,
+            "monarchCheckoff": true
+          }
+        ]
+      },
+      "dailyReview": {
+        "label": "Daily Review",
+        "mixed": true,
+        "topicsIncluded": [
+          "animal-classification",
+          "dividing-by-powers-of-ten",
+          "vertebrates",
+          "dividing-decimals-by-whole-numbers",
+          "mammals",
+          "victory-declared",
+          "dividing-with-money",
+          "a-new-nation",
+          "reptiles-and-birds",
+          "democracy",
+          "main-idea-and-supporting-details"
+        ],
+        "facts": {
+          "label": "Facts",
+          "goal": "modest daily goal (set at launch)",
+          "items": [
+            {
+              "format": "true_false_fix_it",
+              "subject": "Mathematics",
+              "skill": "direction",
+              "prompt": "True or false? Dividing by 100 moves the decimal point to the right.",
+              "answer": "False",
+              "fix": "Dividing by 100 moves the decimal point 2 places to the left; multiplying moves it right.",
+              "tapToHear": "True or false? Dividing by 100 moves the decimal point to the right.",
+              "topic": "dividing-by-powers-of-ten"
+            },
+            {
+              "format": "matching",
+              "subject": "Science",
+              "skill": "vertebrate categories",
+              "prompt": "Sort these animals into their vertebrate category.",
+              "pairs": [
+                [
+                  "frog",
+                  "amphibian"
+                ],
+                [
+                  "bear",
+                  "mammal"
+                ],
+                [
+                  "lizard",
+                  "reptile"
+                ],
+                [
+                  "dolphin",
+                  "mammal"
+                ]
+              ],
+              "tapToHear": "Sort these animals into their vertebrate category.",
+              "topic": "vertebrates"
+            },
+            {
+              "format": "build_it",
+              "subject": "Mathematics",
+              "skill": "decimal long division last step",
+              "prompt": "What is the final step when dividing decimals with long division?",
+              "answer": [
+                "bring",
+                "the",
+                "decimal",
+                "point",
+                "straight",
+                "up",
+                "from",
+                "the",
+                "dividend",
+                "into",
+                "the",
+                "quotient"
+              ],
+              "monarchExactWording": true,
+              "tapToHear": "What is the final step when dividing decimals with long division?",
+              "topic": "dividing-decimals-by-whole-numbers",
+              "items": [
+                "quotient",
+                "the",
+                "into",
+                "dividend",
+                "the",
+                "from",
+                "up",
+                "straight",
+                "point",
+                "decimal",
+                "the",
+                "bring"
+              ]
+            },
+            {
+              "format": "sorting",
+              "subject": "Science",
+              "skill": "antlers vs horns",
+              "prompt": "Sort each clue into Antlers or Horns.",
+              "groups": {
+                "Antlers": [
+                  "bone covered in velvet-like skin",
+                  "shed yearly",
+                  "usually only males",
+                  "deer, moose, elk"
+                ],
+                "Horns": [
+                  "bone covered in keratin",
+                  "not shed",
+                  "males and females",
+                  "goats, rhinos, antelope"
+                ]
+              },
+              "tapToHear": "Sort each clue into Antlers or Horns.",
+              "topic": "mammals"
+            },
+            {
+              "format": "ordering",
+              "subject": "History & Geography",
+              "skill": "end of the war timeline",
+              "prompt": "Put these events in order.",
+              "items": [
+                "Treaty of Paris signed",
+                "Cornwallis surrenders at Yorktown",
+                "Articles of Confederation written",
+                "King's Mountain victory"
+              ],
+              "answer": [
+                "King's Mountain victory",
+                "Articles of Confederation written (1781)",
+                "Cornwallis surrenders at Yorktown (Oct 19, 1781)",
+                "Treaty of Paris signed (1783)"
+              ],
+              "tapToHear": "Put these events in order.",
+              "topic": "victory-declared"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Mathematics",
+              "skill": "unit price",
+              "prompt": "How do you find the unit price?",
+              "answer": "divide the cost by the quantity",
+              "tapToHear": "How do you find the unit price?",
+              "topic": "dividing-with-money"
+            },
+            {
+              "format": "sorting",
+              "subject": "History & Geography",
+              "skill": "Articles weaknesses",
+              "prompt": "Which of these were weaknesses of the Articles of Confederation?",
+              "items": [
+                "no executive",
+                "Congress couldn't tax",
+                "a strong president",
+                "army had no commander-in-chief",
+                "couldn't enforce laws"
+              ],
+              "answer": [
+                "no executive",
+                "Congress couldn't tax",
+                "army had no commander-in-chief",
+                "couldn't enforce laws"
+              ],
+              "tapToHear": "Which of these were weaknesses of the Articles of Confederation?",
+              "topic": "a-new-nation"
+            },
+            {
+              "format": "ordering",
+              "subject": "Science",
+              "skill": "reptile life cycle",
+              "prompt": "Put the reptile life cycle in order.",
+              "items": [
+                "juvenile",
+                "egg",
+                "adult",
+                "hatchling"
+              ],
+              "answer": [
+                "egg",
+                "hatchling",
+                "juvenile",
+                "adult"
+              ],
+              "tapToHear": "Put the reptile life cycle in order.",
+              "topic": "reptiles-and-birds"
+            },
+            {
+              "format": "sorting",
+              "subject": "History & Geography",
+              "skill": "Bill of Rights freedoms",
+              "prompt": "Which of these are freedoms in the Bill of Rights?",
+              "items": [
+                "religion",
+                "speech",
+                "owning land",
+                "press",
+                "peaceful assembly"
+              ],
+              "answer": [
+                "religion",
+                "speech",
+                "press",
+                "peaceful assembly"
+              ],
+              "tapToHear": "Which of these are freedoms in the Bill of Rights?",
+              "topic": "democracy"
+            },
+            {
+              "format": "sorting",
+              "subject": "Language Arts",
+              "skill": "fact or opinion",
+              "prompt": "Sort each statement into Fact or Opinion.",
+              "groups": {
+                "Fact": [
+                  "Water freezes at 32°F.",
+                  "A geologist studies the earth's crust."
+                ],
+                "Opinion": [
+                  "Snow is beautiful.",
+                  "Winter is the best season."
+                ]
+              },
+              "tapToHear": "Sort each statement into Fact or Opinion.",
+              "topic": "main-idea-and-supporting-details"
+            }
+          ],
+          "itemCount": 10
+        },
+        "problemSolving": {
+          "label": "Problem solving",
+          "goal": "modest daily goal (set at launch)",
+          "stepRules": {
+            "layout": "Full worked layout stays on screen and fills in as the student goes; current step highlighted.",
+            "wrongStepBlocks": true,
+            "firstMiss": "hint + retry (same step)",
+            "secondMiss": "show that step's correct value with a one-line reason; student types it in before continuing",
+            "afterHelpedStep": "fresh look-alike problem afterward; skill returns in 1-2 days",
+            "correctedValueCarriesForward": true,
+            "basicFactSlip": "a basic-fact slip inside a procedure goes to the Facts drill, not against the procedure skill",
+            "freshNumbers": "every appearance, including retries and review",
+            "ramp": "easy -> medium -> tricky (IXL-inspired), no score point drops"
+          },
+          "items": [
+            {
+              "subject": "Mathematics",
+              "skill": "divide a decimal by 100",
+              "level": "medium",
+              "prompt": "Divide 35.6 ÷ 100.",
+              "steps": [
+                {
+                  "step": "Places to move",
+                  "answer": "2 left",
+                  "hint": "÷100 → 2 places.",
+                  "reasonIfShown": "Each zero in the divisor is one place."
+                },
+                {
+                  "step": "Move the decimal, add placeholder",
+                  "answer": "0.356",
+                  "hint": "35.6 → 3.56 → 0.356.",
+                  "reasonIfShown": "Use zeros as placeholders."
+                }
+              ],
+              "answer": "0.356",
+              "mode": "step_by_step",
+              "topic": "dividing-by-powers-of-ten"
+            },
+            {
+              "format": "tap_choice",
+              "subject": "Science",
+              "skill": "backbone job",
+              "prompt": "What does the backbone do?",
+              "answer": "The backbone connects to other bones that protect organs and give the body shape.",
+              "rubric": [
+                "answer",
+                "unit detail"
+              ],
+              "tapToHear": "What does the backbone do?",
+              "topic": "vertebrates",
+              "originalFormat": "explain_why",
+              "choices": [
+                "The backbone pumps blood through the body and helps it breathe.",
+                "The backbone connects to other bones that protect organs and give the body shape.",
+                "The backbone stores food and water for the animal."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "zero in the quotient",
+              "level": "medium",
+              "prompt": "Divide 48.24 ÷ 8.",
+              "steps": [
+                {
+                  "step": "Estimate",
+                  "answer": "about 6",
+                  "hint": "48 ÷ 8 = 6.",
+                  "reasonIfShown": "Estimate first."
+                },
+                {
+                  "step": "Whole part",
+                  "answer": "6",
+                  "hint": "48 ÷ 8 = 6.",
+                  "reasonIfShown": "Divide."
+                },
+                {
+                  "step": "Tenths",
+                  "answer": "0",
+                  "hint": "8 doesn't go into 2 tenths → write 0.",
+                  "reasonIfShown": "Zero holds the place."
+                },
+                {
+                  "step": "Hundredths; decimal straight up",
+                  "answer": "6.03",
+                  "hint": "24 ÷ 8 = 3.",
+                  "reasonIfShown": "Decimal straight up."
+                }
+              ],
+              "answer": "6.03",
+              "mode": "step_by_step",
+              "topic": "dividing-decimals-by-whole-numbers"
+            },
+            {
+              "format": "tap_choice",
+              "subject": "Science",
+              "skill": "endothermic adaptations",
+              "prompt": "How does a polar bear stay warm?",
+              "answer": "It has thick fur and a layer of fat that keep in its body heat.",
+              "rubric": [
+                "answer",
+                "reason"
+              ],
+              "tapToHear": "How does a polar bear stay warm?",
+              "topic": "mammals",
+              "originalFormat": "explain_why",
+              "choices": [
+                "It has thin fur so the sun can warm its skin directly.",
+                "It stays warm by swimming in warm ocean currents.",
+                "It has thick fur and a layer of fat that keep in its body heat."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "format": "tap_choice",
+              "subject": "History & Geography",
+              "skill": "weak Congress",
+              "prompt": "Why was the Continental Congress weak?",
+              "answer": "It had little power: it could not collect taxes or keep an army.",
+              "rubric": [
+                "answer",
+                "unit detail"
+              ],
+              "tapToHear": "Why was the Continental Congress weak?",
+              "topic": "victory-declared",
+              "originalFormat": "explain_why",
+              "choices": [
+                "It had little power: it could not collect taxes or keep an army.",
+                "It had too much power over the states, so the states refused to join.",
+                "It could collect taxes but chose not to pay for an army."
+              ],
+              "correctIndex": 0
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "unit price and better buy",
+              "level": "medium",
+              "prompt": "A 10 oz bag of nuts costs $4.50. A 16 oz bag costs $6.40. Which is the better buy?",
+              "steps": [
+                {
+                  "step": "Unit price of 10 oz bag",
+                  "answer": "$0.45",
+                  "hint": "4.50 ÷ 10.",
+                  "reasonIfShown": "÷10 moves the decimal one place left."
+                },
+                {
+                  "step": "Unit price of 16 oz bag",
+                  "answer": "$0.40",
+                  "hint": "6.40 ÷ 16.",
+                  "reasonIfShown": "Cost ÷ ounces."
+                },
+                {
+                  "step": "Compare",
+                  "answer": "16 oz bag",
+                  "hint": "$0.40 < $0.45.",
+                  "reasonIfShown": "Lower unit price = better buy."
+                }
+              ],
+              "answer": "the 16 oz bag ($0.40 per oz)",
+              "mode": "step_by_step",
+              "topic": "dividing-with-money"
+            }
+          ],
+          "itemCount": 6
+        }
+      },
+      "catechismAndScripture": {
+        "label": "Bible & Catechism",
+        "note": "separate section"
+      },
+      "sessionRules": {
+        "timer": false,
+        "softCapMinutes": 20,
+        "overtimeMinutes": 10,
+        "hardStopMinutes": 30,
+        "unfinishedCarryOver": "unfinished items go first next day"
+      }
+    },
+    {
+      "date": "2027-01-11",
+      "weekday": "Monday",
+      "todaysLessons": {
+        "label": "Today's Lessons",
+        "organizedBy": "today's Monarch lessons/subjects",
+        "groups": []
+      },
+      "dailyReview": {
+        "label": "Daily Review",
+        "mixed": true,
+        "topicsIncluded": [
+          "animal-classification",
+          "dividing-by-powers-of-ten",
+          "vertebrates",
+          "dividing-decimals-by-whole-numbers",
+          "mammals",
+          "victory-declared",
+          "dividing-with-money",
+          "a-new-nation",
+          "reptiles-and-birds",
+          "democracy",
+          "main-idea-and-supporting-details",
+          "dividing-review-and-missed"
+        ],
+        "facts": {
+          "label": "Facts",
+          "goal": "modest daily goal (set at launch)",
+          "items": [
+            {
+              "format": "build_it",
+              "subject": "Mathematics",
+              "skill": "decimal long division last step",
+              "prompt": "What is the final step when dividing decimals with long division?",
+              "answer": [
+                "bring",
+                "the",
+                "decimal",
+                "point",
+                "straight",
+                "up",
+                "from",
+                "the",
+                "dividend",
+                "into",
+                "the",
+                "quotient"
+              ],
+              "monarchExactWording": true,
+              "tapToHear": "What is the final step when dividing decimals with long division?",
+              "topic": "dividing-decimals-by-whole-numbers",
+              "items": [
+                "quotient",
+                "the",
+                "into",
+                "dividend",
+                "the",
+                "from",
+                "up",
+                "straight",
+                "point",
+                "decimal",
+                "the",
+                "bring"
+              ]
+            },
+            {
+              "format": "sorting",
+              "subject": "Science",
+              "skill": "antlers vs horns",
+              "prompt": "Sort each clue into Antlers or Horns.",
+              "groups": {
+                "Antlers": [
+                  "bone covered in velvet-like skin",
+                  "shed yearly",
+                  "usually only males",
+                  "deer, moose, elk"
+                ],
+                "Horns": [
+                  "bone covered in keratin",
+                  "not shed",
+                  "males and females",
+                  "goats, rhinos, antelope"
+                ]
+              },
+              "tapToHear": "Sort each clue into Antlers or Horns.",
+              "topic": "mammals"
+            },
+            {
+              "format": "ordering",
+              "subject": "History & Geography",
+              "skill": "end of the war timeline",
+              "prompt": "Put these events in order.",
+              "items": [
+                "Treaty of Paris signed",
+                "Cornwallis surrenders at Yorktown",
+                "Articles of Confederation written",
+                "King's Mountain victory"
+              ],
+              "answer": [
+                "King's Mountain victory",
+                "Articles of Confederation written (1781)",
+                "Cornwallis surrenders at Yorktown (Oct 19, 1781)",
+                "Treaty of Paris signed (1783)"
+              ],
+              "tapToHear": "Put these events in order.",
+              "topic": "victory-declared"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Mathematics",
+              "skill": "unit price",
+              "prompt": "How do you find the unit price?",
+              "answer": "divide the cost by the quantity",
+              "tapToHear": "How do you find the unit price?",
+              "topic": "dividing-with-money"
+            },
+            {
+              "format": "sorting",
+              "subject": "History & Geography",
+              "skill": "Articles weaknesses",
+              "prompt": "Which of these were weaknesses of the Articles of Confederation?",
+              "items": [
+                "no executive",
+                "Congress couldn't tax",
+                "a strong president",
+                "army had no commander-in-chief",
+                "couldn't enforce laws"
+              ],
+              "answer": [
+                "no executive",
+                "Congress couldn't tax",
+                "army had no commander-in-chief",
+                "couldn't enforce laws"
+              ],
+              "tapToHear": "Which of these were weaknesses of the Articles of Confederation?",
+              "topic": "a-new-nation"
+            },
+            {
+              "format": "ordering",
+              "subject": "Science",
+              "skill": "reptile life cycle",
+              "prompt": "Put the reptile life cycle in order.",
+              "items": [
+                "juvenile",
+                "egg",
+                "adult",
+                "hatchling"
+              ],
+              "answer": [
+                "egg",
+                "hatchling",
+                "juvenile",
+                "adult"
+              ],
+              "tapToHear": "Put the reptile life cycle in order.",
+              "topic": "reptiles-and-birds"
+            },
+            {
+              "format": "sorting",
+              "subject": "History & Geography",
+              "skill": "Bill of Rights freedoms",
+              "prompt": "Which of these are freedoms in the Bill of Rights?",
+              "items": [
+                "religion",
+                "speech",
+                "owning land",
+                "press",
+                "peaceful assembly"
+              ],
+              "answer": [
+                "religion",
+                "speech",
+                "press",
+                "peaceful assembly"
+              ],
+              "tapToHear": "Which of these are freedoms in the Bill of Rights?",
+              "topic": "democracy"
+            },
+            {
+              "format": "sorting",
+              "subject": "Language Arts",
+              "skill": "fact or opinion",
+              "prompt": "Sort each statement into Fact or Opinion.",
+              "groups": {
+                "Fact": [
+                  "Water freezes at 32°F.",
+                  "A geologist studies the earth's crust."
+                ],
+                "Opinion": [
+                  "Snow is beautiful.",
+                  "Winter is the best season."
+                ]
+              },
+              "tapToHear": "Sort each statement into Fact or Opinion.",
+              "topic": "main-idea-and-supporting-details"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Mathematics",
+              "skill": "remainder rule",
+              "prompt": "True or false? A remainder can be larger than the divisor.",
+              "answer": "False",
+              "fix": "The remainder is always less than the divisor.",
+              "tapToHear": "True or false? A remainder can be larger than the divisor.",
+              "topic": "dividing-review-and-missed"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Science",
+              "skill": "five vertebrate groups",
+              "prompt": "Name the five groups of vertebrates.",
+              "answer": "mammals, birds, fish, amphibians, reptiles",
+              "tapToHear": "Name the five groups of vertebrates.",
+              "topic": "animal-classification"
+            }
+          ],
+          "itemCount": 10
+        },
+        "problemSolving": {
+          "label": "Problem solving",
+          "goal": "modest daily goal (set at launch)",
+          "stepRules": {
+            "layout": "Full worked layout stays on screen and fills in as the student goes; current step highlighted.",
+            "wrongStepBlocks": true,
+            "firstMiss": "hint + retry (same step)",
+            "secondMiss": "show that step's correct value with a one-line reason; student types it in before continuing",
+            "afterHelpedStep": "fresh look-alike problem afterward; skill returns in 1-2 days",
+            "correctedValueCarriesForward": true,
+            "basicFactSlip": "a basic-fact slip inside a procedure goes to the Facts drill, not against the procedure skill",
+            "freshNumbers": "every appearance, including retries and review",
+            "ramp": "easy -> medium -> tricky (IXL-inspired), no score point drops"
+          },
+          "items": [
+            {
+              "subject": "Mathematics",
+              "skill": "zero in the quotient",
+              "level": "medium",
+              "prompt": "Divide 48.24 ÷ 8.",
+              "steps": [
+                {
+                  "step": "Estimate",
+                  "answer": "about 6",
+                  "hint": "48 ÷ 8 = 6.",
+                  "reasonIfShown": "Estimate first."
+                },
+                {
+                  "step": "Whole part",
+                  "answer": "6",
+                  "hint": "48 ÷ 8 = 6.",
+                  "reasonIfShown": "Divide."
+                },
+                {
+                  "step": "Tenths",
+                  "answer": "0",
+                  "hint": "8 doesn't go into 2 tenths → write 0.",
+                  "reasonIfShown": "Zero holds the place."
+                },
+                {
+                  "step": "Hundredths; decimal straight up",
+                  "answer": "6.03",
+                  "hint": "24 ÷ 8 = 3.",
+                  "reasonIfShown": "Decimal straight up."
+                }
+              ],
+              "answer": "6.03",
+              "mode": "step_by_step",
+              "topic": "dividing-decimals-by-whole-numbers"
+            },
+            {
+              "format": "tap_choice",
+              "subject": "Science",
+              "skill": "endothermic adaptations",
+              "prompt": "How does a polar bear stay warm?",
+              "answer": "It has thick fur and a layer of fat that keep in its body heat.",
+              "rubric": [
+                "answer",
+                "reason"
+              ],
+              "tapToHear": "How does a polar bear stay warm?",
+              "topic": "mammals",
+              "originalFormat": "explain_why",
+              "choices": [
+                "It has thin fur so the sun can warm its skin directly.",
+                "It has thick fur and a layer of fat that keep in its body heat.",
+                "It stays warm by swimming in warm ocean currents."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "format": "tap_choice",
+              "subject": "History & Geography",
+              "skill": "weak Congress",
+              "prompt": "Why was the Continental Congress weak?",
+              "answer": "It had little power: it could not collect taxes or keep an army.",
+              "rubric": [
+                "answer",
+                "unit detail"
+              ],
+              "tapToHear": "Why was the Continental Congress weak?",
+              "topic": "victory-declared",
+              "originalFormat": "explain_why",
+              "choices": [
+                "It had too much power over the states, so the states refused to join.",
+                "It could collect taxes but chose not to pay for an army.",
+                "It had little power: it could not collect taxes or keep an army."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "unit price and better buy",
+              "level": "medium",
+              "prompt": "A 10 oz bag of nuts costs $4.50. A 16 oz bag costs $6.40. Which is the better buy?",
+              "steps": [
+                {
+                  "step": "Unit price of 10 oz bag",
+                  "answer": "$0.45",
+                  "hint": "4.50 ÷ 10.",
+                  "reasonIfShown": "÷10 moves the decimal one place left."
+                },
+                {
+                  "step": "Unit price of 16 oz bag",
+                  "answer": "$0.40",
+                  "hint": "6.40 ÷ 16.",
+                  "reasonIfShown": "Cost ÷ ounces."
+                },
+                {
+                  "step": "Compare",
+                  "answer": "16 oz bag",
+                  "hint": "$0.40 < $0.45.",
+                  "reasonIfShown": "Lower unit price = better buy."
+                }
+              ],
+              "answer": "the 16 oz bag ($0.40 per oz)",
+              "mode": "step_by_step",
+              "topic": "dividing-with-money"
+            },
+            {
+              "format": "tap_choice",
+              "subject": "History & Geography",
+              "skill": "Franklin and prayer",
+              "prompt": "What did Benjamin Franklin urge at the convention?",
+              "answer": "He urged the delegates to pray, and progress began after they prayed.",
+              "rubric": [
+                "answer",
+                "unit detail"
+              ],
+              "tapToHear": "What did Benjamin Franklin urge at the convention?",
+              "topic": "a-new-nation",
+              "originalFormat": "explain_why",
+              "choices": [
+                "He urged the delegates to pray, and progress began after they prayed.",
+                "He urged the delegates to vote right away without any debate.",
+                "He urged the delegates to go home until tempers cooled."
+              ],
+              "correctIndex": 0
+            },
+            {
+              "format": "tap_choice",
+              "subject": "Science",
+              "skill": "essay drill: answer, reason, unit detail",
+              "prompt": "How does a box turtle's shell protect it as it grows?",
+              "rubric": [
+                "answer: the shell hardens and protects",
+                "reason: soft shell at hatching",
+                "unit detail: hardens within a year; can retract its head"
+              ],
+              "source": "Silas essay practice style from missed-skills.md",
+              "tapToHear": "How does a box turtle's shell protect it as it grows?",
+              "topic": "reptiles-and-birds",
+              "originalFormat": "answer_the_question",
+              "answer": "A box turtle hatches with a soft shell, and the shell hardens within a year so it can protect the turtle, which can also pull its head inside.",
+              "choices": [
+                "A box turtle hatches with a hard shell that slowly softens as it grows, so older turtles hide under rocks.",
+                "A box turtle hatches with a soft shell, and the shell hardens within a year so it can protect the turtle, which can also pull its head inside.",
+                "A box turtle has no shell when it hatches and grows one only after it becomes an adult."
+              ],
+              "correctIndex": 1
+            }
+          ],
+          "itemCount": 6
+        }
+      },
+      "catechismAndScripture": {
+        "label": "Bible & Catechism",
+        "note": "separate section"
+      },
+      "sessionRules": {
+        "timer": false,
+        "softCapMinutes": 20,
+        "overtimeMinutes": 10,
+        "hardStopMinutes": 30,
+        "unfinishedCarryOver": "unfinished items go first next day"
+      },
+      "note": "Jan 11–15 Learn overlay not built in this pass (full Learn overlay scope is Jan 4–8); Daily Review continues spaced review."
+    },
+    {
+      "date": "2027-01-12",
+      "weekday": "Tuesday",
+      "todaysLessons": {
+        "label": "Today's Lessons",
+        "organizedBy": "today's Monarch lessons/subjects",
+        "groups": []
+      },
+      "dailyReview": {
+        "label": "Daily Review",
+        "mixed": true,
+        "topicsIncluded": [
+          "animal-classification",
+          "dividing-by-powers-of-ten",
+          "vertebrates",
+          "dividing-decimals-by-whole-numbers",
+          "mammals",
+          "victory-declared",
+          "dividing-with-money",
+          "a-new-nation",
+          "reptiles-and-birds",
+          "democracy",
+          "main-idea-and-supporting-details",
+          "dividing-review-and-missed"
+        ],
+        "facts": {
+          "label": "Facts",
+          "goal": "modest daily goal (set at launch)",
+          "items": [
+            {
+              "format": "recall_before_choices",
+              "subject": "Mathematics",
+              "skill": "unit price",
+              "prompt": "How do you find the unit price?",
+              "answer": "divide the cost by the quantity",
+              "tapToHear": "How do you find the unit price?",
+              "topic": "dividing-with-money"
+            },
+            {
+              "format": "sorting",
+              "subject": "History & Geography",
+              "skill": "Articles weaknesses",
+              "prompt": "Which of these were weaknesses of the Articles of Confederation?",
+              "items": [
+                "no executive",
+                "Congress couldn't tax",
+                "a strong president",
+                "army had no commander-in-chief",
+                "couldn't enforce laws"
+              ],
+              "answer": [
+                "no executive",
+                "Congress couldn't tax",
+                "army had no commander-in-chief",
+                "couldn't enforce laws"
+              ],
+              "tapToHear": "Which of these were weaknesses of the Articles of Confederation?",
+              "topic": "a-new-nation"
+            },
+            {
+              "format": "ordering",
+              "subject": "Science",
+              "skill": "reptile life cycle",
+              "prompt": "Put the reptile life cycle in order.",
+              "items": [
+                "juvenile",
+                "egg",
+                "adult",
+                "hatchling"
+              ],
+              "answer": [
+                "egg",
+                "hatchling",
+                "juvenile",
+                "adult"
+              ],
+              "tapToHear": "Put the reptile life cycle in order.",
+              "topic": "reptiles-and-birds"
+            },
+            {
+              "format": "sorting",
+              "subject": "History & Geography",
+              "skill": "Bill of Rights freedoms",
+              "prompt": "Which of these are freedoms in the Bill of Rights?",
+              "items": [
+                "religion",
+                "speech",
+                "owning land",
+                "press",
+                "peaceful assembly"
+              ],
+              "answer": [
+                "religion",
+                "speech",
+                "press",
+                "peaceful assembly"
+              ],
+              "tapToHear": "Which of these are freedoms in the Bill of Rights?",
+              "topic": "democracy"
+            },
+            {
+              "format": "sorting",
+              "subject": "Language Arts",
+              "skill": "fact or opinion",
+              "prompt": "Sort each statement into Fact or Opinion.",
+              "groups": {
+                "Fact": [
+                  "Water freezes at 32°F.",
+                  "A geologist studies the earth's crust."
+                ],
+                "Opinion": [
+                  "Snow is beautiful.",
+                  "Winter is the best season."
+                ]
+              },
+              "tapToHear": "Sort each statement into Fact or Opinion.",
+              "topic": "main-idea-and-supporting-details"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Mathematics",
+              "skill": "remainder rule",
+              "prompt": "True or false? A remainder can be larger than the divisor.",
+              "answer": "False",
+              "fix": "The remainder is always less than the divisor.",
+              "tapToHear": "True or false? A remainder can be larger than the divisor.",
+              "topic": "dividing-review-and-missed"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Science",
+              "skill": "five vertebrate groups",
+              "prompt": "Name the five groups of vertebrates.",
+              "answer": "mammals, birds, fish, amphibians, reptiles",
+              "tapToHear": "Name the five groups of vertebrates.",
+              "topic": "animal-classification"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Mathematics",
+              "skill": "inverse operations",
+              "prompt": "Dividing by powers of ten is the inverse of what operation?",
+              "answer": "multiplying by powers of ten",
+              "tapToHear": "Dividing by powers of ten is the inverse of what operation?",
+              "topic": "dividing-by-powers-of-ten"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Science",
+              "skill": "vertebrate definition",
+              "prompt": "What is a vertebrate?",
+              "answer": "an animal with a backbone",
+              "tapToHear": "What is a vertebrate?",
+              "topic": "vertebrates"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Mathematics",
+              "skill": "trailing zeros",
+              "prompt": "True or false? 0.4 and 0.40 have different values.",
+              "answer": "False",
+              "fix": "Trailing zeros don't change a decimal's value: 0.4 = 0.40.",
+              "tapToHear": "True or false? 0.4 and 0.40 have different values.",
+              "topic": "dividing-decimals-by-whole-numbers"
+            }
+          ],
+          "itemCount": 10
+        },
+        "problemSolving": {
+          "label": "Problem solving",
+          "goal": "modest daily goal (set at launch)",
+          "stepRules": {
+            "layout": "Full worked layout stays on screen and fills in as the student goes; current step highlighted.",
+            "wrongStepBlocks": true,
+            "firstMiss": "hint + retry (same step)",
+            "secondMiss": "show that step's correct value with a one-line reason; student types it in before continuing",
+            "afterHelpedStep": "fresh look-alike problem afterward; skill returns in 1-2 days",
+            "correctedValueCarriesForward": true,
+            "basicFactSlip": "a basic-fact slip inside a procedure goes to the Facts drill, not against the procedure skill",
+            "freshNumbers": "every appearance, including retries and review",
+            "ramp": "easy -> medium -> tricky (IXL-inspired), no score point drops"
+          },
+          "items": [
+            {
+              "subject": "Mathematics",
+              "skill": "unit price and better buy",
+              "level": "medium",
+              "prompt": "A 10 oz bag of nuts costs $4.50. A 16 oz bag costs $6.40. Which is the better buy?",
+              "steps": [
+                {
+                  "step": "Unit price of 10 oz bag",
+                  "answer": "$0.45",
+                  "hint": "4.50 ÷ 10.",
+                  "reasonIfShown": "÷10 moves the decimal one place left."
+                },
+                {
+                  "step": "Unit price of 16 oz bag",
+                  "answer": "$0.40",
+                  "hint": "6.40 ÷ 16.",
+                  "reasonIfShown": "Cost ÷ ounces."
+                },
+                {
+                  "step": "Compare",
+                  "answer": "16 oz bag",
+                  "hint": "$0.40 < $0.45.",
+                  "reasonIfShown": "Lower unit price = better buy."
+                }
+              ],
+              "answer": "the 16 oz bag ($0.40 per oz)",
+              "mode": "step_by_step",
+              "topic": "dividing-with-money"
+            },
+            {
+              "format": "tap_choice",
+              "subject": "History & Geography",
+              "skill": "Franklin and prayer",
+              "prompt": "What did Benjamin Franklin urge at the convention?",
+              "answer": "He urged the delegates to pray, and progress began after they prayed.",
+              "rubric": [
+                "answer",
+                "unit detail"
+              ],
+              "tapToHear": "What did Benjamin Franklin urge at the convention?",
+              "topic": "a-new-nation",
+              "originalFormat": "explain_why",
+              "choices": [
+                "He urged the delegates to vote right away without any debate.",
+                "He urged the delegates to go home until tempers cooled.",
+                "He urged the delegates to pray, and progress began after they prayed."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "format": "tap_choice",
+              "subject": "Science",
+              "skill": "essay drill: answer, reason, unit detail",
+              "prompt": "How does a box turtle's shell protect it as it grows?",
+              "rubric": [
+                "answer: the shell hardens and protects",
+                "reason: soft shell at hatching",
+                "unit detail: hardens within a year; can retract its head"
+              ],
+              "source": "Silas essay practice style from missed-skills.md",
+              "tapToHear": "How does a box turtle's shell protect it as it grows?",
+              "topic": "reptiles-and-birds",
+              "originalFormat": "answer_the_question",
+              "answer": "A box turtle hatches with a soft shell, and the shell hardens within a year so it can protect the turtle, which can also pull its head inside.",
+              "choices": [
+                "A box turtle hatches with a soft shell, and the shell hardens within a year so it can protect the turtle, which can also pull its head inside.",
+                "A box turtle hatches with a hard shell that slowly softens as it grows, so older turtles hide under rocks.",
+                "A box turtle has no shell when it hatches and grows one only after it becomes an adult."
+              ],
+              "correctIndex": 0
+            },
+            {
+              "format": "tap_choice",
+              "subject": "History & Geography",
+              "skill": "freedom and responsibility",
+              "prompt": "What is the relationship between freedom and responsibility?",
+              "answer": "For every freedom you enjoy, you have a responsibility to keep that freedom.",
+              "rubric": [
+                "answer",
+                "reason"
+              ],
+              "tapToHear": "What is the relationship between freedom and responsibility?",
+              "topic": "democracy",
+              "originalFormat": "explain_why",
+              "choices": [
+                "Freedom means you have no responsibilities to anyone else.",
+                "For every freedom you enjoy, you have a responsibility to keep that freedom.",
+                "Responsibilities belong only to leaders, not to people who enjoy freedoms."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "format": "tap_choice",
+              "subject": "Language Arts",
+              "skill": "find the main idea",
+              "prompt": "Read: \"City parks help everyone. They give families a place to play. They give birds and squirrels a home. They also clean the air.\" What is the main idea?",
+              "answer": "City parks help everyone.",
+              "rubric": [
+                "main idea",
+                "supporting details named"
+              ],
+              "tapToHear": "Read: \"City parks help everyone. They give families a place to play. They give birds and squirrels a home. They also clean the air.\" What is the main idea?",
+              "topic": "main-idea-and-supporting-details",
+              "originalFormat": "answer_the_question",
+              "choices": [
+                "They give birds and squirrels a home.",
+                "They also clean the air.",
+                "City parks help everyone."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "long division with remainder, check",
+              "level": "medium",
+              "prompt": "Divide 95 ÷ 14 and check.",
+              "steps": [
+                {
+                  "step": "Divide",
+                  "answer": "6 R11",
+                  "hint": "14 × 6 = 84; 95 − 84 = 11.",
+                  "reasonIfShown": "Remainder must be less than 14."
+                },
+                {
+                  "step": "Check",
+                  "answer": "6 × 14 + 11 = 95",
+                  "hint": "Multiply and add the remainder.",
+                  "reasonIfShown": "Checks out."
+                }
+              ],
+              "answer": "6 R11",
+              "mode": "step_by_step",
+              "topic": "dividing-review-and-missed"
+            }
+          ],
+          "itemCount": 6
+        }
+      },
+      "catechismAndScripture": {
+        "label": "Bible & Catechism",
+        "note": "separate section"
+      },
+      "sessionRules": {
+        "timer": false,
+        "softCapMinutes": 20,
+        "overtimeMinutes": 10,
+        "hardStopMinutes": 30,
+        "unfinishedCarryOver": "unfinished items go first next day"
+      },
+      "note": "Jan 11–15 Learn overlay not built in this pass (full Learn overlay scope is Jan 4–8); Daily Review continues spaced review."
+    },
+    {
+      "date": "2027-01-13",
+      "weekday": "Wednesday",
+      "todaysLessons": {
+        "label": "Today's Lessons",
+        "organizedBy": "today's Monarch lessons/subjects",
+        "groups": []
+      },
+      "dailyReview": {
+        "label": "Daily Review",
+        "mixed": true,
+        "topicsIncluded": [
+          "animal-classification",
+          "dividing-by-powers-of-ten",
+          "vertebrates",
+          "dividing-decimals-by-whole-numbers",
+          "mammals",
+          "victory-declared",
+          "dividing-with-money",
+          "a-new-nation",
+          "reptiles-and-birds",
+          "democracy",
+          "main-idea-and-supporting-details",
+          "dividing-review-and-missed"
+        ],
+        "facts": {
+          "label": "Facts",
+          "goal": "modest daily goal (set at launch)",
+          "items": [
+            {
+              "format": "sorting",
+              "subject": "History & Geography",
+              "skill": "Bill of Rights freedoms",
+              "prompt": "Which of these are freedoms in the Bill of Rights?",
+              "items": [
+                "religion",
+                "speech",
+                "owning land",
+                "press",
+                "peaceful assembly"
+              ],
+              "answer": [
+                "religion",
+                "speech",
+                "press",
+                "peaceful assembly"
+              ],
+              "tapToHear": "Which of these are freedoms in the Bill of Rights?",
+              "topic": "democracy"
+            },
+            {
+              "format": "sorting",
+              "subject": "Language Arts",
+              "skill": "fact or opinion",
+              "prompt": "Sort each statement into Fact or Opinion.",
+              "groups": {
+                "Fact": [
+                  "Water freezes at 32°F.",
+                  "A geologist studies the earth's crust."
+                ],
+                "Opinion": [
+                  "Snow is beautiful.",
+                  "Winter is the best season."
+                ]
+              },
+              "tapToHear": "Sort each statement into Fact or Opinion.",
+              "topic": "main-idea-and-supporting-details"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Mathematics",
+              "skill": "remainder rule",
+              "prompt": "True or false? A remainder can be larger than the divisor.",
+              "answer": "False",
+              "fix": "The remainder is always less than the divisor.",
+              "tapToHear": "True or false? A remainder can be larger than the divisor.",
+              "topic": "dividing-review-and-missed"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Science",
+              "skill": "five vertebrate groups",
+              "prompt": "Name the five groups of vertebrates.",
+              "answer": "mammals, birds, fish, amphibians, reptiles",
+              "tapToHear": "Name the five groups of vertebrates.",
+              "topic": "animal-classification"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Mathematics",
+              "skill": "inverse operations",
+              "prompt": "Dividing by powers of ten is the inverse of what operation?",
+              "answer": "multiplying by powers of ten",
+              "tapToHear": "Dividing by powers of ten is the inverse of what operation?",
+              "topic": "dividing-by-powers-of-ten"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Science",
+              "skill": "vertebrate definition",
+              "prompt": "What is a vertebrate?",
+              "answer": "an animal with a backbone",
+              "tapToHear": "What is a vertebrate?",
+              "topic": "vertebrates"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Mathematics",
+              "skill": "trailing zeros",
+              "prompt": "True or false? 0.4 and 0.40 have different values.",
+              "answer": "False",
+              "fix": "Trailing zeros don't change a decimal's value: 0.4 = 0.40.",
+              "tapToHear": "True or false? 0.4 and 0.40 have different values.",
+              "topic": "dividing-decimals-by-whole-numbers"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Science",
+              "skill": "fastest land animal",
+              "prompt": "Which is the fastest land animal, and how fast can it run?",
+              "answer": "the cheetah, up to 70 mph",
+              "tapToHear": "Which is the fastest land animal, and how fast can it run?",
+              "topic": "mammals"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "History & Geography",
+              "skill": "Treaty of Paris terms",
+              "prompt": "What western border did the Treaty of Paris give the new nation?",
+              "answer": "the Mississippi River",
+              "tapToHear": "What western border did the Treaty of Paris give the new nation?",
+              "topic": "victory-declared"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Mathematics",
+              "skill": "money decimal",
+              "prompt": "True or false? When dividing money, the decimal point in the quotient can be left out.",
+              "answer": "False",
+              "fix": "Bring the decimal point straight up into the quotient and write 0 before the decimal if needed.",
+              "tapToHear": "True or false? When dividing money, the decimal point in the quotient can be left out.",
+              "topic": "dividing-with-money"
+            }
+          ],
+          "itemCount": 10
+        },
+        "problemSolving": {
+          "label": "Problem solving",
+          "goal": "modest daily goal (set at launch)",
+          "stepRules": {
+            "layout": "Full worked layout stays on screen and fills in as the student goes; current step highlighted.",
+            "wrongStepBlocks": true,
+            "firstMiss": "hint + retry (same step)",
+            "secondMiss": "show that step's correct value with a one-line reason; student types it in before continuing",
+            "afterHelpedStep": "fresh look-alike problem afterward; skill returns in 1-2 days",
+            "correctedValueCarriesForward": true,
+            "basicFactSlip": "a basic-fact slip inside a procedure goes to the Facts drill, not against the procedure skill",
+            "freshNumbers": "every appearance, including retries and review",
+            "ramp": "easy -> medium -> tricky (IXL-inspired), no score point drops"
+          },
+          "items": [
+            {
+              "format": "tap_choice",
+              "subject": "History & Geography",
+              "skill": "freedom and responsibility",
+              "prompt": "What is the relationship between freedom and responsibility?",
+              "answer": "For every freedom you enjoy, you have a responsibility to keep that freedom.",
+              "rubric": [
+                "answer",
+                "reason"
+              ],
+              "tapToHear": "What is the relationship between freedom and responsibility?",
+              "topic": "democracy",
+              "originalFormat": "explain_why",
+              "choices": [
+                "For every freedom you enjoy, you have a responsibility to keep that freedom.",
+                "Freedom means you have no responsibilities to anyone else.",
+                "Responsibilities belong only to leaders, not to people who enjoy freedoms."
+              ],
+              "correctIndex": 0
+            },
+            {
+              "format": "tap_choice",
+              "subject": "Language Arts",
+              "skill": "find the main idea",
+              "prompt": "Read: \"City parks help everyone. They give families a place to play. They give birds and squirrels a home. They also clean the air.\" What is the main idea?",
+              "answer": "City parks help everyone.",
+              "rubric": [
+                "main idea",
+                "supporting details named"
+              ],
+              "tapToHear": "Read: \"City parks help everyone. They give families a place to play. They give birds and squirrels a home. They also clean the air.\" What is the main idea?",
+              "topic": "main-idea-and-supporting-details",
+              "originalFormat": "answer_the_question",
+              "choices": [
+                "They give birds and squirrels a home.",
+                "City parks help everyone.",
+                "They also clean the air."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "long division with remainder, check",
+              "level": "medium",
+              "prompt": "Divide 95 ÷ 14 and check.",
+              "steps": [
+                {
+                  "step": "Divide",
+                  "answer": "6 R11",
+                  "hint": "14 × 6 = 84; 95 − 84 = 11.",
+                  "reasonIfShown": "Remainder must be less than 14."
+                },
+                {
+                  "step": "Check",
+                  "answer": "6 × 14 + 11 = 95",
+                  "hint": "Multiply and add the remainder.",
+                  "reasonIfShown": "Checks out."
+                }
+              ],
+              "answer": "6 R11",
+              "mode": "step_by_step",
+              "topic": "dividing-review-and-missed"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "leading zero after moving",
+              "level": "tricky",
+              "prompt": "Divide 8.9 ÷ 1,000.",
+              "steps": [
+                {
+                  "step": "Places to move",
+                  "answer": "3 left",
+                  "hint": "÷1,000 → 3 places.",
+                  "reasonIfShown": "Three zeros in 1,000."
+                },
+                {
+                  "step": "Move and write the leading 0",
+                  "answer": "0.0089",
+                  "hint": "8.9 → 0.89 → 0.089 → 0.0089.",
+                  "reasonIfShown": "No digit left of the decimal → write 0."
+                }
+              ],
+              "answer": "0.0089",
+              "mode": "step_by_step",
+              "topic": "dividing-by-powers-of-ten"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "leading zero in quotient",
+              "level": "tricky",
+              "prompt": "Divide 3.6 ÷ 4.",
+              "steps": [
+                {
+                  "step": "Estimate",
+                  "answer": "less than 1",
+                  "hint": "3.6 is less than 4.",
+                  "reasonIfShown": "The quotient is less than 1."
+                },
+                {
+                  "step": "Divide",
+                  "answer": "36 tenths ÷ 4 = 9 tenths",
+                  "hint": "Think of 3.6 as 36 tenths.",
+                  "reasonIfShown": "9 tenths = 0.9."
+                },
+                {
+                  "step": "Write the leading 0",
+                  "answer": "0.9",
+                  "hint": "No digit left of the decimal.",
+                  "reasonIfShown": "Write 0 before the decimal point."
+                }
+              ],
+              "answer": "0.9",
+              "mode": "step_by_step",
+              "topic": "dividing-decimals-by-whole-numbers"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "multi-step money problem",
+              "level": "tricky",
+              "prompt": "Five cousins buy tickets for $8.50 each and pay $12.50 for parking, split equally. How much does each cousin pay in all?",
+              "steps": [
+                {
+                  "step": "Parking per cousin",
+                  "answer": "$2.50",
+                  "hint": "12.50 ÷ 5.",
+                  "reasonIfShown": "Split the parking."
+                },
+                {
+                  "step": "Add the ticket",
+                  "answer": "$11.00",
+                  "hint": "8.50 + 2.50.",
+                  "reasonIfShown": "Each pays a ticket plus a share of parking."
+                },
+                {
+                  "step": "Check",
+                  "answer": "2.50 × 5 = 12.50",
+                  "hint": "Multiply back.",
+                  "reasonIfShown": "Answer makes sense."
+                }
+              ],
+              "answer": "$11.00",
+              "mode": "step_by_step",
+              "topic": "dividing-with-money"
+            }
+          ],
+          "itemCount": 6
+        }
+      },
+      "catechismAndScripture": {
+        "label": "Bible & Catechism",
+        "note": "separate section"
+      },
+      "sessionRules": {
+        "timer": false,
+        "softCapMinutes": 20,
+        "overtimeMinutes": 10,
+        "hardStopMinutes": 30,
+        "unfinishedCarryOver": "unfinished items go first next day"
+      },
+      "note": "Jan 11–15 Learn overlay not built in this pass (full Learn overlay scope is Jan 4–8); Daily Review continues spaced review."
+    },
+    {
+      "date": "2027-01-14",
+      "weekday": "Thursday",
+      "todaysLessons": {
+        "label": "Today's Lessons",
+        "organizedBy": "today's Monarch lessons/subjects",
+        "groups": []
+      },
+      "dailyReview": {
+        "label": "Daily Review",
+        "mixed": true,
+        "topicsIncluded": [
+          "animal-classification",
+          "dividing-by-powers-of-ten",
+          "vertebrates",
+          "dividing-decimals-by-whole-numbers",
+          "mammals",
+          "victory-declared",
+          "dividing-with-money",
+          "a-new-nation",
+          "reptiles-and-birds",
+          "democracy",
+          "main-idea-and-supporting-details",
+          "dividing-review-and-missed"
+        ],
+        "facts": {
+          "label": "Facts",
+          "goal": "modest daily goal (set at launch)",
+          "items": [
+            {
+              "format": "recall_before_choices",
+              "subject": "Science",
+              "skill": "five vertebrate groups",
+              "prompt": "Name the five groups of vertebrates.",
+              "answer": "mammals, birds, fish, amphibians, reptiles",
+              "tapToHear": "Name the five groups of vertebrates.",
+              "topic": "animal-classification"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Mathematics",
+              "skill": "inverse operations",
+              "prompt": "Dividing by powers of ten is the inverse of what operation?",
+              "answer": "multiplying by powers of ten",
+              "tapToHear": "Dividing by powers of ten is the inverse of what operation?",
+              "topic": "dividing-by-powers-of-ten"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Science",
+              "skill": "vertebrate definition",
+              "prompt": "What is a vertebrate?",
+              "answer": "an animal with a backbone",
+              "tapToHear": "What is a vertebrate?",
+              "topic": "vertebrates"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Mathematics",
+              "skill": "trailing zeros",
+              "prompt": "True or false? 0.4 and 0.40 have different values.",
+              "answer": "False",
+              "fix": "Trailing zeros don't change a decimal's value: 0.4 = 0.40.",
+              "tapToHear": "True or false? 0.4 and 0.40 have different values.",
+              "topic": "dividing-decimals-by-whole-numbers"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Science",
+              "skill": "fastest land animal",
+              "prompt": "Which is the fastest land animal, and how fast can it run?",
+              "answer": "the cheetah, up to 70 mph",
+              "tapToHear": "Which is the fastest land animal, and how fast can it run?",
+              "topic": "mammals"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "History & Geography",
+              "skill": "Treaty of Paris terms",
+              "prompt": "What western border did the Treaty of Paris give the new nation?",
+              "answer": "the Mississippi River",
+              "tapToHear": "What western border did the Treaty of Paris give the new nation?",
+              "topic": "victory-declared"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Mathematics",
+              "skill": "money decimal",
+              "prompt": "True or false? When dividing money, the decimal point in the quotient can be left out.",
+              "answer": "False",
+              "fix": "Bring the decimal point straight up into the quotient and write 0 before the decimal if needed.",
+              "tapToHear": "True or false? When dividing money, the decimal point in the quotient can be left out.",
+              "topic": "dividing-with-money"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "History & Geography",
+              "skill": "Federalists",
+              "prompt": "What did the Federalists want?",
+              "answer": "a stronger central (federal) government",
+              "tapToHear": "What did the Federalists want?",
+              "topic": "a-new-nation"
+            },
+            {
+              "format": "ordering",
+              "subject": "Science",
+              "skill": "robin life cycle",
+              "prompt": "Put the robin's life cycle in order.",
+              "items": [
+                "migrate south for winter",
+                "birth",
+                "pushed from nest",
+                "parents feed",
+                "stay near nest first summer"
+              ],
+              "answer": [
+                "birth",
+                "parents feed",
+                "pushed from nest",
+                "stay near nest first summer",
+                "migrate south for winter"
+              ],
+              "tapToHear": "Put the robin's life cycle in order.",
+              "topic": "reptiles-and-birds"
+            },
+            {
+              "format": "matching",
+              "subject": "History & Geography",
+              "skill": "American symbols",
+              "prompt": "Match each symbol to its fact.",
+              "pairs": [
+                [
+                  "Liberty Bell",
+                  "Philadelphia; cracked; not rung since 1846"
+                ],
+                [
+                  "Statue of Liberty",
+                  "New York; gift from France"
+                ],
+                [
+                  "flag",
+                  "\"Old Glory\" or \"Stars and Stripes\""
+                ]
+              ],
+              "tapToHear": "Match each symbol to its fact.",
+              "topic": "democracy"
+            }
+          ],
+          "itemCount": 10
+        },
+        "problemSolving": {
+          "label": "Problem solving",
+          "goal": "modest daily goal (set at launch)",
+          "stepRules": {
+            "layout": "Full worked layout stays on screen and fills in as the student goes; current step highlighted.",
+            "wrongStepBlocks": true,
+            "firstMiss": "hint + retry (same step)",
+            "secondMiss": "show that step's correct value with a one-line reason; student types it in before continuing",
+            "afterHelpedStep": "fresh look-alike problem afterward; skill returns in 1-2 days",
+            "correctedValueCarriesForward": true,
+            "basicFactSlip": "a basic-fact slip inside a procedure goes to the Facts drill, not against the procedure skill",
+            "freshNumbers": "every appearance, including retries and review",
+            "ramp": "easy -> medium -> tricky (IXL-inspired), no score point drops"
+          },
+          "items": [
+            {
+              "subject": "Mathematics",
+              "skill": "leading zero after moving",
+              "level": "tricky",
+              "prompt": "Divide 8.9 ÷ 1,000.",
+              "steps": [
+                {
+                  "step": "Places to move",
+                  "answer": "3 left",
+                  "hint": "÷1,000 → 3 places.",
+                  "reasonIfShown": "Three zeros in 1,000."
+                },
+                {
+                  "step": "Move and write the leading 0",
+                  "answer": "0.0089",
+                  "hint": "8.9 → 0.89 → 0.089 → 0.0089.",
+                  "reasonIfShown": "No digit left of the decimal → write 0."
+                }
+              ],
+              "answer": "0.0089",
+              "mode": "step_by_step",
+              "topic": "dividing-by-powers-of-ten"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "leading zero in quotient",
+              "level": "tricky",
+              "prompt": "Divide 3.6 ÷ 4.",
+              "steps": [
+                {
+                  "step": "Estimate",
+                  "answer": "less than 1",
+                  "hint": "3.6 is less than 4.",
+                  "reasonIfShown": "The quotient is less than 1."
+                },
+                {
+                  "step": "Divide",
+                  "answer": "36 tenths ÷ 4 = 9 tenths",
+                  "hint": "Think of 3.6 as 36 tenths.",
+                  "reasonIfShown": "9 tenths = 0.9."
+                },
+                {
+                  "step": "Write the leading 0",
+                  "answer": "0.9",
+                  "hint": "No digit left of the decimal.",
+                  "reasonIfShown": "Write 0 before the decimal point."
+                }
+              ],
+              "answer": "0.9",
+              "mode": "step_by_step",
+              "topic": "dividing-decimals-by-whole-numbers"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "multi-step money problem",
+              "level": "tricky",
+              "prompt": "Five cousins buy tickets for $8.50 each and pay $12.50 for parking, split equally. How much does each cousin pay in all?",
+              "steps": [
+                {
+                  "step": "Parking per cousin",
+                  "answer": "$2.50",
+                  "hint": "12.50 ÷ 5.",
+                  "reasonIfShown": "Split the parking."
+                },
+                {
+                  "step": "Add the ticket",
+                  "answer": "$11.00",
+                  "hint": "8.50 + 2.50.",
+                  "reasonIfShown": "Each pays a ticket plus a share of parking."
+                },
+                {
+                  "step": "Check",
+                  "answer": "2.50 × 5 = 12.50",
+                  "hint": "Multiply back.",
+                  "reasonIfShown": "Answer makes sense."
+                }
+              ],
+              "answer": "$11.00",
+              "mode": "step_by_step",
+              "topic": "dividing-with-money"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "zero in the quotient (decimal)",
+              "level": "tricky",
+              "prompt": "Divide 30.06 ÷ 6.",
+              "steps": [
+                {
+                  "step": "Whole part",
+                  "answer": "5",
+                  "hint": "30 ÷ 6 = 5.",
+                  "reasonIfShown": "Divide."
+                },
+                {
+                  "step": "Tenths",
+                  "answer": "0",
+                  "hint": "6 doesn't go into 0 tenths.",
+                  "reasonIfShown": "Write 0 in the quotient."
+                },
+                {
+                  "step": "Hundredths; decimal straight up",
+                  "answer": "5.01",
+                  "hint": "6 ÷ 6 = 1.",
+                  "reasonIfShown": "Bring the decimal straight up."
+                }
+              ],
+              "answer": "5.01",
+              "mode": "step_by_step",
+              "topic": "dividing-review-and-missed"
+            },
+            {
+              "format": "tap_choice",
+              "subject": "Science",
+              "skill": "essay drill (missed Dec 16)",
+              "prompt": "Why do flowers have different shapes and colors, and how does that help plants and pollinators?",
+              "rubric": [
+                "answer: to attract different pollinators",
+                "reason: pollination makes seeds",
+                "unit detail: pollinators get nectar/pollen for food"
+              ],
+              "source": "missed skill Dec 16: Plants: Life Cycles essay",
+              "tapToHear": "Why do flowers have different shapes and colors, and how does that help plants and pollinators?",
+              "topic": "dividing-review-and-missed",
+              "originalFormat": "answer_the_question",
+              "answer": "Different shapes and colors attract different pollinators, which carry pollen so plants can make seeds, and the pollinators get nectar and pollen for food.",
+              "choices": [
+                "Different shapes and colors scare away pollinators so the flowers are not eaten, and the pollinators find food in the leaves instead.",
+                "Flowers have different shapes and colors only to look pretty, and pollinators visit flowers to rest, not to find food.",
+                "Different shapes and colors attract different pollinators, which carry pollen so plants can make seeds, and the pollinators get nectar and pollen for food."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "format": "tap_choice",
+              "subject": "Science",
+              "skill": "why classify",
+              "prompt": "How do scientists classify animals?",
+              "answer": "Scientists classify animals by how they are made up, starting with whether they have a backbone.",
+              "rubric": [
+                "answer",
+                "unit detail"
+              ],
+              "tapToHear": "How do scientists classify animals?",
+              "topic": "animal-classification",
+              "originalFormat": "explain_why",
+              "choices": [
+                "Scientists classify animals by how they are made up, starting with whether they have a backbone.",
+                "Scientists classify animals by where they live, starting with land or water.",
+                "Scientists classify animals by their size, starting with the largest."
+              ],
+              "correctIndex": 0
+            }
+          ],
+          "itemCount": 6
+        }
+      },
+      "catechismAndScripture": {
+        "label": "Bible & Catechism",
+        "note": "separate section"
+      },
+      "sessionRules": {
+        "timer": false,
+        "softCapMinutes": 20,
+        "overtimeMinutes": 10,
+        "hardStopMinutes": 30,
+        "unfinishedCarryOver": "unfinished items go first next day"
+      },
+      "note": "Jan 11–15 Learn overlay not built in this pass (full Learn overlay scope is Jan 4–8); Daily Review continues spaced review."
+    },
+    {
+      "date": "2027-01-15",
+      "weekday": "Friday",
+      "todaysLessons": {
+        "label": "Today's Lessons",
+        "organizedBy": "today's Monarch lessons/subjects",
+        "groups": []
+      },
+      "dailyReview": {
+        "label": "Daily Review",
+        "mixed": true,
+        "topicsIncluded": [
+          "animal-classification",
+          "dividing-by-powers-of-ten",
+          "vertebrates",
+          "dividing-decimals-by-whole-numbers",
+          "mammals",
+          "victory-declared",
+          "dividing-with-money",
+          "a-new-nation",
+          "reptiles-and-birds",
+          "democracy",
+          "main-idea-and-supporting-details",
+          "dividing-review-and-missed"
+        ],
+        "facts": {
+          "label": "Facts",
+          "goal": "modest daily goal (set at launch)",
+          "items": [
+            {
+              "format": "true_false_fix_it",
+              "subject": "Mathematics",
+              "skill": "trailing zeros",
+              "prompt": "True or false? 0.4 and 0.40 have different values.",
+              "answer": "False",
+              "fix": "Trailing zeros don't change a decimal's value: 0.4 = 0.40.",
+              "tapToHear": "True or false? 0.4 and 0.40 have different values.",
+              "topic": "dividing-decimals-by-whole-numbers"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Science",
+              "skill": "fastest land animal",
+              "prompt": "Which is the fastest land animal, and how fast can it run?",
+              "answer": "the cheetah, up to 70 mph",
+              "tapToHear": "Which is the fastest land animal, and how fast can it run?",
+              "topic": "mammals"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "History & Geography",
+              "skill": "Treaty of Paris terms",
+              "prompt": "What western border did the Treaty of Paris give the new nation?",
+              "answer": "the Mississippi River",
+              "tapToHear": "What western border did the Treaty of Paris give the new nation?",
+              "topic": "victory-declared"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Mathematics",
+              "skill": "money decimal",
+              "prompt": "True or false? When dividing money, the decimal point in the quotient can be left out.",
+              "answer": "False",
+              "fix": "Bring the decimal point straight up into the quotient and write 0 before the decimal if needed.",
+              "tapToHear": "True or false? When dividing money, the decimal point in the quotient can be left out.",
+              "topic": "dividing-with-money"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "History & Geography",
+              "skill": "Federalists",
+              "prompt": "What did the Federalists want?",
+              "answer": "a stronger central (federal) government",
+              "tapToHear": "What did the Federalists want?",
+              "topic": "a-new-nation"
+            },
+            {
+              "format": "ordering",
+              "subject": "Science",
+              "skill": "robin life cycle",
+              "prompt": "Put the robin's life cycle in order.",
+              "items": [
+                "migrate south for winter",
+                "birth",
+                "pushed from nest",
+                "parents feed",
+                "stay near nest first summer"
+              ],
+              "answer": [
+                "birth",
+                "parents feed",
+                "pushed from nest",
+                "stay near nest first summer",
+                "migrate south for winter"
+              ],
+              "tapToHear": "Put the robin's life cycle in order.",
+              "topic": "reptiles-and-birds"
+            },
+            {
+              "format": "matching",
+              "subject": "History & Geography",
+              "skill": "American symbols",
+              "prompt": "Match each symbol to its fact.",
+              "pairs": [
+                [
+                  "Liberty Bell",
+                  "Philadelphia; cracked; not rung since 1846"
+                ],
+                [
+                  "Statue of Liberty",
+                  "New York; gift from France"
+                ],
+                [
+                  "flag",
+                  "\"Old Glory\" or \"Stars and Stripes\""
+                ]
+              ],
+              "tapToHear": "Match each symbol to its fact.",
+              "topic": "democracy"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Language Arts",
+              "skill": "topic sentence locations",
+              "prompt": "Where can a topic sentence be found in a paragraph?",
+              "answer": "at the beginning (introductory), within the paragraph, or at the end (summary)",
+              "tapToHear": "Where can a topic sentence be found in a paragraph?",
+              "topic": "main-idea-and-supporting-details"
+            },
+            {
+              "format": "labeling",
+              "subject": "Science",
+              "skill": "flower parts (missed Dec 16)",
+              "prompt": "Label the flower parts on the diagram (parts shuffled): sepal, petal, stamen (filament, anther), pistil (stigma, style, ovary).",
+              "source": "missed skill Dec 16: Plants: Life Cycles",
+              "tapToHear": "Label the flower parts on the diagram (parts shuffled): sepal, petal, stamen (filament, anther), pistil (stigma, style, ovary).",
+              "topic": "dividing-review-and-missed"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Science",
+              "skill": "cold vs warm blooded",
+              "prompt": "True or false? Cold-blooded animals make their own body temperature.",
+              "answer": "False",
+              "fix": "Cold-blooded animals depend on the environment (sun or shade); warm-blooded animals make their own body temperature.",
+              "tapToHear": "True or false? Cold-blooded animals make their own body temperature.",
+              "topic": "animal-classification"
+            }
+          ],
+          "itemCount": 10
+        },
+        "problemSolving": {
+          "label": "Problem solving",
+          "goal": "modest daily goal (set at launch)",
+          "stepRules": {
+            "layout": "Full worked layout stays on screen and fills in as the student goes; current step highlighted.",
+            "wrongStepBlocks": true,
+            "firstMiss": "hint + retry (same step)",
+            "secondMiss": "show that step's correct value with a one-line reason; student types it in before continuing",
+            "afterHelpedStep": "fresh look-alike problem afterward; skill returns in 1-2 days",
+            "correctedValueCarriesForward": true,
+            "basicFactSlip": "a basic-fact slip inside a procedure goes to the Facts drill, not against the procedure skill",
+            "freshNumbers": "every appearance, including retries and review",
+            "ramp": "easy -> medium -> tricky (IXL-inspired), no score point drops"
+          },
+          "items": [
+            {
+              "subject": "Mathematics",
+              "skill": "zero in the quotient (decimal)",
+              "level": "tricky",
+              "prompt": "Divide 30.06 ÷ 6.",
+              "steps": [
+                {
+                  "step": "Whole part",
+                  "answer": "5",
+                  "hint": "30 ÷ 6 = 5.",
+                  "reasonIfShown": "Divide."
+                },
+                {
+                  "step": "Tenths",
+                  "answer": "0",
+                  "hint": "6 doesn't go into 0 tenths.",
+                  "reasonIfShown": "Write 0 in the quotient."
+                },
+                {
+                  "step": "Hundredths; decimal straight up",
+                  "answer": "5.01",
+                  "hint": "6 ÷ 6 = 1.",
+                  "reasonIfShown": "Bring the decimal straight up."
+                }
+              ],
+              "answer": "5.01",
+              "mode": "step_by_step",
+              "topic": "dividing-review-and-missed"
+            },
+            {
+              "format": "tap_choice",
+              "subject": "Science",
+              "skill": "essay drill (missed Dec 16)",
+              "prompt": "Why do flowers have different shapes and colors, and how does that help plants and pollinators?",
+              "rubric": [
+                "answer: to attract different pollinators",
+                "reason: pollination makes seeds",
+                "unit detail: pollinators get nectar/pollen for food"
+              ],
+              "source": "missed skill Dec 16: Plants: Life Cycles essay",
+              "tapToHear": "Why do flowers have different shapes and colors, and how does that help plants and pollinators?",
+              "topic": "dividing-review-and-missed",
+              "originalFormat": "answer_the_question",
+              "answer": "Different shapes and colors attract different pollinators, which carry pollen so plants can make seeds, and the pollinators get nectar and pollen for food.",
+              "choices": [
+                "Different shapes and colors scare away pollinators so the flowers are not eaten, and the pollinators find food in the leaves instead.",
+                "Different shapes and colors attract different pollinators, which carry pollen so plants can make seeds, and the pollinators get nectar and pollen for food.",
+                "Flowers have different shapes and colors only to look pretty, and pollinators visit flowers to rest, not to find food."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "format": "tap_choice",
+              "subject": "Science",
+              "skill": "why classify",
+              "prompt": "How do scientists classify animals?",
+              "answer": "Scientists classify animals by how they are made up, starting with whether they have a backbone.",
+              "rubric": [
+                "answer",
+                "unit detail"
+              ],
+              "tapToHear": "How do scientists classify animals?",
+              "topic": "animal-classification",
+              "originalFormat": "explain_why",
+              "choices": [
+                "Scientists classify animals by where they live, starting with land or water.",
+                "Scientists classify animals by their size, starting with the largest.",
+                "Scientists classify animals by how they are made up, starting with whether they have a backbone."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "divide whole number ending in zero",
+              "level": "easy",
+              "prompt": "Divide 7,200 ÷ 10.",
+              "steps": [
+                {
+                  "step": "Count zeros to remove",
+                  "answer": "1",
+                  "hint": "÷10 → one zero.",
+                  "reasonIfShown": "Remove zeros from the end."
+                },
+                {
+                  "step": "Remove the zero",
+                  "answer": "720",
+                  "hint": "7,200 → 720.",
+                  "reasonIfShown": "One zero removed."
+                }
+              ],
+              "answer": "720",
+              "mode": "step_by_step",
+              "topic": "dividing-by-powers-of-ten"
+            },
+            {
+              "format": "tap_choice",
+              "subject": "Science",
+              "skill": "growth stage learning",
+              "prompt": "What does a young vertebrate learn during the growth stage?",
+              "answer": "It learns to find food, protect itself, and function with its own species.",
+              "rubric": [
+                "answer",
+                "unit detail"
+              ],
+              "tapToHear": "What does a young vertebrate learn during the growth stage?",
+              "topic": "vertebrates",
+              "originalFormat": "explain_why",
+              "choices": [
+                "It learns to find food, protect itself, and function with its own species.",
+                "It learns to care for its own young and to build a nest.",
+                "It learns to slow down and rest as it reaches old age."
+              ],
+              "correctIndex": 0
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "decimal ÷ whole number",
+              "level": "easy",
+              "prompt": "Divide 25.5 ÷ 5.",
+              "steps": [
+                {
+                  "step": "Estimate",
+                  "answer": "about 5",
+                  "hint": "25 ÷ 5 = 5.",
+                  "reasonIfShown": "Estimate first."
+                },
+                {
+                  "step": "Divide the whole part",
+                  "answer": "5",
+                  "hint": "25 ÷ 5 = 5.",
+                  "reasonIfShown": "Same as whole-number division."
+                },
+                {
+                  "step": "Divide the tenths; decimal straight up",
+                  "answer": "5.1",
+                  "hint": "5 ÷ 5 = 1 tenth.",
+                  "reasonIfShown": "Bring the decimal point straight up."
+                }
+              ],
+              "answer": "5.1",
+              "mode": "step_by_step",
+              "topic": "dividing-decimals-by-whole-numbers"
+            }
+          ],
+          "itemCount": 6
+        }
+      },
+      "catechismAndScripture": {
+        "label": "Bible & Catechism",
+        "note": "separate section"
+      },
+      "sessionRules": {
+        "timer": false,
+        "softCapMinutes": 20,
+        "overtimeMinutes": 10,
+        "hardStopMinutes": 30,
+        "unfinishedCarryOver": "unfinished items go first next day"
+      },
+      "note": "Jan 11–15 Learn overlay not built in this pass (full Learn overlay scope is Jan 4–8); Daily Review continues spaced review."
+    }
+  ],
+  "parentOnly": {
+    "assessmentsByDay": {
+      "2027-01-04": [
+        "Mathematics 500 — Quiz: Two-Digit Divisors",
+        "Language Arts 5th Grade — Quiz 3: Language Confusion-Homonyms"
+      ],
+      "2027-01-05": [
+        "History and Geography 5th Grade — Quiz 2: Reaching Independence",
+        "Language Arts 5th Grade — Spelling Quiz 3: Antonyms"
+      ],
+      "2027-01-07": [
+        "Language Arts 5th Grade — Test: The Story of Our Language"
+      ],
+      "2027-01-08": [
+        "Mathematics 500 — Quiz : Decimal Division"
+      ],
+      "2027-01-11": [
+        "History and Geography 5th Grade — Project: Pledge of Allegiance (due)"
+      ],
+      "2027-01-12": [
+        "Mathematics 500 — Test: Dividing Whole Numbers and Decimals"
+      ],
+      "2027-01-13": [
+        "History and Geography 5th Grade — Quiz 3: The Birth of a Nation",
+        "Language Arts 5th Grade — Quiz 1: Main Ideas and Appropriate Words"
+      ],
+      "2027-01-14": [
+        "Science_500 — Quiz 1: Animals: Life Cycles",
+        "Language Arts 5th Grade — Spelling Quiz 1: Difficult Silent Letters"
+      ],
+      "2027-01-15": [
+        "History and Geography 5th Grade — Test: Thirteen Colonies Become a New Nation",
+        "Language Arts 5th Grade — Essay: Pollution (due)"
+      ]
+    },
+    "note": "Quiz/test names are parent-only; kid-facing content never names a quiz or test."
+  }
+}

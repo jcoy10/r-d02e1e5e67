@@ -1,0 +1,231 @@
+{
+  "student": "Isaiah",
+  "slug": "fractions-as-decimals",
+  "subject": "Mathematics",
+  "course": "Mathematics 700 Fundamentals",
+  "unit": "Unit 3: Decimals",
+  "monarchLesson": "Fractions as Decimals",
+  "scheduledDate": "2027-01-04",
+  "kidFacingSection": "Today's Lessons",
+  "learn": {
+    "curiosityHook": "Every fraction bar is secretly a division sign — so what decimal is hiding inside 3/8?",
+    "screens": [
+      {
+        "kind": "vocab",
+        "title": "New word: vinculum",
+        "body": [
+          "vinculum — a horizontal bar used in mathematical notation; in fractions it is the bar that separates the numerator from the denominator, in repeating decimals it indicates a group of repeating numbers."
+        ],
+        "tapToHear": "vinculum — a horizontal bar used in mathematical notation; in fractions it is the bar that separates the numerator from the denominator, in repeating decimals it indicates a group of repeating numbers.",
+        "vocab": [
+          {
+            "term": "vinculum",
+            "definition": "a horizontal bar used in mathematical notation; in fractions it is the bar that separates the numerator from the denominator, in repeating decimals it indicates a group of repeating numbers"
+          }
+        ]
+      },
+      {
+        "kind": "teach",
+        "title": "A fraction is a division problem",
+        "body": [
+          "The numerator is the dividend (it goes inside the division box), the denominator is the divisor, and the vinculum is the division symbol.",
+          "Monarch's video memory aid: \"The top dog goes in the dog house.\"",
+          "The quotient is either terminating or repeating. If it repeats, place a bar (vinculum) over the repeating digits. Repeating decimals come from the same remainder repeating indefinitely."
+        ],
+        "tapToHear": "The numerator is the dividend (it goes inside the division box), the denominator is the divisor, and the vinculum is the division symbol. Monarch's video memory aid: \"The top dog goes in the dog house.\" The quotient is either terminating or repeating. If it repeats, place a bar (vinculum) over the repeating digits. Repeating decimals come from the same remainder repeating indefinitely.",
+        "diagram": {
+          "type": "long_division_redraw",
+          "spec": "Division box: 3 inside, 8 outside. 30 ÷ 8 = 3 r6; 60 ÷ 8 = 7 r4; 40 ÷ 8 = 5 r0 → 0.375. Arrow labels: numerator inside, denominator outside."
+        },
+        "workedExample": {
+          "problem": "3/8 as a decimal",
+          "steps": [
+            "3 ÷ 8: 30 ÷ 8 = 3 remainder 6",
+            "60 ÷ 8 = 7 remainder 4",
+            "40 ÷ 8 = 5 remainder 0",
+            "3/8 = 0.375 (terminating)"
+          ]
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Mixed numbers, improper fractions, and rounding",
+        "body": [
+          "Mixed or improper: the whole-number part stays; divide only the fraction part (or divide the numerator by the denominator directly).",
+          "To round, divide one place farther than the target place, then round. Use ≈ for rounded (approximate) values.",
+          "Another way: turn an improper fraction into a mixed number and match the fraction part to a memorized equivalent."
+        ],
+        "tapToHear": "Mixed or improper: the whole-number part stays; divide only the fraction part (or divide the numerator by the denominator directly). To round, divide one place farther than the target place, then round. Use ≈ for rounded (approximate) values. Another way: turn an improper fraction into a mixed number and match the fraction part to a memorized equivalent.",
+        "workedExample": {
+          "problem": "13/6 as a decimal",
+          "steps": [
+            "13 ÷ 6 = 2 remainder 1",
+            "10 ÷ 6 = 1 remainder 4",
+            "40 ÷ 6 = 6 remainder 4 — remainder 4 keeps coming back",
+            "13/6 = 2.1̄6 (bar over 6)"
+          ]
+        }
+      },
+      {
+        "kind": "solo_flight",
+        "title": "Solo flight",
+        "prompt": "Write 5/8 as a decimal.",
+        "answer": "0.625",
+        "hintsAllowed": false,
+        "note": "One no-hint check before Monarch.",
+        "accept": [
+          "0.625"
+        ],
+        "tapToHear": "Write 5/8 as a decimal."
+      }
+    ],
+    "screenCount": 4,
+    "endOfLessonCheckoff": {
+      "kind": "monarch_checkoff",
+      "label": "I watched/completed this in Monarch",
+      "monarchMedia": [
+        "Video 3:07 (Fractions as Decimals)",
+        "2 short slide videos (3/8; 7 11/495)",
+        "Interactive review activity matching common equivalents"
+      ],
+      "loggedTo": "Parent Page",
+      "proofQuestion": false
+    }
+  },
+  "dailyReviewBank": {
+    "facts": [
+      {
+        "format": "matching",
+        "subject": "Mathematics",
+        "skill": "fraction–decimal equivalents",
+        "prompt": "Match each fraction to its decimal.",
+        "pairs": [
+          [
+            "1/2",
+            "0.5"
+          ],
+          [
+            "1/4",
+            "0.25"
+          ],
+          [
+            "1/8",
+            "0.125"
+          ],
+          [
+            "3/4",
+            "0.75"
+          ],
+          [
+            "1/5",
+            "0.2"
+          ],
+          [
+            "1/3",
+            "0.3̄"
+          ]
+        ],
+        "tapToHear": "Match each fraction to its decimal."
+      },
+      {
+        "format": "recall_before_choices",
+        "subject": "Mathematics",
+        "skill": "vinculum",
+        "prompt": "Before looking at choices, say what a vinculum is.",
+        "answer": "a horizontal bar used in mathematical notation; in fractions it separates numerator from denominator, in repeating decimals it marks the repeating digits",
+        "choices": [
+          "a horizontal bar used in mathematical notation",
+          "a division remainder",
+          "a decimal point",
+          "a mixed number"
+        ],
+        "tapToHear": "Before looking at choices, say what a vinculum is."
+      },
+      {
+        "format": "true_false_fix_it",
+        "subject": "Mathematics",
+        "skill": "fraction = division",
+        "prompt": "True or false? To turn a fraction into a decimal, divide the denominator by the numerator.",
+        "answer": "False",
+        "fix": "Divide the numerator (dividend, inside the box) by the denominator (divisor).",
+        "tapToHear": "True or false? To turn a fraction into a decimal, divide the denominator by the numerator."
+      }
+    ],
+    "problemSolving": [
+      {
+        "subject": "Mathematics",
+        "skill": "fraction → decimal (terminating)",
+        "level": "easy",
+        "prompt": "Write 7/8 as a decimal.",
+        "steps": [
+          {
+            "step": "Put the numerator inside the division box",
+            "answer": "7 ÷ 8",
+            "hint": "The top dog goes in the dog house.",
+            "reasonIfShown": "Numerator = dividend."
+          },
+          {
+            "step": "Divide, adding zeros after the decimal point",
+            "answer": "0.875",
+            "hint": "70 ÷ 8 = 8 r6; 60 ÷ 8 = 7 r4; 40 ÷ 8 = 5.",
+            "reasonIfShown": "Remainder 0 means it terminates."
+          }
+        ],
+        "answer": "0.875",
+        "mode": "step_by_step"
+      },
+      {
+        "subject": "Mathematics",
+        "skill": "mixed number → decimal",
+        "level": "medium",
+        "prompt": "Write 4 3/8 as a decimal.",
+        "steps": [
+          {
+            "step": "Keep the whole-number part",
+            "answer": "4",
+            "hint": "The whole number stays in front.",
+            "reasonIfShown": "Only the fraction part is divided."
+          },
+          {
+            "step": "Divide the fraction part",
+            "answer": "0.375",
+            "hint": "3 ÷ 8 = 0.375.",
+            "reasonIfShown": "3/8 = 0.375."
+          },
+          {
+            "step": "Put them together",
+            "answer": "4.375",
+            "hint": "Whole number + decimal part.",
+            "reasonIfShown": "4 + 0.375 = 4.375."
+          }
+        ],
+        "answer": "4.375",
+        "mode": "step_by_step"
+      },
+      {
+        "subject": "Mathematics",
+        "skill": "fraction → decimal, rounded",
+        "level": "tricky",
+        "prompt": "Write 5/6 as a decimal rounded to the nearest hundredth.",
+        "steps": [
+          {
+            "step": "Divide one place farther than hundredths",
+            "answer": "0.833…",
+            "hint": "Go to the thousandths place.",
+            "reasonIfShown": "Rounding to hundredths needs the thousandths digit."
+          },
+          {
+            "step": "Round to the nearest hundredth",
+            "answer": "0.83",
+            "hint": "Look at the thousandths digit 3; it is less than 5.",
+            "reasonIfShown": "3 < 5, so 0.83 stays."
+          }
+        ],
+        "answer": "≈ 0.83",
+        "mode": "step_by_step",
+        "answerFormat": "use ≈ for a rounded value"
+      }
+    ]
+  },
+  "sourceNotes": "method-notes/isaiah/fractions-as-decimals.md"
+}

@@ -1,0 +1,151 @@
+{
+  "student": "Madison",
+  "slug": "more-about-poetry",
+  "subject": "Language Arts",
+  "course": "Language Arts 4th Grade",
+  "unit": "Word Play",
+  "monarchLesson": "More About Poetry",
+  "scheduledDate": "2027-01-07",
+  "kidFacingSection": "Today's Lessons",
+  "learn": {
+    "curiosityHook": "Why do some poems sound like a galloping horse and others like a lullaby?",
+    "screens": [
+      {
+        "kind": "vocab",
+        "title": "Poetry words",
+        "body": [
+          "stag — a full-grown male deer",
+          "accented (stressed) and unaccented syllables; an accent mark marks each stressed syllable; couplet = a two-line poem."
+        ],
+        "tapToHear": "stag — a full-grown male deer accented (stressed) and unaccented syllables; an accent mark marks each stressed syllable; couplet = a two-line poem.",
+        "vocab": [
+          {
+            "term": "stag",
+            "definition": "a full-grown male deer"
+          },
+          {
+            "term": "couplet",
+            "definition": "a two-line poem"
+          }
+        ]
+      },
+      {
+        "kind": "teach",
+        "title": "Accented syllables make rhythm",
+        "body": [
+          "Syllables can be accented (stressed) or unaccented; for example, cre-A-tion has the middle syllable accented.",
+          "Poets pattern accented and unaccented syllables for rhythm, like galloping or swinging (lullaby).",
+          "Mark and count the accented syllables to find the poem's rhythm. Stressed words are usually the important words (nouns and verbs)."
+        ],
+        "tapToHear": "Syllables can be accented (stressed) or unaccented; for example, cre-A-tion has the middle syllable accented. Poets pattern accented and unaccented syllables for rhythm, like galloping or swinging (lullaby). Mark and count the accented syllables to find the poem's rhythm. Stressed words are usually the important words (nouns and verbs).",
+        "diagram": {
+          "type": "accent_marks",
+          "spec": "Line 'The STAG ran FAST a-CROSS the FIELD' with accent marks over STAG, FAST, CROSS, FIELD; count = 4 accented syllables."
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Four-line poems",
+        "body": [
+          "A four-line poem = two couplets that fit together: the second couplet continues the thought, the accent patterns are similar, and each couplet rhymes.",
+          "Lines should have consistent accent counts (for example, four accented syllables per line).",
+          "Writing rules: give a title centered above the first line; capitalize the first word of each line; rhyming lines."
+        ],
+        "tapToHear": "A four-line poem = two couplets that fit together: the second couplet continues the thought, the accent patterns are similar, and each couplet rhymes. Lines should have consistent accent counts (for example, four accented syllables per line). Writing rules: give a title centered above the first line; capitalize the first word of each line; rhyming lines."
+      },
+      {
+        "kind": "solo_flight",
+        "title": "Solo flight",
+        "prompt": "How many accented syllables are in \"The STAG ran FAST a-CROSS the FIELD\"?",
+        "answer": "4",
+        "hintsAllowed": false,
+        "note": "One no-hint check before Monarch.",
+        "tapToHear": "How many accented syllables are in \"The STAG ran FAST a-CROSS the FIELD\"?"
+      }
+    ],
+    "screenCount": 4,
+    "endOfLessonCheckoff": {
+      "kind": "monarch_checkoff",
+      "label": "I watched/completed this in Monarch",
+      "monarchMedia": [
+        "Audio clips of rhythm examples (gallop/swing)",
+        "Video 0:57 (stressed/unstressed syllables)",
+        "Video 0:53 (four-line poem example)"
+      ],
+      "loggedTo": "Parent Page",
+      "proofQuestion": false
+    }
+  },
+  "dailyReviewBank": {
+    "facts": [
+      {
+        "format": "recall_before_choices",
+        "subject": "Language Arts",
+        "skill": "couplet",
+        "prompt": "What is a couplet?",
+        "answer": "a two-line poem",
+        "tapToHear": "What is a couplet?"
+      },
+      {
+        "format": "matching",
+        "subject": "Language Arts",
+        "skill": "poetry words",
+        "prompt": "Match each word to its meaning.",
+        "pairs": [
+          [
+            "stag",
+            "a full-grown male deer"
+          ],
+          [
+            "couplet",
+            "a two-line poem"
+          ],
+          [
+            "accented syllable",
+            "a stressed syllable"
+          ]
+        ],
+        "tapToHear": "Match each word to its meaning."
+      },
+      {
+        "format": "true_false_fix_it",
+        "subject": "Language Arts",
+        "skill": "poem writing rules",
+        "prompt": "True or false? The title of a poem goes under the last line.",
+        "answer": "False",
+        "fix": "The title is centered above the first line, and the first word of each line is capitalized.",
+        "tapToHear": "True or false? The title of a poem goes under the last line."
+      }
+    ],
+    "problemSolving": [
+      {
+        "format": "tap_choice",
+        "subject": "Language Arts",
+        "skill": "rhythm",
+        "prompt": "How do poets make a poem's rhythm?",
+        "answer": "Poets pattern accented and unaccented syllables, which makes the rhythm.",
+        "rubric": [
+          "answer",
+          "reason"
+        ],
+        "tapToHear": "How do poets make a poem's rhythm?",
+        "originalFormat": "explain_why",
+        "choices": [
+          "Poets make every line the same length, which makes the rhythm.",
+          "Poets use only words that rhyme, which makes the rhythm.",
+          "Poets pattern accented and unaccented syllables, which makes the rhythm."
+        ],
+        "correctIndex": 2
+      },
+      {
+        "format": "labeling",
+        "subject": "Language Arts",
+        "skill": "count accented syllables",
+        "prompt": "Mark and count the accented syllables: \"cre-A-tion\".",
+        "answer": "1 accented syllable (A)",
+        "tapToHear": "Mark and count the accented syllables: \"cre-A-tion\"."
+      }
+    ]
+  },
+  "sourceNotes": "method-notes/madison/more-about-poetry.md"
+}

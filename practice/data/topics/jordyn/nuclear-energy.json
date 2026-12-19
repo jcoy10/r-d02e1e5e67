@@ -1,0 +1,231 @@
+{
+  "student": "Jordyn",
+  "slug": "nuclear-energy",
+  "subject": "Science",
+  "course": "Integrated Physics and Chemistry",
+  "unit": "Nuclear Changes (Matter and Change)",
+  "monarchLesson": "Nuclear Energy",
+  "scheduledDate": "2027-01-07",
+  "kidFacingSection": "Today's Lessons",
+  "learn": {
+    "curiosityHook": "How can the same nuclear process that powers the sun also run a power plant on Earth — and what makes one split and the other join?",
+    "screens": [
+      {
+        "kind": "vocab",
+        "title": "Fission and fusion words",
+        "body": [
+          "Tap each word to hear its meaning."
+        ],
+        "tapToHear": "Fission and fusion words.",
+        "vocab": [
+          {
+            "term": "fusion",
+            "definition": "the joining of two small nuclei to form one nucleus with a larger mass than the combined mass of the original nuclei"
+          },
+          {
+            "term": "fission",
+            "definition": "the splitting of a nucleus into two smaller nuclei whose combined mass is less than that of the original nucleus"
+          },
+          {
+            "term": "chain reaction",
+            "definition": "a self-sustaining reaction that creates an on-going series of reactions"
+          },
+          {
+            "term": "critical mass",
+            "definition": "the amount of fissionable material required to keep a reaction going"
+          }
+        ]
+      },
+      {
+        "kind": "teach",
+        "title": "Fusion",
+        "body": [
+          "The Sun converts about 4.2 million metric tons of hydrogen to helium per second: ²H + ³H → ⁴He + n + energy.",
+          "1 g of fused hydrogen = the energy of 17,000 kg of coal; fusion leaves no radioactive daughters but needs huge heat and pressure (stars). Uncontrolled fusion = hydrogen bomb.",
+          "E = mc² (Einstein; proven by a Cambridge team in 1932)."
+        ],
+        "tapToHear": "The Sun converts about 4.2 million metric tons of hydrogen to helium per second: ²H + ³H → ⁴He + n + energy. 1 g of fused hydrogen = the energy of 17,000 kg of coal; fusion leaves no radioactive daughters but needs huge heat and pressure (stars). Uncontrolled fusion = hydrogen bomb. E = mc² (Einstein; proven by a Cambridge team in 1932).",
+        "diagram": {
+          "type": "fusion_vs_fission",
+          "spec": "Left: two small nuclei (H-2, H-3) joining into He-4 + neutron, label fusion. Right: U-235 hit by a neutron splitting into two smaller nuclei + neutrons, arrows to more nuclei, label fission / chain reaction."
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Fission and nuclear power plants",
+        "body": [
+          "Fission splits heavy nuclei; Meitner and Hahn used neutrons. U-235 fission can produce a chain reaction.",
+          "Power plants keep a controlled critical mass. Five components: nuclear fuel (U-235), moderator (graphite, slows neutrons), control rods (cadmium/boron steel, absorb neutrons), coolant (removes heat → steam → turbines), shield (concrete + lead).",
+          "Pros: little CO₂, no air pollutants. Cons: radiation exposure, waste storage for at least 10,000 years, heated cooling water harms aquatic life, accident risk."
+        ],
+        "tapToHear": "Fission splits heavy nuclei; Meitner and Hahn used neutrons. U-235 fission can produce a chain reaction. Power plants keep a controlled critical mass. Five components: nuclear fuel (U-235), moderator (graphite, slows neutrons), control rods (cadmium/boron steel, absorb neutrons), coolant (removes heat → steam → turbines), shield (concrete + lead). Pros: little CO₂, no air pollutants. Cons: radiation exposure, waste storage for at least 10,000 years, heated cooling water harms aquatic life, accident risk.",
+        "diagram": {
+          "type": "reactor_parts",
+          "spec": "Simplified reactor vessel: fuel rods and control rods alternating, moderator around them, coolant loop to steam generator and turbine, thick shield wall. Label each of the 5 components with its job."
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Uses of nuclear reactions",
+        "body": [
+          "Sterilizing/pasteurizing, pest control, tracers, thickness/density gauges, weld leak detection.",
+          "Medicine: radioiodine for thyroid imaging; Co-60 gamma rays for cancer treatment."
+        ],
+        "tapToHear": "Sterilizing/pasteurizing, pest control, tracers, thickness/density gauges, weld leak detection. Medicine: radioiodine for thyroid imaging; Co-60 gamma rays for cancer treatment.",
+        "faithConnection": {
+          "text": "God entrusts people with powerful parts of creation to use wisely. \"The LORD God took the man and put him in the garden of Eden to work it and keep it.\" (Genesis 2:15, ESV)"
+        }
+      },
+      {
+        "kind": "solo_flight",
+        "title": "Solo flight",
+        "prompt": "Which reactor component absorbs neutrons to control the reaction?",
+        "answer": "control rods",
+        "hintsAllowed": false,
+        "note": "One no-hint check before Monarch.",
+        "tapToHear": "Which reactor component absorbs neutrons to control the reaction?"
+      }
+    ],
+    "screenCount": 5,
+    "endOfLessonCheckoff": {
+      "kind": "monarch_checkoff",
+      "label": "I watched/completed this in Monarch",
+      "monarchMedia": [
+        "Video 0:58 \"Fission and Fusion\"",
+        "Reactor diagram"
+      ],
+      "loggedTo": "Parent Page",
+      "proofQuestion": false
+    }
+  },
+  "dailyReviewBank": {
+    "facts": [
+      {
+        "format": "matching",
+        "subject": "Science",
+        "skill": "fission/fusion vocabulary",
+        "prompt": "Match each word to its definition.",
+        "pairs": [
+          [
+            "fusion",
+            "the joining of two small nuclei to form one nucleus with a larger mass than the combined mass of the original nuclei"
+          ],
+          [
+            "fission",
+            "the splitting of a nucleus into two smaller nuclei whose combined mass is less than that of the original nucleus"
+          ],
+          [
+            "chain reaction",
+            "a self-sustaining reaction that creates an on-going series of reactions"
+          ],
+          [
+            "critical mass",
+            "the amount of fissionable material required to keep a reaction going"
+          ]
+        ],
+        "tapToHear": "Match each word to its definition."
+      },
+      {
+        "format": "matching",
+        "subject": "Science",
+        "skill": "reactor components",
+        "prompt": "Match each reactor component to its job.",
+        "pairs": [
+          [
+            "nuclear fuel (U-235)",
+            "provides the fissionable material"
+          ],
+          [
+            "moderator (graphite)",
+            "slows neutrons"
+          ],
+          [
+            "control rods",
+            "absorb neutrons"
+          ],
+          [
+            "coolant",
+            "removes heat to make steam"
+          ],
+          [
+            "shield (concrete + lead)",
+            "blocks radiation"
+          ]
+        ],
+        "tapToHear": "Match each reactor component to its job."
+      },
+      {
+        "format": "sorting",
+        "subject": "Science",
+        "skill": "pros and cons of nuclear power",
+        "prompt": "Sort each into Advantage or Disadvantage of nuclear power.",
+        "groups": {
+          "Advantage": [
+            "little CO₂",
+            "no air pollutants"
+          ],
+          "Disadvantage": [
+            "radiation exposure",
+            "waste storage for at least 10,000 years",
+            "heated cooling water harms aquatic life",
+            "accident risk"
+          ]
+        },
+        "tapToHear": "Sort each into Advantage or Disadvantage of nuclear power."
+      },
+      {
+        "format": "true_false_fix_it",
+        "subject": "Science",
+        "skill": "fusion conditions",
+        "prompt": "True or false? Fusion happens easily at room temperature.",
+        "answer": "False",
+        "fix": "Fusion needs huge heat and pressure, as in stars.",
+        "tapToHear": "True or false? Fusion happens easily at room temperature."
+      }
+    ],
+    "problemSolving": [
+      {
+        "format": "tap_choice",
+        "subject": "Science",
+        "skill": "chain reaction",
+        "prompt": "How does a chain reaction keep going?",
+        "answer": "Neutrons released by one fission split more nuclei, which release more neutrons, an on-going series of reactions.",
+        "rubric": [
+          "answer",
+          "reason"
+        ],
+        "tapToHear": "How does a chain reaction keep going?",
+        "originalFormat": "explain_why",
+        "choices": [
+          "Protons released by one fission join together to form larger nuclei, which absorb neutrons.",
+          "Neutrons released by one fission split more nuclei, which release more neutrons, an on-going series of reactions.",
+          "Each fission uses up all the neutrons, so a new reaction must be started each time."
+        ],
+        "correctIndex": 1
+      },
+      {
+        "subject": "Science",
+        "skill": "read a fission equation",
+        "level": "medium",
+        "prompt": "In a fission equation, U-235 (atomic number 92) + 1 neutron → Sr-90 (atomic number 38) + Xe + 3 neutrons. What is the atomic number of the Xe nucleus?",
+        "steps": [
+          {
+            "step": "Total atomic number on the left",
+            "answer": "92",
+            "hint": "Neutrons add 0.",
+            "reasonIfShown": "Atomic numbers balance."
+          },
+          {
+            "step": "Subtract Sr",
+            "answer": "54",
+            "hint": "92 − 38 = 54.",
+            "reasonIfShown": "Right side must total 92."
+          }
+        ],
+        "answer": "54",
+        "mode": "step_by_step"
+      }
+    ]
+  },
+  "sourceNotes": "method-notes/jordyn/nuclear-energy.md"
+}

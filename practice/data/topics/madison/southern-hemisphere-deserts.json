@@ -1,0 +1,200 @@
+{
+  "student": "Madison",
+  "slug": "southern-hemisphere-deserts",
+  "subject": "History & Geography",
+  "course": "History and Geography 4th Grade",
+  "unit": "Deserts",
+  "monarchLesson": "Southern Hemisphere Deserts",
+  "scheduledDate": "2027-01-08",
+  "kidFacingSection": "Today's Lessons",
+  "learn": {
+    "curiosityHook": "How can a desert sit right next to the ocean and still be one of the driest places on Earth?",
+    "screens": [
+      {
+        "kind": "vocab",
+        "title": "Southern desert words",
+        "body": [
+          "Tap each word to hear its meaning."
+        ],
+        "tapToHear": "Tap each word to hear its meaning.",
+        "vocab": [
+          {
+            "term": "aquifer",
+            "definition": "a large body of underground water"
+          },
+          {
+            "term": "lava",
+            "definition": "the hot, melted rock that flows out of a volcano"
+          },
+          {
+            "term": "mineral",
+            "definition": "anything that is not a plant, animal, or other living thing; usually a valuable rock or liquid taken from the Earth"
+          },
+          {
+            "term": "sparse",
+            "definition": "thinly scattered; occurring here and there"
+          }
+        ]
+      },
+      {
+        "kind": "teach",
+        "title": "Kalahari and Australian deserts",
+        "body": [
+          "Kalahari (southern Africa, on the Tropic of Capricorn, mostly Botswana): a bowl high in the mountains that block the ocean on 3 sides; deep red sand; little surface water, so water collects in \"pans.\"",
+          "Australian Desert (Australia is both a continent and a country; on the Tropic of Capricorn): the center is the Outback; sparse grasses; sheep ranches called \"stations.\" The Great Dividing Range blocks Pacific moisture.",
+          "Empty lakes called playas fill after heavy rain, then dry up; the largest is Lake Disappointment. Wells reach underground water."
+        ],
+        "tapToHear": "Kalahari (southern Africa, on the Tropic of Capricorn, mostly Botswana): a bowl high in the mountains that block the ocean on 3 sides; deep red sand; little surface water, so water collects in \"pans.\" Australian Desert (Australia is both a continent and a country; on the Tropic of Capricorn): the center is the Outback; sparse grasses; sheep ranches called \"stations.\" The Great Dividing Range blocks Pacific moisture. Empty lakes called playas fill after heavy rain, then dry up; the largest is Lake Disappointment. Wells reach underground water."
+      },
+      {
+        "kind": "teach",
+        "title": "Atacama, Namib, and Patagonian deserts",
+        "body": [
+          "Atacama (Chile, South America): one of the driest places (less than 1 inch of rain in 10 years). A cold Antarctic current cools the air, which loses moisture and makes fog, not rain. Rich in sodium nitrate and copper.",
+          "Namib (southwest Africa's west coast): its name means \"an area where there is nothing\"; same cause as the Atacama.",
+          "Patagonian (southern Argentina): largest desert in the Americas; west winds lose moisture over the Andes."
+        ],
+        "tapToHear": "Atacama (Chile, South America): one of the driest places (less than 1 inch of rain in 10 years). A cold Antarctic current cools the air, which loses moisture and makes fog, not rain. Rich in sodium nitrate and copper. Namib (southwest Africa's west coast): its name means \"an area where there is nothing\"; same cause as the Atacama. Patagonian (southern Argentina): largest desert in the Americas; west winds lose moisture over the Andes.",
+        "faithConnection": {
+          "text": "Monarch's lesson compares dry places to dry seasons of the heart, when we seek the Lord in prayer. \"O God, you are my God; earnestly I seek you; my soul thirsts for you; my flesh faints for you, as in a dry and weary land where there is no water.\" (Psalm 63:1, ESV)"
+        }
+      },
+      {
+        "kind": "solo_flight",
+        "title": "Solo flight",
+        "prompt": "Which desert is one of the driest places on Earth, in Chile?",
+        "answer": "Atacama",
+        "hintsAllowed": false,
+        "note": "One no-hint check before Monarch.",
+        "tapToHear": "Which desert is one of the driest places on Earth, in Chile?"
+      }
+    ],
+    "screenCount": 4,
+    "endOfLessonCheckoff": {
+      "kind": "monarch_checkoff",
+      "label": "I watched/completed this in Monarch",
+      "monarchMedia": [
+        "Video 1:42 with transcript",
+        "Photos"
+      ],
+      "loggedTo": "Parent Page",
+      "proofQuestion": false
+    }
+  },
+  "dailyReviewBank": {
+    "facts": [
+      {
+        "format": "matching",
+        "subject": "History & Geography",
+        "skill": "southern deserts and places",
+        "prompt": "Match each desert to where it is.",
+        "pairs": [
+          [
+            "Kalahari",
+            "southern Africa, mostly Botswana"
+          ],
+          [
+            "Australian Desert",
+            "Australia (Outback)"
+          ],
+          [
+            "Atacama",
+            "Chile, South America"
+          ],
+          [
+            "Namib",
+            "southwest Africa's west coast"
+          ],
+          [
+            "Patagonian",
+            "southern Argentina"
+          ]
+        ],
+        "tapToHear": "Match each desert to where it is."
+      },
+      {
+        "format": "matching",
+        "subject": "History & Geography",
+        "skill": "southern desert vocabulary",
+        "prompt": "Match each word to its meaning.",
+        "pairs": [
+          [
+            "aquifer",
+            "a large body of underground water"
+          ],
+          [
+            "lava",
+            "the hot, melted rock that flows out of a volcano"
+          ],
+          [
+            "sparse",
+            "thinly scattered; occurring here and there"
+          ],
+          [
+            "mineral",
+            "usually a valuable rock or liquid taken from the Earth"
+          ]
+        ],
+        "tapToHear": "Match each word to its meaning."
+      },
+      {
+        "format": "recall_before_choices",
+        "subject": "History & Geography",
+        "skill": "largest desert in the Americas",
+        "prompt": "What is the largest desert in the Americas?",
+        "answer": "the Patagonian Desert",
+        "tapToHear": "What is the largest desert in the Americas?"
+      },
+      {
+        "format": "true_false_fix_it",
+        "subject": "History & Geography",
+        "skill": "playas",
+        "prompt": "True or false? Playas are sheep ranches in Australia.",
+        "answer": "False",
+        "fix": "Playas are empty lakes that fill after heavy rain and then dry up; Australian sheep ranches are called stations.",
+        "tapToHear": "True or false? Playas are sheep ranches in Australia."
+      }
+    ],
+    "problemSolving": [
+      {
+        "format": "tap_choice",
+        "subject": "History & Geography",
+        "skill": "Atacama fog",
+        "prompt": "Why does the Atacama have fog but almost no rain?",
+        "answer": "The cold Antarctic current cools the air so it loses its moisture as fog instead of rain.",
+        "rubric": [
+          "answer",
+          "reason"
+        ],
+        "tapToHear": "Why does the Atacama have fog but almost no rain?",
+        "originalFormat": "explain_why",
+        "choices": [
+          "The warm ocean current heats the air so the fog turns into heavy rain.",
+          "The cold Antarctic current cools the air so it loses its moisture as fog instead of rain.",
+          "Mountains trap rain clouds over the Atacama, which fall as fog at night."
+        ],
+        "correctIndex": 1
+      },
+      {
+        "format": "tap_choice",
+        "subject": "History & Geography",
+        "skill": "Kalahari water",
+        "prompt": "Where does water collect in the Kalahari?",
+        "answer": "There is very little surface water, so water collects in pans.",
+        "rubric": [
+          "answer",
+          "unit detail"
+        ],
+        "tapToHear": "Where does water collect in the Kalahari?",
+        "originalFormat": "explain_why",
+        "choices": [
+          "There are many rivers, so water collects in wide river valleys.",
+          "Water collects in deep lakes formed by melting glaciers.",
+          "There is very little surface water, so water collects in pans."
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "sourceNotes": "method-notes/madison/southern-hemisphere-deserts.md"
+}

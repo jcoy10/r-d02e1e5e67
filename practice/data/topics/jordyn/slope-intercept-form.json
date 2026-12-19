@@ -1,0 +1,186 @@
+{
+  "student": "Jordyn",
+  "slug": "slope-intercept-form",
+  "subject": "Mathematics",
+  "course": "Algebra I Fundamentals",
+  "unit": "Graphing Linear Functions",
+  "monarchLesson": "Slope-Intercept Form",
+  "scheduledDate": "2027-01-07",
+  "kidFacingSection": "Today's Lessons",
+  "learn": {
+    "curiosityHook": "Can you graph a line without making a table, just by reading two numbers from its equation?",
+    "screens": [
+      {
+        "kind": "vocab",
+        "title": "Slope-intercept form",
+        "body": [
+          "slope-intercept form — y = mx + b form of a linear equation"
+        ],
+        "tapToHear": "slope-intercept form — y = mx + b form of a linear equation",
+        "vocab": [
+          {
+            "term": "slope-intercept form",
+            "definition": "y = mx + b form of a linear equation"
+          }
+        ]
+      },
+      {
+        "kind": "teach",
+        "title": "Read m and b",
+        "body": [
+          "In y = mx + b: m = slope (−A/B) and b = y-intercept (−C/B).",
+          "Solve for y using properties of equality to put an equation in slope-intercept form.",
+          "Write whole-number slopes over 1.",
+          "y can be replaced with f(x)."
+        ],
+        "tapToHear": "In y = mx + b: m = slope (−A/B) and b = y-intercept (−C/B). Solve for y using properties of equality to put an equation in slope-intercept form. Write whole-number slopes over 1. y can be replaced with f(x).",
+        "workedExample": {
+          "problem": "Write 6x + 3y = 9 in slope-intercept form",
+          "steps": [
+            "Subtract 6x: 3y = −6x + 9",
+            "Divide by 3: y = −2x + 3",
+            "m = −2, b = 3"
+          ]
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Graph using slope and y-intercept",
+        "body": [
+          "Plot (0, b), use rise/run (a negative slope drops) to find a second point, and draw the line.",
+          "Check points in the equation.",
+          "Special cases: horizontal y = b (slope 0); vertical x = k (not a function, cannot be written in slope-intercept form)."
+        ],
+        "tapToHear": "Plot (0, b), use rise/run (a negative slope drops) to find a second point, and draw the line. Check points in the equation. Special cases: horizontal y = b (slope 0); vertical x = k (not a function, cannot be written in slope-intercept form).",
+        "diagram": {
+          "type": "slope_intercept_graph",
+          "spec": "Grid: start at (0, 3), go down 2 and right 1 to (1, 1), then again to (2, −1); line drawn through the points; labels m = −2/1, b = 3."
+        }
+      },
+      {
+        "kind": "solo_flight",
+        "title": "Solo flight",
+        "prompt": "In y = (2/5)x − 7, what is the slope?",
+        "answer": "2/5",
+        "hintsAllowed": false,
+        "note": "One no-hint check before Monarch.",
+        "tapToHear": "In y = (2/5)x − 7, what is the slope?"
+      }
+    ],
+    "screenCount": 4,
+    "endOfLessonCheckoff": {
+      "kind": "monarch_checkoff",
+      "label": "I watched/completed this in Monarch",
+      "monarchMedia": [
+        "Two videos with transcripts (slope-intercept form; graphing worked examples 2:37)",
+        "Printable graph paper",
+        "Drag-and-drop association (equation → graph) — done in Monarch"
+      ],
+      "loggedTo": "Parent Page",
+      "proofQuestion": false
+    }
+  },
+  "dailyReviewBank": {
+    "facts": [
+      {
+        "format": "recall_before_choices",
+        "subject": "Mathematics",
+        "skill": "m and b",
+        "prompt": "In y = mx + b, what do m and b stand for?",
+        "answer": "m = slope; b = y-intercept",
+        "tapToHear": "In y = mx + b, what do m and b stand for?"
+      },
+      {
+        "format": "build_it",
+        "subject": "Mathematics",
+        "skill": "graphing steps",
+        "prompt": "Build the steps for graphing with slope and y-intercept.",
+        "stepsInOrder": [
+          "Plot (0, b)",
+          "Use rise/run to find a second point",
+          "Draw the line",
+          "Check points in the equation"
+        ],
+        "tapToHear": "Build the steps for graphing with slope and y-intercept."
+      },
+      {
+        "format": "true_false_fix_it",
+        "subject": "Mathematics",
+        "skill": "vertical lines",
+        "prompt": "True or false? x = 6 can be written in slope-intercept form.",
+        "answer": "False",
+        "fix": "x = 6 is vertical; it is not a function and cannot be written in slope-intercept form.",
+        "tapToHear": "True or false? x = 6 can be written in slope-intercept form."
+      }
+    ],
+    "problemSolving": [
+      {
+        "subject": "Mathematics",
+        "skill": "identify slope and y-intercept",
+        "level": "easy",
+        "prompt": "Name the slope and y-intercept of y = −(3/4)x + 5.",
+        "steps": [
+          {
+            "step": "Slope m",
+            "answer": "−3/4",
+            "hint": "The number multiplying x.",
+            "reasonIfShown": "m is the slope."
+          },
+          {
+            "step": "y-intercept b",
+            "answer": "5",
+            "hint": "The constant term.",
+            "reasonIfShown": "b is where the line crosses the y-axis."
+          }
+        ],
+        "answer": "m = −3/4; b = 5",
+        "mode": "step_by_step"
+      },
+      {
+        "subject": "Mathematics",
+        "skill": "convert to slope-intercept form",
+        "level": "medium",
+        "prompt": "Write 4x + 2y = 10 in slope-intercept form.",
+        "steps": [
+          {
+            "step": "Subtract 4x from both sides",
+            "answer": "2y = −4x + 10",
+            "hint": "Move the x term.",
+            "reasonIfShown": "Properties of equality."
+          },
+          {
+            "step": "Divide every term by 2",
+            "answer": "y = −2x + 5",
+            "hint": "Divide by the coefficient of y.",
+            "reasonIfShown": "Solve for y."
+          }
+        ],
+        "answer": "y = −2x + 5",
+        "mode": "step_by_step"
+      },
+      {
+        "subject": "Mathematics",
+        "skill": "convert with fractions",
+        "level": "tricky",
+        "prompt": "Write 3x − 4y = 8 in slope-intercept form.",
+        "steps": [
+          {
+            "step": "Subtract 3x from both sides",
+            "answer": "−4y = −3x + 8",
+            "hint": "Move the x term.",
+            "reasonIfShown": "Keep signs."
+          },
+          {
+            "step": "Divide every term by −4",
+            "answer": "y = (3/4)x − 2",
+            "hint": "−3 ÷ −4 = 3/4; 8 ÷ −4 = −2.",
+            "reasonIfShown": "Dividing by a negative changes signs."
+          }
+        ],
+        "answer": "y = (3/4)x − 2",
+        "mode": "step_by_step"
+      }
+    ]
+  },
+  "sourceNotes": "method-notes/jordyn/slope-intercept-form.md"
+}

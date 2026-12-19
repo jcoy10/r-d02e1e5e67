@@ -1,0 +1,3985 @@
+{
+  "student": "Isaiah",
+  "range": "2027-01-04 to 2027-01-15",
+  "builtOn": "2026-12-18 Friday Night Prep",
+  "organization": {
+    "todaysLessons": "organized by today's Monarch lessons/subjects (Learn)",
+    "dailyReview": "Facts + Problem solving, mixed across subjects",
+    "kidFacingLabels": [
+      "Today's Lessons",
+      "Daily Review",
+      "Bible & Catechism"
+    ]
+  },
+  "topicFiles": [
+    "topics/isaiah/astronomers.json",
+    "topics/isaiah/fractions-as-decimals.json",
+    "topics/isaiah/patterns-s-lv-pn-s-lv-pa.json",
+    "topics/isaiah/patterns-s-v-s-v-do-s-v-do-io.json",
+    "topics/isaiah/scientific-notation.json",
+    "topics/isaiah/structure-subject-and-predicate.json",
+    "topics/isaiah/terminating-and-repeating-decimals.json",
+    "topics/isaiah/the-metric-system.json",
+    "topics/isaiah/the-midwest.json",
+    "topics/isaiah/the-west.json",
+    "topics/isaiah/using-decimals.json"
+  ],
+  "days": [
+    {
+      "date": "2027-01-04",
+      "weekday": "Monday",
+      "todaysLessons": {
+        "label": "Today's Lessons",
+        "organizedBy": "today's Monarch lessons/subjects",
+        "groups": [
+          {
+            "subject": "Mathematics",
+            "course": "Mathematics 700 Fundamentals",
+            "monarchLesson": "Fractions as Decimals",
+            "topicFile": "topics/isaiah/fractions-as-decimals.json",
+            "screenCount": 4,
+            "monarchCheckoff": true
+          },
+          {
+            "subject": "History & Geography",
+            "course": "History and Geography 7th Grade",
+            "monarchLesson": "The Midwest",
+            "topicFile": "topics/isaiah/the-midwest.json",
+            "screenCount": 5,
+            "monarchCheckoff": true
+          }
+        ]
+      },
+      "dailyReview": {
+        "label": "Daily Review",
+        "mixed": true,
+        "topicsIncluded": [
+          "terminating-and-repeating-decimals",
+          "fractions-as-decimals",
+          "the-midwest"
+        ],
+        "facts": {
+          "label": "Facts",
+          "goal": "modest daily goal (set at launch)",
+          "items": [
+            {
+              "format": "matching",
+              "subject": "Mathematics",
+              "skill": "fraction–decimal equivalents to memorize",
+              "prompt": "Match each decimal to its fraction.",
+              "pairs": [
+                [
+                  "0.1",
+                  "1/10"
+                ],
+                [
+                  "0.125",
+                  "1/8"
+                ],
+                [
+                  "0.2",
+                  "1/5"
+                ],
+                [
+                  "0.25",
+                  "1/4"
+                ],
+                [
+                  "0.5",
+                  "1/2"
+                ],
+                [
+                  "0.75",
+                  "3/4"
+                ],
+                [
+                  "0.16̄",
+                  "1/6"
+                ],
+                [
+                  "0.3̄",
+                  "1/3"
+                ],
+                [
+                  "0.6̄",
+                  "2/3"
+                ]
+              ],
+              "tapToHear": "Match each decimal to its fraction.",
+              "topic": "terminating-and-repeating-decimals"
+            },
+            {
+              "format": "build_it",
+              "subject": "Mathematics",
+              "skill": "decimal → fraction lowest terms steps",
+              "prompt": "Build Monarch's steps for turning a terminating decimal into a fraction in lowest terms.",
+              "stepsInOrder": [
+                "Read the decimal by its place value (digits after the decimal = numerator; farthest place value = denominator)",
+                "Reduce: find the GCF of numerator and denominator and divide both by it",
+                "Mixed number: whole part stays; convert only the decimal part"
+              ],
+              "memoryAid": "Place value writes it • GCF shrinks it • Divide back to check it.",
+              "tapToHear": "Build Monarch's steps for turning a terminating decimal into a fraction in lowest terms.",
+              "topic": "terminating-and-repeating-decimals"
+            },
+            {
+              "format": "matching",
+              "subject": "Mathematics",
+              "skill": "fraction–decimal equivalents",
+              "prompt": "Match each fraction to its decimal.",
+              "pairs": [
+                [
+                  "1/2",
+                  "0.5"
+                ],
+                [
+                  "1/4",
+                  "0.25"
+                ],
+                [
+                  "1/8",
+                  "0.125"
+                ],
+                [
+                  "3/4",
+                  "0.75"
+                ],
+                [
+                  "1/5",
+                  "0.2"
+                ],
+                [
+                  "1/3",
+                  "0.3̄"
+                ]
+              ],
+              "tapToHear": "Match each fraction to its decimal.",
+              "topic": "fractions-as-decimals"
+            },
+            {
+              "format": "matching",
+              "subject": "History & Geography",
+              "skill": "Midwest vocabulary",
+              "prompt": "Match each word to its meaning.",
+              "pairs": [
+                [
+                  "blizzard",
+                  "a severe snowstorm with high winds"
+                ],
+                [
+                  "levee",
+                  "a bank built next to a river to prevent it from flooding"
+                ],
+                [
+                  "rain shadow",
+                  "the area on the leeward side of a mountain that is very dry because it is sheltered from rain"
+                ],
+                [
+                  "tornado",
+                  "a severe wind storm with a funnel-shaped cloud"
+                ]
+              ],
+              "tapToHear": "Match each word to its meaning.",
+              "topic": "the-midwest"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Mathematics",
+              "skill": "vinculum",
+              "prompt": "Before looking at choices, say what a vinculum is.",
+              "answer": "a horizontal bar used in mathematical notation; in fractions it separates numerator from denominator, in repeating decimals it marks the repeating digits",
+              "choices": [
+                "a horizontal bar used in mathematical notation",
+                "a division remainder",
+                "a decimal point",
+                "a mixed number"
+              ],
+              "tapToHear": "Before looking at choices, say what a vinculum is.",
+              "topic": "fractions-as-decimals"
+            },
+            {
+              "format": "sorting",
+              "subject": "History & Geography",
+              "skill": "Central Lowland vs Great Plains",
+              "prompt": "Sort each state into Central Lowland or Great Plains.",
+              "groups": {
+                "Central Lowland": [
+                  "Illinois",
+                  "Indiana",
+                  "Iowa",
+                  "Michigan",
+                  "Minnesota",
+                  "Missouri",
+                  "Ohio",
+                  "Wisconsin"
+                ],
+                "Great Plains": [
+                  "western North Dakota",
+                  "South Dakota",
+                  "Nebraska",
+                  "Kansas",
+                  "Oklahoma"
+                ]
+              },
+              "tapToHear": "Sort each state into Central Lowland or Great Plains.",
+              "topic": "the-midwest"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Mathematics",
+              "skill": "fraction = division",
+              "prompt": "True or false? To turn a fraction into a decimal, divide the denominator by the numerator.",
+              "answer": "False",
+              "fix": "Divide the numerator (dividend, inside the box) by the denominator (divisor).",
+              "tapToHear": "True or false? To turn a fraction into a decimal, divide the denominator by the numerator.",
+              "topic": "fractions-as-decimals"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "History & Geography",
+              "skill": "Great Lakes",
+              "prompt": "True or false? Lake Superior is the only Great Lake entirely in the United States.",
+              "answer": "False",
+              "fix": "Lake Michigan is the only Great Lake entirely in the United States; Lake Superior is the farthest north and largest.",
+              "tapToHear": "True or false? Lake Superior is the only Great Lake entirely in the United States.",
+              "topic": "the-midwest"
+            },
+            {
+              "format": "ordering",
+              "subject": "History & Geography",
+              "skill": "Midwest history timeline",
+              "prompt": "Put these events in order.",
+              "items": [
+                "Louisiana Purchase",
+                "McCormick reaper",
+                "Daniel Boone and the Cumberland Gap",
+                "Northwest Ordinance"
+              ],
+              "answer": [
+                "Daniel Boone and the Cumberland Gap (1775)",
+                "Northwest Ordinance (1785 & 1787)",
+                "Louisiana Purchase (1803)",
+                "McCormick reaper (1831)"
+              ],
+              "tapToHear": "Put these events in order.",
+              "topic": "the-midwest"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "History & Geography",
+              "skill": "resources",
+              "prompt": "What is the Midwest's most valuable natural resource?",
+              "answer": "fertile soil",
+              "tapToHear": "What is the Midwest's most valuable natural resource?",
+              "topic": "the-midwest"
+            }
+          ],
+          "itemCount": 10
+        },
+        "problemSolving": {
+          "label": "Problem solving",
+          "goal": "modest daily goal (set at launch)",
+          "stepRules": {
+            "layout": "Full worked layout stays on screen and fills in as the student goes; current step highlighted.",
+            "wrongStepBlocks": true,
+            "firstMiss": "hint + retry (same step)",
+            "secondMiss": "show that step's correct value with a one-line reason; student types it in before continuing",
+            "afterHelpedStep": "fresh look-alike problem afterward; skill returns in 1-2 days",
+            "correctedValueCarriesForward": true,
+            "basicFactSlip": "a basic-fact slip inside a procedure goes to the Facts drill, not against the procedure skill",
+            "freshNumbers": "every appearance, including retries and review",
+            "ramp": "easy -> medium -> tricky (IXL-inspired), no score point drops"
+          },
+          "items": [
+            {
+              "subject": "Mathematics",
+              "skill": "terminating decimal → fraction in lowest terms",
+              "level": "easy",
+              "prompt": "Write 0.85 as a fraction in lowest terms.",
+              "steps": [
+                {
+                  "step": "Place value",
+                  "answer": "85/100",
+                  "hint": "Hundredths.",
+                  "reasonIfShown": "Two digits after the decimal."
+                },
+                {
+                  "step": "Divide by the GCF",
+                  "answer": "17/20",
+                  "hint": "GCF of 85 and 100 is 5.",
+                  "reasonIfShown": "Reduce until no common factor is left."
+                },
+                {
+                  "step": "Divide back to check",
+                  "answer": "0.85",
+                  "hint": "17 ÷ 20.",
+                  "reasonIfShown": "Must give the original decimal."
+                }
+              ],
+              "answer": "17/20",
+              "mode": "step_by_step",
+              "source": "missed skill Dec 18",
+              "topic": "terminating-and-repeating-decimals"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "decimal → fraction in lowest terms (thousandths)",
+              "level": "medium",
+              "prompt": "Write 0.456 as a fraction in lowest terms.",
+              "steps": [
+                {
+                  "step": "Place value",
+                  "answer": "456/1000",
+                  "hint": "Thousandths.",
+                  "reasonIfShown": "Three digits after the decimal."
+                },
+                {
+                  "step": "Divide by the GCF",
+                  "answer": "57/125",
+                  "hint": "GCF of 456 and 1,000 is 8.",
+                  "reasonIfShown": "Keep reducing to lowest terms."
+                },
+                {
+                  "step": "Divide back to check",
+                  "answer": "0.456",
+                  "hint": "57 ÷ 125.",
+                  "reasonIfShown": "Must give the original decimal."
+                }
+              ],
+              "answer": "57/125",
+              "mode": "step_by_step",
+              "source": "missed skill Dec 18",
+              "topic": "terminating-and-repeating-decimals"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "fraction → decimal (terminating)",
+              "level": "easy",
+              "prompt": "Write 7/8 as a decimal.",
+              "steps": [
+                {
+                  "step": "Put the numerator inside the division box",
+                  "answer": "7 ÷ 8",
+                  "hint": "The top dog goes in the dog house.",
+                  "reasonIfShown": "Numerator = dividend."
+                },
+                {
+                  "step": "Divide, adding zeros after the decimal point",
+                  "answer": "0.875",
+                  "hint": "70 ÷ 8 = 8 r6; 60 ÷ 8 = 7 r4; 40 ÷ 8 = 5.",
+                  "reasonIfShown": "Remainder 0 means it terminates."
+                }
+              ],
+              "answer": "0.875",
+              "mode": "step_by_step",
+              "topic": "fractions-as-decimals"
+            },
+            {
+              "format": "tap_choice",
+              "subject": "History & Geography",
+              "skill": "continental climate",
+              "prompt": "Why does the Midwest have warm summers and cold winters?",
+              "answer": "It is far from the ocean and has no mountains to block the winds.",
+              "rubric": [
+                "answer",
+                "reason",
+                "unit detail"
+              ],
+              "tapToHear": "Why does the Midwest have warm summers and cold winters?",
+              "topic": "the-midwest",
+              "originalFormat": "explain_why",
+              "choices": [
+                "It is close to the ocean, which keeps the air mild all year.",
+                "It is far from the ocean and has no mountains to block the winds.",
+                "High mountains surround it and trap warm air in the summer."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "mixed number → decimal",
+              "level": "medium",
+              "prompt": "Write 4 3/8 as a decimal.",
+              "steps": [
+                {
+                  "step": "Keep the whole-number part",
+                  "answer": "4",
+                  "hint": "The whole number stays in front.",
+                  "reasonIfShown": "Only the fraction part is divided."
+                },
+                {
+                  "step": "Divide the fraction part",
+                  "answer": "0.375",
+                  "hint": "3 ÷ 8 = 0.375.",
+                  "reasonIfShown": "3/8 = 0.375."
+                },
+                {
+                  "step": "Put them together",
+                  "answer": "4.375",
+                  "hint": "Whole number + decimal part.",
+                  "reasonIfShown": "4 + 0.375 = 4.375."
+                }
+              ],
+              "answer": "4.375",
+              "mode": "step_by_step",
+              "topic": "fractions-as-decimals"
+            },
+            {
+              "format": "tap_choice",
+              "subject": "History & Geography",
+              "skill": "rain shadow",
+              "prompt": "Why are the Great Plains dry?",
+              "answer": "They lie in the rain shadow of the Rocky Mountains.",
+              "rubric": [
+                "answer",
+                "reason",
+                "unit detail"
+              ],
+              "tapToHear": "Why are the Great Plains dry?",
+              "topic": "the-midwest",
+              "originalFormat": "explain_why",
+              "choices": [
+                "They lie on the coast, where ocean winds blow the rain away.",
+                "They are too far north for moist air to reach them.",
+                "They lie in the rain shadow of the Rocky Mountains."
+              ],
+              "correctIndex": 2
+            }
+          ],
+          "itemCount": 6
+        }
+      },
+      "catechismAndScripture": {
+        "label": "Bible & Catechism",
+        "note": "separate section; content from CATECHISM-PLAN.md / SCRIPTURE-MEMORY-PLAN.md"
+      },
+      "sessionRules": {
+        "timer": false,
+        "softCapMinutes": 20,
+        "overtimeMinutes": 10,
+        "hardStopMinutes": 30,
+        "unfinishedCarryOver": "unfinished items go first next day"
+      }
+    },
+    {
+      "date": "2027-01-05",
+      "weekday": "Tuesday",
+      "todaysLessons": {
+        "label": "Today's Lessons",
+        "organizedBy": "today's Monarch lessons/subjects",
+        "groups": [
+          {
+            "subject": "Science",
+            "course": "General Science I",
+            "monarchLesson": "Astronomers",
+            "topicFile": "topics/isaiah/astronomers.json",
+            "screenCount": 4,
+            "monarchCheckoff": true
+          },
+          {
+            "subject": "Language Arts",
+            "course": "Language Arts 7th Grade",
+            "monarchLesson": "Structure: Subject and Predicate",
+            "topicFile": "topics/isaiah/structure-subject-and-predicate.json",
+            "screenCount": 3,
+            "monarchCheckoff": true
+          },
+          {
+            "subject": "Mathematics",
+            "course": "Mathematics 700 Fundamentals",
+            "monarchLesson": "Using Decimals",
+            "topicFile": "topics/isaiah/using-decimals.json",
+            "screenCount": 4,
+            "monarchCheckoff": true
+          },
+          {
+            "subject": "History & Geography",
+            "course": "History and Geography 7th Grade",
+            "monarchLesson": "The West",
+            "topicFile": "topics/isaiah/the-west.json",
+            "screenCount": 4,
+            "monarchCheckoff": true
+          }
+        ]
+      },
+      "dailyReview": {
+        "label": "Daily Review",
+        "mixed": true,
+        "topicsIncluded": [
+          "terminating-and-repeating-decimals",
+          "fractions-as-decimals",
+          "the-midwest",
+          "astronomers",
+          "structure-subject-and-predicate",
+          "using-decimals",
+          "the-west"
+        ],
+        "facts": {
+          "label": "Facts",
+          "goal": "modest daily goal (set at launch)",
+          "items": [
+            {
+              "format": "build_it",
+              "subject": "Mathematics",
+              "skill": "decimal → fraction lowest terms steps",
+              "prompt": "Build Monarch's steps for turning a terminating decimal into a fraction in lowest terms.",
+              "stepsInOrder": [
+                "Read the decimal by its place value (digits after the decimal = numerator; farthest place value = denominator)",
+                "Reduce: find the GCF of numerator and denominator and divide both by it",
+                "Mixed number: whole part stays; convert only the decimal part"
+              ],
+              "memoryAid": "Place value writes it • GCF shrinks it • Divide back to check it.",
+              "tapToHear": "Build Monarch's steps for turning a terminating decimal into a fraction in lowest terms.",
+              "topic": "terminating-and-repeating-decimals"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Mathematics",
+              "skill": "four vocabulary terms",
+              "prompt": "What is a rational number?",
+              "answer": "a number that can be written as a ratio in fraction form",
+              "tapToHear": "What is a rational number?",
+              "topic": "terminating-and-repeating-decimals"
+            },
+            {
+              "format": "matching",
+              "subject": "Language Arts",
+              "skill": "subject/predicate vocabulary",
+              "prompt": "Match each word to its definition.",
+              "pairs": [
+                [
+                  "sentence",
+                  "a group of words that expresses a complete thought"
+                ],
+                [
+                  "subject",
+                  "who or what does the action or being in a sentence"
+                ],
+                [
+                  "predicate",
+                  "the verb and the words that follow it"
+                ],
+                [
+                  "noun",
+                  "a word that names a person, place, thing, or idea"
+                ],
+                [
+                  "verb",
+                  "a word that expresses action or links the subject to a word in the predicate"
+                ]
+              ],
+              "tapToHear": "Match each word to its definition.",
+              "topic": "structure-subject-and-predicate"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Mathematics",
+              "skill": "'of' means multiply",
+              "prompt": "In a math problem, what operation does the word \"of\" tell you to do?",
+              "answer": "multiply",
+              "tapToHear": "In a math problem, what operation does the word \"of\" tell you to do?",
+              "topic": "using-decimals"
+            },
+            {
+              "format": "sorting",
+              "subject": "History & Geography",
+              "skill": "Western states",
+              "prompt": "Which of these are Western states?",
+              "items": [
+                "Nevada",
+                "Ohio",
+                "Utah",
+                "Iowa",
+                "Idaho",
+                "Indiana"
+              ],
+              "answer": [
+                "Nevada",
+                "Utah",
+                "Idaho"
+              ],
+              "tapToHear": "Which of these are Western states?",
+              "topic": "the-west"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Mathematics",
+              "skill": "vinculum",
+              "prompt": "Before looking at choices, say what a vinculum is.",
+              "answer": "a horizontal bar used in mathematical notation; in fractions it separates numerator from denominator, in repeating decimals it marks the repeating digits",
+              "choices": [
+                "a horizontal bar used in mathematical notation",
+                "a division remainder",
+                "a decimal point",
+                "a mixed number"
+              ],
+              "tapToHear": "Before looking at choices, say what a vinculum is.",
+              "topic": "fractions-as-decimals"
+            },
+            {
+              "format": "sorting",
+              "subject": "History & Geography",
+              "skill": "Central Lowland vs Great Plains",
+              "prompt": "Sort each state into Central Lowland or Great Plains.",
+              "groups": {
+                "Central Lowland": [
+                  "Illinois",
+                  "Indiana",
+                  "Iowa",
+                  "Michigan",
+                  "Minnesota",
+                  "Missouri",
+                  "Ohio",
+                  "Wisconsin"
+                ],
+                "Great Plains": [
+                  "western North Dakota",
+                  "South Dakota",
+                  "Nebraska",
+                  "Kansas",
+                  "Oklahoma"
+                ]
+              },
+              "tapToHear": "Sort each state into Central Lowland or Great Plains.",
+              "topic": "the-midwest"
+            },
+            {
+              "format": "matching",
+              "subject": "Science",
+              "skill": "astronomers and contributions",
+              "prompt": "Match each astronomer to his contribution.",
+              "pairs": [
+                [
+                  "Ptolemy",
+                  "geocentric theory"
+                ],
+                [
+                  "Copernicus",
+                  "heliocentric theory; \"On the Revolutions of the Heavenly Bodies\""
+                ],
+                [
+                  "Tycho Brahe",
+                  "very accurate naked-eye data; about 1,000 stars mapped"
+                ],
+                [
+                  "Kepler",
+                  "planets move in an ellipse with the sun at a focus"
+                ],
+                [
+                  "Galileo",
+                  "first to use a telescope for astronomy"
+                ],
+                [
+                  "Newton",
+                  "Law of Universal Gravitation; first reflecting telescope"
+                ]
+              ],
+              "tapToHear": "Match each astronomer to his contribution.",
+              "topic": "astronomers"
+            },
+            {
+              "format": "sorting",
+              "subject": "Language Arts",
+              "skill": "complete subject vs complete predicate",
+              "prompt": "Sort each part of \"Three hungry goats climbed the rocky hill\" into Complete subject or Complete predicate.",
+              "groups": {
+                "Complete subject": [
+                  "Three hungry goats"
+                ],
+                "Complete predicate": [
+                  "climbed the rocky hill"
+                ]
+              },
+              "tapToHear": "Sort each part of \"Three hungry goats climbed the rocky hill\" into Complete subject or Complete predicate.",
+              "topic": "structure-subject-and-predicate"
+            },
+            {
+              "format": "build_it",
+              "subject": "Mathematics",
+              "skill": "discount steps",
+              "prompt": "Build the discount steps in order.",
+              "stepsInOrder": [
+                "discount = original price × decimal off",
+                "sale price = original price − discount"
+              ],
+              "fading": [
+                "all steps shown, put in order",
+                "first step shown",
+                "no steps shown"
+              ],
+              "tapToHear": "Build the discount steps in order.",
+              "topic": "using-decimals"
+            }
+          ],
+          "itemCount": 10
+        },
+        "problemSolving": {
+          "label": "Problem solving",
+          "goal": "modest daily goal (set at launch)",
+          "stepRules": {
+            "layout": "Full worked layout stays on screen and fills in as the student goes; current step highlighted.",
+            "wrongStepBlocks": true,
+            "firstMiss": "hint + retry (same step)",
+            "secondMiss": "show that step's correct value with a one-line reason; student types it in before continuing",
+            "afterHelpedStep": "fresh look-alike problem afterward; skill returns in 1-2 days",
+            "correctedValueCarriesForward": true,
+            "basicFactSlip": "a basic-fact slip inside a procedure goes to the Facts drill, not against the procedure skill",
+            "freshNumbers": "every appearance, including retries and review",
+            "ramp": "easy -> medium -> tricky (IXL-inspired), no score point drops"
+          },
+          "items": [
+            {
+              "subject": "Mathematics",
+              "skill": "terminating decimal → fraction in lowest terms",
+              "level": "easy",
+              "prompt": "Write 0.85 as a fraction in lowest terms.",
+              "steps": [
+                {
+                  "step": "Place value",
+                  "answer": "85/100",
+                  "hint": "Hundredths.",
+                  "reasonIfShown": "Two digits after the decimal."
+                },
+                {
+                  "step": "Divide by the GCF",
+                  "answer": "17/20",
+                  "hint": "GCF of 85 and 100 is 5.",
+                  "reasonIfShown": "Reduce until no common factor is left."
+                },
+                {
+                  "step": "Divide back to check",
+                  "answer": "0.85",
+                  "hint": "17 ÷ 20.",
+                  "reasonIfShown": "Must give the original decimal."
+                }
+              ],
+              "answer": "17/20",
+              "mode": "step_by_step",
+              "source": "missed skill Dec 18",
+              "topic": "terminating-and-repeating-decimals"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "decimal → fraction in lowest terms (thousandths)",
+              "level": "medium",
+              "prompt": "Write 0.456 as a fraction in lowest terms.",
+              "steps": [
+                {
+                  "step": "Place value",
+                  "answer": "456/1000",
+                  "hint": "Thousandths.",
+                  "reasonIfShown": "Three digits after the decimal."
+                },
+                {
+                  "step": "Divide by the GCF",
+                  "answer": "57/125",
+                  "hint": "GCF of 456 and 1,000 is 8.",
+                  "reasonIfShown": "Keep reducing to lowest terms."
+                },
+                {
+                  "step": "Divide back to check",
+                  "answer": "0.456",
+                  "hint": "57 ÷ 125.",
+                  "reasonIfShown": "Must give the original decimal."
+                }
+              ],
+              "answer": "57/125",
+              "mode": "step_by_step",
+              "source": "missed skill Dec 18",
+              "topic": "terminating-and-repeating-decimals"
+            },
+            {
+              "format": "labeling",
+              "subject": "Language Arts",
+              "skill": "identify simple subject and verb",
+              "prompt": "Label the simple subject and the simple predicate (verb) in: \"My older sister baked fresh bread.\"",
+              "labels": [
+                {
+                  "part": "sister",
+                  "label": "simple subject"
+                },
+                {
+                  "part": "baked",
+                  "label": "simple predicate (verb)"
+                }
+              ],
+              "tapToHear": "Label the simple subject and the simple predicate (verb) in: \"My older sister baked fresh bread.\"",
+              "topic": "structure-subject-and-predicate"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "discount and sale price",
+              "level": "easy",
+              "prompt": "A $28.00 book is 1/4 off. Find the sale price.",
+              "steps": [
+                {
+                  "step": "Write the fraction off as a decimal",
+                  "answer": "0.25",
+                  "hint": "1/4 = 0.25.",
+                  "reasonIfShown": "Same form makes multiplying easy."
+                },
+                {
+                  "step": "discount = original × decimal off",
+                  "answer": "7.00",
+                  "hint": "28 × 0.25.",
+                  "reasonIfShown": "One-fourth of 28 is 7."
+                },
+                {
+                  "step": "sale price = original − discount",
+                  "answer": "21.00",
+                  "hint": "28 − 7.",
+                  "reasonIfShown": "Subtract the discount from the original price."
+                }
+              ],
+              "answer": "$21.00",
+              "mode": "step_by_step",
+              "topic": "using-decimals"
+            },
+            {
+              "format": "tap_choice",
+              "subject": "History & Geography",
+              "skill": "Great Basin",
+              "prompt": "Why does water in the Great Basin not reach the ocean?",
+              "answer": "The Great Basin is surrounded by higher land, so water is trapped and evaporates.",
+              "rubric": [
+                "answer",
+                "reason",
+                "unit detail"
+              ],
+              "tapToHear": "Why does water in the Great Basin not reach the ocean?",
+              "topic": "the-west",
+              "originalFormat": "explain_why",
+              "choices": [
+                "The Great Basin is surrounded by higher land, so water is trapped and evaporates.",
+                "The Great Basin slopes toward the Pacific, so its rivers flow quickly to the ocean.",
+                "The Great Basin is covered in ice, so its water stays frozen all year."
+              ],
+              "correctIndex": 0
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "mixed number → decimal",
+              "level": "medium",
+              "prompt": "Write 4 3/8 as a decimal.",
+              "steps": [
+                {
+                  "step": "Keep the whole-number part",
+                  "answer": "4",
+                  "hint": "The whole number stays in front.",
+                  "reasonIfShown": "Only the fraction part is divided."
+                },
+                {
+                  "step": "Divide the fraction part",
+                  "answer": "0.375",
+                  "hint": "3 ÷ 8 = 0.375.",
+                  "reasonIfShown": "3/8 = 0.375."
+                },
+                {
+                  "step": "Put them together",
+                  "answer": "4.375",
+                  "hint": "Whole number + decimal part.",
+                  "reasonIfShown": "4 + 0.375 = 4.375."
+                }
+              ],
+              "answer": "4.375",
+              "mode": "step_by_step",
+              "topic": "fractions-as-decimals"
+            }
+          ],
+          "itemCount": 6
+        }
+      },
+      "catechismAndScripture": {
+        "label": "Bible & Catechism",
+        "note": "separate section; content from CATECHISM-PLAN.md / SCRIPTURE-MEMORY-PLAN.md"
+      },
+      "sessionRules": {
+        "timer": false,
+        "softCapMinutes": 20,
+        "overtimeMinutes": 10,
+        "hardStopMinutes": 30,
+        "unfinishedCarryOver": "unfinished items go first next day"
+      }
+    },
+    {
+      "date": "2027-01-06",
+      "weekday": "Wednesday",
+      "todaysLessons": {
+        "label": "Today's Lessons",
+        "organizedBy": "today's Monarch lessons/subjects",
+        "groups": [
+          {
+            "subject": "Language Arts",
+            "course": "Language Arts 7th Grade",
+            "monarchLesson": "Patterns: S/V, S/V/DO, S/V/DO/IO",
+            "topicFile": "topics/isaiah/patterns-s-v-s-v-do-s-v-do-io.json",
+            "screenCount": 4,
+            "monarchCheckoff": true
+          },
+          {
+            "subject": "Mathematics",
+            "course": "Mathematics 700 Fundamentals",
+            "monarchLesson": "Scientific Notation",
+            "topicFile": "topics/isaiah/scientific-notation.json",
+            "screenCount": 4,
+            "monarchCheckoff": true
+          }
+        ]
+      },
+      "dailyReview": {
+        "label": "Daily Review",
+        "mixed": true,
+        "topicsIncluded": [
+          "terminating-and-repeating-decimals",
+          "fractions-as-decimals",
+          "the-midwest",
+          "astronomers",
+          "structure-subject-and-predicate",
+          "using-decimals",
+          "the-west",
+          "patterns-s-v-s-v-do-s-v-do-io",
+          "scientific-notation"
+        ],
+        "facts": {
+          "label": "Facts",
+          "goal": "modest daily goal (set at launch)",
+          "items": [
+            {
+              "format": "build_it",
+              "subject": "Mathematics",
+              "skill": "decimal → fraction lowest terms steps",
+              "prompt": "Build Monarch's steps for turning a terminating decimal into a fraction in lowest terms.",
+              "stepsInOrder": [
+                "Read the decimal by its place value (digits after the decimal = numerator; farthest place value = denominator)",
+                "Reduce: find the GCF of numerator and denominator and divide both by it",
+                "Mixed number: whole part stays; convert only the decimal part"
+              ],
+              "memoryAid": "Place value writes it • GCF shrinks it • Divide back to check it.",
+              "tapToHear": "Build Monarch's steps for turning a terminating decimal into a fraction in lowest terms.",
+              "topic": "terminating-and-repeating-decimals"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Mathematics",
+              "skill": "four vocabulary terms",
+              "prompt": "What is a rational number?",
+              "answer": "a number that can be written as a ratio in fraction form",
+              "tapToHear": "What is a rational number?",
+              "topic": "terminating-and-repeating-decimals"
+            },
+            {
+              "format": "matching",
+              "subject": "Mathematics",
+              "skill": "scientific notation vocabulary",
+              "prompt": "Match each term to its definition.",
+              "pairs": [
+                [
+                  "scientific notation",
+                  "the method of writing very large numbers as a number greater than or equal to 1 but less than 10, times a power of 10"
+                ],
+                [
+                  "standard notation",
+                  "a number written out using digits"
+                ]
+              ],
+              "tapToHear": "Match each term to its definition.",
+              "topic": "scientific-notation"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Mathematics",
+              "skill": "vinculum",
+              "prompt": "Before looking at choices, say what a vinculum is.",
+              "answer": "a horizontal bar used in mathematical notation; in fractions it separates numerator from denominator, in repeating decimals it marks the repeating digits",
+              "choices": [
+                "a horizontal bar used in mathematical notation",
+                "a division remainder",
+                "a decimal point",
+                "a mixed number"
+              ],
+              "tapToHear": "Before looking at choices, say what a vinculum is.",
+              "topic": "fractions-as-decimals"
+            },
+            {
+              "format": "sorting",
+              "subject": "History & Geography",
+              "skill": "Central Lowland vs Great Plains",
+              "prompt": "Sort each state into Central Lowland or Great Plains.",
+              "groups": {
+                "Central Lowland": [
+                  "Illinois",
+                  "Indiana",
+                  "Iowa",
+                  "Michigan",
+                  "Minnesota",
+                  "Missouri",
+                  "Ohio",
+                  "Wisconsin"
+                ],
+                "Great Plains": [
+                  "western North Dakota",
+                  "South Dakota",
+                  "Nebraska",
+                  "Kansas",
+                  "Oklahoma"
+                ]
+              },
+              "tapToHear": "Sort each state into Central Lowland or Great Plains.",
+              "topic": "the-midwest"
+            },
+            {
+              "format": "matching",
+              "subject": "Science",
+              "skill": "astronomers and contributions",
+              "prompt": "Match each astronomer to his contribution.",
+              "pairs": [
+                [
+                  "Ptolemy",
+                  "geocentric theory"
+                ],
+                [
+                  "Copernicus",
+                  "heliocentric theory; \"On the Revolutions of the Heavenly Bodies\""
+                ],
+                [
+                  "Tycho Brahe",
+                  "very accurate naked-eye data; about 1,000 stars mapped"
+                ],
+                [
+                  "Kepler",
+                  "planets move in an ellipse with the sun at a focus"
+                ],
+                [
+                  "Galileo",
+                  "first to use a telescope for astronomy"
+                ],
+                [
+                  "Newton",
+                  "Law of Universal Gravitation; first reflecting telescope"
+                ]
+              ],
+              "tapToHear": "Match each astronomer to his contribution.",
+              "topic": "astronomers"
+            },
+            {
+              "format": "sorting",
+              "subject": "Language Arts",
+              "skill": "complete subject vs complete predicate",
+              "prompt": "Sort each part of \"Three hungry goats climbed the rocky hill\" into Complete subject or Complete predicate.",
+              "groups": {
+                "Complete subject": [
+                  "Three hungry goats"
+                ],
+                "Complete predicate": [
+                  "climbed the rocky hill"
+                ]
+              },
+              "tapToHear": "Sort each part of \"Three hungry goats climbed the rocky hill\" into Complete subject or Complete predicate.",
+              "topic": "structure-subject-and-predicate"
+            },
+            {
+              "format": "build_it",
+              "subject": "Mathematics",
+              "skill": "discount steps",
+              "prompt": "Build the discount steps in order.",
+              "stepsInOrder": [
+                "discount = original price × decimal off",
+                "sale price = original price − discount"
+              ],
+              "fading": [
+                "all steps shown, put in order",
+                "first step shown",
+                "no steps shown"
+              ],
+              "tapToHear": "Build the discount steps in order.",
+              "topic": "using-decimals"
+            },
+            {
+              "format": "matching",
+              "subject": "History & Geography",
+              "skill": "Western rivers",
+              "prompt": "Match each river to its fact.",
+              "pairs": [
+                [
+                  "Columbia",
+                  "Grand Coulee Dam"
+                ],
+                [
+                  "Snake",
+                  "Hells Canyon, deepest in North America"
+                ],
+                [
+                  "Colorado",
+                  "Grand Canyon"
+                ],
+                [
+                  "Sacramento",
+                  "Gold Rush"
+                ],
+                [
+                  "Yukon",
+                  "Alaska"
+                ]
+              ],
+              "tapToHear": "Match each river to its fact.",
+              "topic": "the-west"
+            },
+            {
+              "format": "sorting",
+              "subject": "Language Arts",
+              "skill": "sentence patterns",
+              "prompt": "Sort each sentence by pattern: S-V, S-V-DO, or S-V-IO-DO.",
+              "groups": {
+                "S-V": [
+                  "The baby slept.",
+                  "Behind the barn stood a red tractor."
+                ],
+                "S-V-DO": [
+                  "Lena painted a mural."
+                ],
+                "S-V-IO-DO": [
+                  "Grandpa told us a story.",
+                  "I made my brother a sandwich."
+                ]
+              },
+              "tapToHear": "Sort each sentence by pattern: S-V, S-V-DO, or S-V-IO-DO.",
+              "topic": "patterns-s-v-s-v-do-s-v-do-io"
+            }
+          ],
+          "itemCount": 10
+        },
+        "problemSolving": {
+          "label": "Problem solving",
+          "goal": "modest daily goal (set at launch)",
+          "stepRules": {
+            "layout": "Full worked layout stays on screen and fills in as the student goes; current step highlighted.",
+            "wrongStepBlocks": true,
+            "firstMiss": "hint + retry (same step)",
+            "secondMiss": "show that step's correct value with a one-line reason; student types it in before continuing",
+            "afterHelpedStep": "fresh look-alike problem afterward; skill returns in 1-2 days",
+            "correctedValueCarriesForward": true,
+            "basicFactSlip": "a basic-fact slip inside a procedure goes to the Facts drill, not against the procedure skill",
+            "freshNumbers": "every appearance, including retries and review",
+            "ramp": "easy -> medium -> tricky (IXL-inspired), no score point drops"
+          },
+          "items": [
+            {
+              "subject": "Mathematics",
+              "skill": "terminating decimal → fraction in lowest terms",
+              "level": "easy",
+              "prompt": "Write 0.85 as a fraction in lowest terms.",
+              "steps": [
+                {
+                  "step": "Place value",
+                  "answer": "85/100",
+                  "hint": "Hundredths.",
+                  "reasonIfShown": "Two digits after the decimal."
+                },
+                {
+                  "step": "Divide by the GCF",
+                  "answer": "17/20",
+                  "hint": "GCF of 85 and 100 is 5.",
+                  "reasonIfShown": "Reduce until no common factor is left."
+                },
+                {
+                  "step": "Divide back to check",
+                  "answer": "0.85",
+                  "hint": "17 ÷ 20.",
+                  "reasonIfShown": "Must give the original decimal."
+                }
+              ],
+              "answer": "17/20",
+              "mode": "step_by_step",
+              "source": "missed skill Dec 18",
+              "topic": "terminating-and-repeating-decimals"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "decimal → fraction in lowest terms (thousandths)",
+              "level": "medium",
+              "prompt": "Write 0.456 as a fraction in lowest terms.",
+              "steps": [
+                {
+                  "step": "Place value",
+                  "answer": "456/1000",
+                  "hint": "Thousandths.",
+                  "reasonIfShown": "Three digits after the decimal."
+                },
+                {
+                  "step": "Divide by the GCF",
+                  "answer": "57/125",
+                  "hint": "GCF of 456 and 1,000 is 8.",
+                  "reasonIfShown": "Keep reducing to lowest terms."
+                },
+                {
+                  "step": "Divide back to check",
+                  "answer": "0.456",
+                  "hint": "57 ÷ 125.",
+                  "reasonIfShown": "Must give the original decimal."
+                }
+              ],
+              "answer": "57/125",
+              "mode": "step_by_step",
+              "source": "missed skill Dec 18",
+              "topic": "terminating-and-repeating-decimals"
+            },
+            {
+              "format": "labeling",
+              "subject": "Language Arts",
+              "skill": "label S, V, IO, DO",
+              "prompt": "Label each part: \"The teacher gave the class a quiz.\"",
+              "labels": [
+                {
+                  "part": "teacher",
+                  "label": "S"
+                },
+                {
+                  "part": "gave",
+                  "label": "V"
+                },
+                {
+                  "part": "class",
+                  "label": "IO"
+                },
+                {
+                  "part": "quiz",
+                  "label": "DO"
+                }
+              ],
+              "tapToHear": "Label each part: \"The teacher gave the class a quiz.\"",
+              "topic": "patterns-s-v-s-v-do-s-v-do-io"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "scientific → standard",
+              "level": "easy",
+              "prompt": "Write 3.07 × 10^4 in standard notation.",
+              "steps": [
+                {
+                  "step": "Read the exponent",
+                  "answer": "4",
+                  "hint": "The exponent tells how many places to move.",
+                  "reasonIfShown": "Exponent 4 → 4 places."
+                },
+                {
+                  "step": "Move the decimal right, add zeros as needed",
+                  "answer": "30700",
+                  "hint": "3.07 → 30,700.",
+                  "reasonIfShown": "Moving right makes the number bigger."
+                }
+              ],
+              "answer": "30,700",
+              "mode": "step_by_step",
+              "topic": "scientific-notation"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "mixed number → decimal",
+              "level": "medium",
+              "prompt": "Write 4 3/8 as a decimal.",
+              "steps": [
+                {
+                  "step": "Keep the whole-number part",
+                  "answer": "4",
+                  "hint": "The whole number stays in front.",
+                  "reasonIfShown": "Only the fraction part is divided."
+                },
+                {
+                  "step": "Divide the fraction part",
+                  "answer": "0.375",
+                  "hint": "3 ÷ 8 = 0.375.",
+                  "reasonIfShown": "3/8 = 0.375."
+                },
+                {
+                  "step": "Put them together",
+                  "answer": "4.375",
+                  "hint": "Whole number + decimal part.",
+                  "reasonIfShown": "4 + 0.375 = 4.375."
+                }
+              ],
+              "answer": "4.375",
+              "mode": "step_by_step",
+              "topic": "fractions-as-decimals"
+            },
+            {
+              "format": "tap_choice",
+              "subject": "History & Geography",
+              "skill": "rain shadow",
+              "prompt": "Why are the Great Plains dry?",
+              "answer": "They lie in the rain shadow of the Rocky Mountains.",
+              "rubric": [
+                "answer",
+                "reason",
+                "unit detail"
+              ],
+              "tapToHear": "Why are the Great Plains dry?",
+              "topic": "the-midwest",
+              "originalFormat": "explain_why",
+              "choices": [
+                "They lie on the coast, where ocean winds blow the rain away.",
+                "They lie in the rain shadow of the Rocky Mountains.",
+                "They are too far north for moist air to reach them."
+              ],
+              "correctIndex": 1
+            }
+          ],
+          "itemCount": 6
+        }
+      },
+      "catechismAndScripture": {
+        "label": "Bible & Catechism",
+        "note": "separate section; content from CATECHISM-PLAN.md / SCRIPTURE-MEMORY-PLAN.md"
+      },
+      "sessionRules": {
+        "timer": false,
+        "softCapMinutes": 20,
+        "overtimeMinutes": 10,
+        "hardStopMinutes": 30,
+        "unfinishedCarryOver": "unfinished items go first next day"
+      }
+    },
+    {
+      "date": "2027-01-07",
+      "weekday": "Thursday",
+      "todaysLessons": {
+        "label": "Today's Lessons",
+        "organizedBy": "today's Monarch lessons/subjects",
+        "groups": [
+          {
+            "subject": "Language Arts",
+            "course": "Language Arts 7th Grade",
+            "monarchLesson": "Patterns: S/LV/PN, S/LV/PA",
+            "topicFile": "topics/isaiah/patterns-s-lv-pn-s-lv-pa.json",
+            "screenCount": 4,
+            "monarchCheckoff": true
+          },
+          {
+            "subject": "Mathematics",
+            "course": "Mathematics 700 Fundamentals",
+            "monarchLesson": "The Metric System",
+            "topicFile": "topics/isaiah/the-metric-system.json",
+            "screenCount": 4,
+            "monarchCheckoff": true
+          }
+        ]
+      },
+      "dailyReview": {
+        "label": "Daily Review",
+        "mixed": true,
+        "topicsIncluded": [
+          "terminating-and-repeating-decimals",
+          "fractions-as-decimals",
+          "the-midwest",
+          "astronomers",
+          "structure-subject-and-predicate",
+          "using-decimals",
+          "the-west",
+          "patterns-s-v-s-v-do-s-v-do-io",
+          "scientific-notation",
+          "patterns-s-lv-pn-s-lv-pa",
+          "the-metric-system"
+        ],
+        "facts": {
+          "label": "Facts",
+          "goal": "modest daily goal (set at launch)",
+          "items": [
+            {
+              "format": "build_it",
+              "subject": "Mathematics",
+              "skill": "decimal → fraction lowest terms steps",
+              "prompt": "Build Monarch's steps for turning a terminating decimal into a fraction in lowest terms.",
+              "stepsInOrder": [
+                "Read the decimal by its place value (digits after the decimal = numerator; farthest place value = denominator)",
+                "Reduce: find the GCF of numerator and denominator and divide both by it",
+                "Mixed number: whole part stays; convert only the decimal part"
+              ],
+              "memoryAid": "Place value writes it • GCF shrinks it • Divide back to check it.",
+              "tapToHear": "Build Monarch's steps for turning a terminating decimal into a fraction in lowest terms.",
+              "topic": "terminating-and-repeating-decimals"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Mathematics",
+              "skill": "four vocabulary terms",
+              "prompt": "What is a rational number?",
+              "answer": "a number that can be written as a ratio in fraction form",
+              "tapToHear": "What is a rational number?",
+              "topic": "terminating-and-repeating-decimals"
+            },
+            {
+              "format": "sorting",
+              "subject": "History & Geography",
+              "skill": "Central Lowland vs Great Plains",
+              "prompt": "Sort each state into Central Lowland or Great Plains.",
+              "groups": {
+                "Central Lowland": [
+                  "Illinois",
+                  "Indiana",
+                  "Iowa",
+                  "Michigan",
+                  "Minnesota",
+                  "Missouri",
+                  "Ohio",
+                  "Wisconsin"
+                ],
+                "Great Plains": [
+                  "western North Dakota",
+                  "South Dakota",
+                  "Nebraska",
+                  "Kansas",
+                  "Oklahoma"
+                ]
+              },
+              "tapToHear": "Sort each state into Central Lowland or Great Plains.",
+              "topic": "the-midwest"
+            },
+            {
+              "format": "matching",
+              "subject": "Science",
+              "skill": "astronomers and contributions",
+              "prompt": "Match each astronomer to his contribution.",
+              "pairs": [
+                [
+                  "Ptolemy",
+                  "geocentric theory"
+                ],
+                [
+                  "Copernicus",
+                  "heliocentric theory; \"On the Revolutions of the Heavenly Bodies\""
+                ],
+                [
+                  "Tycho Brahe",
+                  "very accurate naked-eye data; about 1,000 stars mapped"
+                ],
+                [
+                  "Kepler",
+                  "planets move in an ellipse with the sun at a focus"
+                ],
+                [
+                  "Galileo",
+                  "first to use a telescope for astronomy"
+                ],
+                [
+                  "Newton",
+                  "Law of Universal Gravitation; first reflecting telescope"
+                ]
+              ],
+              "tapToHear": "Match each astronomer to his contribution.",
+              "topic": "astronomers"
+            },
+            {
+              "format": "sorting",
+              "subject": "Language Arts",
+              "skill": "complete subject vs complete predicate",
+              "prompt": "Sort each part of \"Three hungry goats climbed the rocky hill\" into Complete subject or Complete predicate.",
+              "groups": {
+                "Complete subject": [
+                  "Three hungry goats"
+                ],
+                "Complete predicate": [
+                  "climbed the rocky hill"
+                ]
+              },
+              "tapToHear": "Sort each part of \"Three hungry goats climbed the rocky hill\" into Complete subject or Complete predicate.",
+              "topic": "structure-subject-and-predicate"
+            },
+            {
+              "format": "build_it",
+              "subject": "Mathematics",
+              "skill": "discount steps",
+              "prompt": "Build the discount steps in order.",
+              "stepsInOrder": [
+                "discount = original price × decimal off",
+                "sale price = original price − discount"
+              ],
+              "fading": [
+                "all steps shown, put in order",
+                "first step shown",
+                "no steps shown"
+              ],
+              "tapToHear": "Build the discount steps in order.",
+              "topic": "using-decimals"
+            },
+            {
+              "format": "matching",
+              "subject": "History & Geography",
+              "skill": "Western rivers",
+              "prompt": "Match each river to its fact.",
+              "pairs": [
+                [
+                  "Columbia",
+                  "Grand Coulee Dam"
+                ],
+                [
+                  "Snake",
+                  "Hells Canyon, deepest in North America"
+                ],
+                [
+                  "Colorado",
+                  "Grand Canyon"
+                ],
+                [
+                  "Sacramento",
+                  "Gold Rush"
+                ],
+                [
+                  "Yukon",
+                  "Alaska"
+                ]
+              ],
+              "tapToHear": "Match each river to its fact.",
+              "topic": "the-west"
+            },
+            {
+              "format": "sorting",
+              "subject": "Language Arts",
+              "skill": "sentence patterns",
+              "prompt": "Sort each sentence by pattern: S-V, S-V-DO, or S-V-IO-DO.",
+              "groups": {
+                "S-V": [
+                  "The baby slept.",
+                  "Behind the barn stood a red tractor."
+                ],
+                "S-V-DO": [
+                  "Lena painted a mural."
+                ],
+                "S-V-IO-DO": [
+                  "Grandpa told us a story.",
+                  "I made my brother a sandwich."
+                ]
+              },
+              "tapToHear": "Sort each sentence by pattern: S-V, S-V-DO, or S-V-IO-DO.",
+              "topic": "patterns-s-v-s-v-do-s-v-do-io"
+            },
+            {
+              "format": "build_it",
+              "subject": "Mathematics",
+              "skill": "standard → scientific steps",
+              "prompt": "Build Monarch's 3 steps for standard → scientific notation.",
+              "stepsInOrder": [
+                "Move the decimal directly after the first digit",
+                "Count the places moved = exponent",
+                "Drop trailing zeros only"
+              ],
+              "monarchExactWording": true,
+              "tapToHear": "Build Monarch's 3 steps for standard → scientific notation.",
+              "topic": "scientific-notation"
+            },
+            {
+              "format": "sorting",
+              "subject": "Language Arts",
+              "skill": "PN vs PA",
+              "prompt": "Sort the underlined word by type: predicate noun or predicate adjective.",
+              "groups": {
+                "Predicate noun": [
+                  "My aunt is a [pilot].",
+                  "Whales are [mammals]."
+                ],
+                "Predicate adjective": [
+                  "The lake looks [cold].",
+                  "These apples taste [sweet]."
+                ]
+              },
+              "tapToHear": "Sort the underlined word by type: predicate noun or predicate adjective.",
+              "topic": "patterns-s-lv-pn-s-lv-pa"
+            }
+          ],
+          "itemCount": 10
+        },
+        "problemSolving": {
+          "label": "Problem solving",
+          "goal": "modest daily goal (set at launch)",
+          "stepRules": {
+            "layout": "Full worked layout stays on screen and fills in as the student goes; current step highlighted.",
+            "wrongStepBlocks": true,
+            "firstMiss": "hint + retry (same step)",
+            "secondMiss": "show that step's correct value with a one-line reason; student types it in before continuing",
+            "afterHelpedStep": "fresh look-alike problem afterward; skill returns in 1-2 days",
+            "correctedValueCarriesForward": true,
+            "basicFactSlip": "a basic-fact slip inside a procedure goes to the Facts drill, not against the procedure skill",
+            "freshNumbers": "every appearance, including retries and review",
+            "ramp": "easy -> medium -> tricky (IXL-inspired), no score point drops"
+          },
+          "items": [
+            {
+              "subject": "Mathematics",
+              "skill": "terminating decimal → fraction in lowest terms",
+              "level": "easy",
+              "prompt": "Write 0.85 as a fraction in lowest terms.",
+              "steps": [
+                {
+                  "step": "Place value",
+                  "answer": "85/100",
+                  "hint": "Hundredths.",
+                  "reasonIfShown": "Two digits after the decimal."
+                },
+                {
+                  "step": "Divide by the GCF",
+                  "answer": "17/20",
+                  "hint": "GCF of 85 and 100 is 5.",
+                  "reasonIfShown": "Reduce until no common factor is left."
+                },
+                {
+                  "step": "Divide back to check",
+                  "answer": "0.85",
+                  "hint": "17 ÷ 20.",
+                  "reasonIfShown": "Must give the original decimal."
+                }
+              ],
+              "answer": "17/20",
+              "mode": "step_by_step",
+              "source": "missed skill Dec 18",
+              "topic": "terminating-and-repeating-decimals"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "decimal → fraction in lowest terms (thousandths)",
+              "level": "medium",
+              "prompt": "Write 0.456 as a fraction in lowest terms.",
+              "steps": [
+                {
+                  "step": "Place value",
+                  "answer": "456/1000",
+                  "hint": "Thousandths.",
+                  "reasonIfShown": "Three digits after the decimal."
+                },
+                {
+                  "step": "Divide by the GCF",
+                  "answer": "57/125",
+                  "hint": "GCF of 456 and 1,000 is 8.",
+                  "reasonIfShown": "Keep reducing to lowest terms."
+                },
+                {
+                  "step": "Divide back to check",
+                  "answer": "0.456",
+                  "hint": "57 ÷ 125.",
+                  "reasonIfShown": "Must give the original decimal."
+                }
+              ],
+              "answer": "57/125",
+              "mode": "step_by_step",
+              "source": "missed skill Dec 18",
+              "topic": "terminating-and-repeating-decimals"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "metric conversion, larger → smaller",
+              "level": "easy",
+              "prompt": "Convert 5.3 m to centimeters.",
+              "steps": [
+                {
+                  "step": "Count steps in the prefix table",
+                  "answer": "2",
+                  "hint": "m → dm → cm.",
+                  "reasonIfShown": "Each step is one decimal place."
+                },
+                {
+                  "step": "Direction: larger to smaller → multiply",
+                  "answer": "right 2",
+                  "hint": "Decimal moves right.",
+                  "reasonIfShown": "Smaller units need more of them."
+                },
+                {
+                  "step": "Move the decimal",
+                  "answer": "530",
+                  "hint": "5.3 → 530.",
+                  "reasonIfShown": "Two places right."
+                }
+              ],
+              "answer": "530 cm",
+              "mode": "step_by_step",
+              "topic": "the-metric-system"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "mixed number → decimal",
+              "level": "medium",
+              "prompt": "Write 4 3/8 as a decimal.",
+              "steps": [
+                {
+                  "step": "Keep the whole-number part",
+                  "answer": "4",
+                  "hint": "The whole number stays in front.",
+                  "reasonIfShown": "Only the fraction part is divided."
+                },
+                {
+                  "step": "Divide the fraction part",
+                  "answer": "0.375",
+                  "hint": "3 ÷ 8 = 0.375.",
+                  "reasonIfShown": "3/8 = 0.375."
+                },
+                {
+                  "step": "Put them together",
+                  "answer": "4.375",
+                  "hint": "Whole number + decimal part.",
+                  "reasonIfShown": "4 + 0.375 = 4.375."
+                }
+              ],
+              "answer": "4.375",
+              "mode": "step_by_step",
+              "topic": "fractions-as-decimals"
+            },
+            {
+              "format": "tap_choice",
+              "subject": "History & Geography",
+              "skill": "rain shadow",
+              "prompt": "Why are the Great Plains dry?",
+              "answer": "They lie in the rain shadow of the Rocky Mountains.",
+              "rubric": [
+                "answer",
+                "reason",
+                "unit detail"
+              ],
+              "tapToHear": "Why are the Great Plains dry?",
+              "topic": "the-midwest",
+              "originalFormat": "explain_why",
+              "choices": [
+                "They lie on the coast, where ocean winds blow the rain away.",
+                "They are too far north for moist air to reach them.",
+                "They lie in the rain shadow of the Rocky Mountains."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "format": "tap_choice",
+              "subject": "Science",
+              "skill": "gravitation",
+              "prompt": "How does distance affect gravitation?",
+              "answer": "Every object pulls every other, and the farther apart they are, the weaker the pull.",
+              "rubric": [
+                "answer",
+                "reason"
+              ],
+              "tapToHear": "How does distance affect gravitation?",
+              "topic": "astronomers",
+              "originalFormat": "explain_why",
+              "choices": [
+                "Every object pulls every other, and the farther apart they are, the weaker the pull.",
+                "Every object pulls every other, and the farther apart they are, the stronger the pull.",
+                "Only very large objects pull on other objects, and distance does not change the pull."
+              ],
+              "correctIndex": 0
+            }
+          ],
+          "itemCount": 6
+        }
+      },
+      "catechismAndScripture": {
+        "label": "Bible & Catechism",
+        "note": "separate section; content from CATECHISM-PLAN.md / SCRIPTURE-MEMORY-PLAN.md"
+      },
+      "sessionRules": {
+        "timer": false,
+        "softCapMinutes": 20,
+        "overtimeMinutes": 10,
+        "hardStopMinutes": 30,
+        "unfinishedCarryOver": "unfinished items go first next day"
+      }
+    },
+    {
+      "date": "2027-01-08",
+      "weekday": "Friday",
+      "todaysLessons": {
+        "label": "Today's Lessons",
+        "organizedBy": "today's Monarch lessons/subjects",
+        "groups": []
+      },
+      "dailyReview": {
+        "label": "Daily Review",
+        "mixed": true,
+        "topicsIncluded": [
+          "terminating-and-repeating-decimals",
+          "fractions-as-decimals",
+          "the-midwest",
+          "astronomers",
+          "structure-subject-and-predicate",
+          "using-decimals",
+          "the-west",
+          "patterns-s-v-s-v-do-s-v-do-io",
+          "scientific-notation",
+          "patterns-s-lv-pn-s-lv-pa",
+          "the-metric-system"
+        ],
+        "facts": {
+          "label": "Facts",
+          "goal": "modest daily goal (set at launch)",
+          "items": [
+            {
+              "format": "build_it",
+              "subject": "Mathematics",
+              "skill": "decimal → fraction lowest terms steps",
+              "prompt": "Build Monarch's steps for turning a terminating decimal into a fraction in lowest terms.",
+              "stepsInOrder": [
+                "Read the decimal by its place value (digits after the decimal = numerator; farthest place value = denominator)",
+                "Reduce: find the GCF of numerator and denominator and divide both by it",
+                "Mixed number: whole part stays; convert only the decimal part"
+              ],
+              "memoryAid": "Place value writes it • GCF shrinks it • Divide back to check it.",
+              "tapToHear": "Build Monarch's steps for turning a terminating decimal into a fraction in lowest terms.",
+              "topic": "terminating-and-repeating-decimals"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Mathematics",
+              "skill": "four vocabulary terms",
+              "prompt": "What is a rational number?",
+              "answer": "a number that can be written as a ratio in fraction form",
+              "tapToHear": "What is a rational number?",
+              "topic": "terminating-and-repeating-decimals"
+            },
+            {
+              "format": "matching",
+              "subject": "History & Geography",
+              "skill": "Western rivers",
+              "prompt": "Match each river to its fact.",
+              "pairs": [
+                [
+                  "Columbia",
+                  "Grand Coulee Dam"
+                ],
+                [
+                  "Snake",
+                  "Hells Canyon, deepest in North America"
+                ],
+                [
+                  "Colorado",
+                  "Grand Canyon"
+                ],
+                [
+                  "Sacramento",
+                  "Gold Rush"
+                ],
+                [
+                  "Yukon",
+                  "Alaska"
+                ]
+              ],
+              "tapToHear": "Match each river to its fact.",
+              "topic": "the-west"
+            },
+            {
+              "format": "sorting",
+              "subject": "Language Arts",
+              "skill": "sentence patterns",
+              "prompt": "Sort each sentence by pattern: S-V, S-V-DO, or S-V-IO-DO.",
+              "groups": {
+                "S-V": [
+                  "The baby slept.",
+                  "Behind the barn stood a red tractor."
+                ],
+                "S-V-DO": [
+                  "Lena painted a mural."
+                ],
+                "S-V-IO-DO": [
+                  "Grandpa told us a story.",
+                  "I made my brother a sandwich."
+                ]
+              },
+              "tapToHear": "Sort each sentence by pattern: S-V, S-V-DO, or S-V-IO-DO.",
+              "topic": "patterns-s-v-s-v-do-s-v-do-io"
+            },
+            {
+              "format": "build_it",
+              "subject": "Mathematics",
+              "skill": "standard → scientific steps",
+              "prompt": "Build Monarch's 3 steps for standard → scientific notation.",
+              "stepsInOrder": [
+                "Move the decimal directly after the first digit",
+                "Count the places moved = exponent",
+                "Drop trailing zeros only"
+              ],
+              "monarchExactWording": true,
+              "tapToHear": "Build Monarch's 3 steps for standard → scientific notation.",
+              "topic": "scientific-notation"
+            },
+            {
+              "format": "sorting",
+              "subject": "Language Arts",
+              "skill": "PN vs PA",
+              "prompt": "Sort the underlined word by type: predicate noun or predicate adjective.",
+              "groups": {
+                "Predicate noun": [
+                  "My aunt is a [pilot].",
+                  "Whales are [mammals]."
+                ],
+                "Predicate adjective": [
+                  "The lake looks [cold].",
+                  "These apples taste [sweet]."
+                ]
+              },
+              "tapToHear": "Sort the underlined word by type: predicate noun or predicate adjective.",
+              "topic": "patterns-s-lv-pn-s-lv-pa"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Mathematics",
+              "skill": "SI abbreviation",
+              "prompt": "What do the letters SI stand for?",
+              "answer": "International System of Units",
+              "tapToHear": "What do the letters SI stand for?",
+              "topic": "the-metric-system"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Mathematics",
+              "skill": "fraction = division",
+              "prompt": "True or false? To turn a fraction into a decimal, divide the denominator by the numerator.",
+              "answer": "False",
+              "fix": "Divide the numerator (dividend, inside the box) by the denominator (divisor).",
+              "tapToHear": "True or false? To turn a fraction into a decimal, divide the denominator by the numerator.",
+              "topic": "fractions-as-decimals"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "History & Geography",
+              "skill": "Great Lakes",
+              "prompt": "True or false? Lake Superior is the only Great Lake entirely in the United States.",
+              "answer": "False",
+              "fix": "Lake Michigan is the only Great Lake entirely in the United States; Lake Superior is the farthest north and largest.",
+              "tapToHear": "True or false? Lake Superior is the only Great Lake entirely in the United States.",
+              "topic": "the-midwest"
+            },
+            {
+              "format": "ordering",
+              "subject": "Science",
+              "skill": "order of astronomers",
+              "prompt": "Put the astronomers in time order.",
+              "items": [
+                "Newton",
+                "Ptolemy",
+                "Kepler",
+                "Copernicus",
+                "Galileo"
+              ],
+              "answer": [
+                "Ptolemy",
+                "Copernicus",
+                "Kepler",
+                "Galileo",
+                "Newton"
+              ],
+              "tapToHear": "Put the astronomers in time order.",
+              "topic": "astronomers"
+            }
+          ],
+          "itemCount": 10
+        },
+        "problemSolving": {
+          "label": "Problem solving",
+          "goal": "modest daily goal (set at launch)",
+          "stepRules": {
+            "layout": "Full worked layout stays on screen and fills in as the student goes; current step highlighted.",
+            "wrongStepBlocks": true,
+            "firstMiss": "hint + retry (same step)",
+            "secondMiss": "show that step's correct value with a one-line reason; student types it in before continuing",
+            "afterHelpedStep": "fresh look-alike problem afterward; skill returns in 1-2 days",
+            "correctedValueCarriesForward": true,
+            "basicFactSlip": "a basic-fact slip inside a procedure goes to the Facts drill, not against the procedure skill",
+            "freshNumbers": "every appearance, including retries and review",
+            "ramp": "easy -> medium -> tricky (IXL-inspired), no score point drops"
+          },
+          "items": [
+            {
+              "subject": "Mathematics",
+              "skill": "terminating decimal → fraction in lowest terms",
+              "level": "easy",
+              "prompt": "Write 0.85 as a fraction in lowest terms.",
+              "steps": [
+                {
+                  "step": "Place value",
+                  "answer": "85/100",
+                  "hint": "Hundredths.",
+                  "reasonIfShown": "Two digits after the decimal."
+                },
+                {
+                  "step": "Divide by the GCF",
+                  "answer": "17/20",
+                  "hint": "GCF of 85 and 100 is 5.",
+                  "reasonIfShown": "Reduce until no common factor is left."
+                },
+                {
+                  "step": "Divide back to check",
+                  "answer": "0.85",
+                  "hint": "17 ÷ 20.",
+                  "reasonIfShown": "Must give the original decimal."
+                }
+              ],
+              "answer": "17/20",
+              "mode": "step_by_step",
+              "source": "missed skill Dec 18",
+              "topic": "terminating-and-repeating-decimals"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "decimal → fraction in lowest terms (thousandths)",
+              "level": "medium",
+              "prompt": "Write 0.456 as a fraction in lowest terms.",
+              "steps": [
+                {
+                  "step": "Place value",
+                  "answer": "456/1000",
+                  "hint": "Thousandths.",
+                  "reasonIfShown": "Three digits after the decimal."
+                },
+                {
+                  "step": "Divide by the GCF",
+                  "answer": "57/125",
+                  "hint": "GCF of 456 and 1,000 is 8.",
+                  "reasonIfShown": "Keep reducing to lowest terms."
+                },
+                {
+                  "step": "Divide back to check",
+                  "answer": "0.456",
+                  "hint": "57 ÷ 125.",
+                  "reasonIfShown": "Must give the original decimal."
+                }
+              ],
+              "answer": "57/125",
+              "mode": "step_by_step",
+              "source": "missed skill Dec 18",
+              "topic": "terminating-and-repeating-decimals"
+            },
+            {
+              "format": "tap_choice",
+              "subject": "Science",
+              "skill": "gravitation",
+              "prompt": "How does distance affect gravitation?",
+              "answer": "Every object pulls every other, and the farther apart they are, the weaker the pull.",
+              "rubric": [
+                "answer",
+                "reason"
+              ],
+              "tapToHear": "How does distance affect gravitation?",
+              "topic": "astronomers",
+              "originalFormat": "explain_why",
+              "choices": [
+                "Every object pulls every other, and the farther apart they are, the stronger the pull.",
+                "Every object pulls every other, and the farther apart they are, the weaker the pull.",
+                "Only very large objects pull on other objects, and distance does not change the pull."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "format": "tap_choice",
+              "subject": "Language Arts",
+              "skill": "complete thought",
+              "prompt": "Why is \"Under the old bridge\" not a sentence?",
+              "answer": "It does not express a complete thought; it has no subject and predicate.",
+              "rubric": [
+                "answer",
+                "reason"
+              ],
+              "tapToHear": "Why is \"Under the old bridge\" not a sentence?",
+              "topic": "structure-subject-and-predicate",
+              "originalFormat": "explain_why",
+              "choices": [
+                "It has a subject and a predicate, but it does not end with a period.",
+                "It is a question, and questions are not complete sentences.",
+                "It does not express a complete thought; it has no subject and predicate."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "rate = distance ÷ time",
+              "level": "medium",
+              "prompt": "A train travels 93.6 miles in 1.2 hours. What is its rate in miles per hour?",
+              "steps": [
+                {
+                  "step": "Choose the formula",
+                  "answer": "rate = distance ÷ time",
+                  "hint": "Rate is how far per hour.",
+                  "reasonIfShown": "Divide distance by time."
+                },
+                {
+                  "step": "Divide",
+                  "answer": "78",
+                  "hint": "93.6 ÷ 1.2: move both decimals one place → 936 ÷ 12.",
+                  "reasonIfShown": "The divisor must be a whole number."
+                }
+              ],
+              "answer": "78 mph",
+              "mode": "step_by_step",
+              "topic": "using-decimals"
+            },
+            {
+              "format": "tap_choice",
+              "subject": "History & Geography",
+              "skill": "railroad",
+              "prompt": "How did the transcontinental railroad change the West?",
+              "answer": "It connected the West to the rest of the country in 1869, making travel and settlement faster.",
+              "rubric": [
+                "answer",
+                "reason",
+                "unit detail"
+              ],
+              "tapToHear": "How did the transcontinental railroad change the West?",
+              "topic": "the-west",
+              "originalFormat": "explain_why",
+              "choices": [
+                "It connected the West to the rest of the country in 1869, making travel and settlement faster.",
+                "It connected the West to the rest of the country, but travel and settlement stayed slow.",
+                "It carried goods only within the West, so the West stayed cut off from the East."
+              ],
+              "correctIndex": 0
+            }
+          ],
+          "itemCount": 6
+        }
+      },
+      "catechismAndScripture": {
+        "label": "Bible & Catechism",
+        "note": "separate section; content from CATECHISM-PLAN.md / SCRIPTURE-MEMORY-PLAN.md"
+      },
+      "sessionRules": {
+        "timer": false,
+        "softCapMinutes": 20,
+        "overtimeMinutes": 10,
+        "hardStopMinutes": 30,
+        "unfinishedCarryOver": "unfinished items go first next day"
+      },
+      "note": "Assessment day: no new Learn lessons with method notes; Today's Lessons shows the day's Monarch tests/quizzes; Daily Review carries the week's topics."
+    },
+    {
+      "date": "2027-01-11",
+      "weekday": "Monday",
+      "todaysLessons": {
+        "label": "Today's Lessons",
+        "organizedBy": "today's Monarch lessons/subjects",
+        "groups": []
+      },
+      "dailyReview": {
+        "label": "Daily Review",
+        "mixed": true,
+        "topicsIncluded": [
+          "terminating-and-repeating-decimals",
+          "fractions-as-decimals",
+          "the-midwest",
+          "astronomers",
+          "structure-subject-and-predicate",
+          "using-decimals",
+          "the-west",
+          "patterns-s-v-s-v-do-s-v-do-io",
+          "scientific-notation",
+          "patterns-s-lv-pn-s-lv-pa",
+          "the-metric-system"
+        ],
+        "facts": {
+          "label": "Facts",
+          "goal": "modest daily goal (set at launch)",
+          "items": [
+            {
+              "format": "build_it",
+              "subject": "Mathematics",
+              "skill": "decimal → fraction lowest terms steps",
+              "prompt": "Build Monarch's steps for turning a terminating decimal into a fraction in lowest terms.",
+              "stepsInOrder": [
+                "Read the decimal by its place value (digits after the decimal = numerator; farthest place value = denominator)",
+                "Reduce: find the GCF of numerator and denominator and divide both by it",
+                "Mixed number: whole part stays; convert only the decimal part"
+              ],
+              "memoryAid": "Place value writes it • GCF shrinks it • Divide back to check it.",
+              "tapToHear": "Build Monarch's steps for turning a terminating decimal into a fraction in lowest terms.",
+              "topic": "terminating-and-repeating-decimals"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Mathematics",
+              "skill": "SI abbreviation",
+              "prompt": "What do the letters SI stand for?",
+              "answer": "International System of Units",
+              "tapToHear": "What do the letters SI stand for?",
+              "topic": "the-metric-system"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Mathematics",
+              "skill": "fraction = division",
+              "prompt": "True or false? To turn a fraction into a decimal, divide the denominator by the numerator.",
+              "answer": "False",
+              "fix": "Divide the numerator (dividend, inside the box) by the denominator (divisor).",
+              "tapToHear": "True or false? To turn a fraction into a decimal, divide the denominator by the numerator.",
+              "topic": "fractions-as-decimals"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "History & Geography",
+              "skill": "Great Lakes",
+              "prompt": "True or false? Lake Superior is the only Great Lake entirely in the United States.",
+              "answer": "False",
+              "fix": "Lake Michigan is the only Great Lake entirely in the United States; Lake Superior is the farthest north and largest.",
+              "tapToHear": "True or false? Lake Superior is the only Great Lake entirely in the United States.",
+              "topic": "the-midwest"
+            },
+            {
+              "format": "ordering",
+              "subject": "Science",
+              "skill": "order of astronomers",
+              "prompt": "Put the astronomers in time order.",
+              "items": [
+                "Newton",
+                "Ptolemy",
+                "Kepler",
+                "Copernicus",
+                "Galileo"
+              ],
+              "answer": [
+                "Ptolemy",
+                "Copernicus",
+                "Kepler",
+                "Galileo",
+                "Newton"
+              ],
+              "tapToHear": "Put the astronomers in time order.",
+              "topic": "astronomers"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Language Arts",
+              "skill": "simple vs complete subject",
+              "prompt": "True or false? In \"The small boy kicked the red ball,\" the simple subject is \"The small boy.\"",
+              "answer": "False",
+              "fix": "\"The small boy\" is the complete subject; the simple subject is \"boy.\"",
+              "tapToHear": "True or false? In \"The small boy kicked the red ball,\" the simple subject is \"The small boy.\"",
+              "topic": "structure-subject-and-predicate"
+            },
+            {
+              "format": "matching",
+              "subject": "Mathematics",
+              "skill": "formulas",
+              "prompt": "Match each formula to what it finds.",
+              "pairs": [
+                [
+                  "distance ÷ time",
+                  "rate"
+                ],
+                [
+                  "area ÷ width",
+                  "length"
+                ],
+                [
+                  "3.14 × diameter",
+                  "circumference"
+                ],
+                [
+                  "rate × price",
+                  "sales tax"
+                ]
+              ],
+              "tapToHear": "Match each formula to what it finds.",
+              "topic": "using-decimals"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "History & Geography",
+              "skill": "high and low points",
+              "prompt": "True or false? Denali is the highest point in the contiguous United States.",
+              "answer": "False",
+              "fix": "Mt. Whitney is the highest point in the contiguous United States; Denali is the highest in North America.",
+              "tapToHear": "True or false? Denali is the highest point in the contiguous United States.",
+              "topic": "the-west"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Language Arts",
+              "skill": "indirect object needs a direct object",
+              "prompt": "True or false? A sentence can have an indirect object without a direct object.",
+              "answer": "False",
+              "fix": "An indirect object only exists with a direct object.",
+              "tapToHear": "True or false? A sentence can have an indirect object without a direct object.",
+              "topic": "patterns-s-v-s-v-do-s-v-do-io"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Mathematics",
+              "skill": "valid scientific notation",
+              "prompt": "True or false? 12.5 × 10^4 is written correctly in scientific notation.",
+              "answer": "False",
+              "fix": "12.5 is not less than 10; move the decimal: 1.25 × 10^5.",
+              "tapToHear": "True or false? 12.5 × 10^4 is written correctly in scientific notation.",
+              "topic": "scientific-notation"
+            }
+          ],
+          "itemCount": 10
+        },
+        "problemSolving": {
+          "label": "Problem solving",
+          "goal": "modest daily goal (set at launch)",
+          "stepRules": {
+            "layout": "Full worked layout stays on screen and fills in as the student goes; current step highlighted.",
+            "wrongStepBlocks": true,
+            "firstMiss": "hint + retry (same step)",
+            "secondMiss": "show that step's correct value with a one-line reason; student types it in before continuing",
+            "afterHelpedStep": "fresh look-alike problem afterward; skill returns in 1-2 days",
+            "correctedValueCarriesForward": true,
+            "basicFactSlip": "a basic-fact slip inside a procedure goes to the Facts drill, not against the procedure skill",
+            "freshNumbers": "every appearance, including retries and review",
+            "ramp": "easy -> medium -> tricky (IXL-inspired), no score point drops"
+          },
+          "items": [
+            {
+              "subject": "Mathematics",
+              "skill": "terminating decimal → fraction in lowest terms",
+              "level": "easy",
+              "prompt": "Write 0.85 as a fraction in lowest terms.",
+              "steps": [
+                {
+                  "step": "Place value",
+                  "answer": "85/100",
+                  "hint": "Hundredths.",
+                  "reasonIfShown": "Two digits after the decimal."
+                },
+                {
+                  "step": "Divide by the GCF",
+                  "answer": "17/20",
+                  "hint": "GCF of 85 and 100 is 5.",
+                  "reasonIfShown": "Reduce until no common factor is left."
+                },
+                {
+                  "step": "Divide back to check",
+                  "answer": "0.85",
+                  "hint": "17 ÷ 20.",
+                  "reasonIfShown": "Must give the original decimal."
+                }
+              ],
+              "answer": "17/20",
+              "mode": "step_by_step",
+              "source": "missed skill Dec 18",
+              "topic": "terminating-and-repeating-decimals"
+            },
+            {
+              "format": "tap_choice",
+              "subject": "History & Geography",
+              "skill": "railroad",
+              "prompt": "How did the transcontinental railroad change the West?",
+              "answer": "It connected the West to the rest of the country in 1869, making travel and settlement faster.",
+              "rubric": [
+                "answer",
+                "reason",
+                "unit detail"
+              ],
+              "tapToHear": "How did the transcontinental railroad change the West?",
+              "topic": "the-west",
+              "originalFormat": "explain_why",
+              "choices": [
+                "It connected the West to the rest of the country, but travel and settlement stayed slow.",
+                "It connected the West to the rest of the country in 1869, making travel and settlement faster.",
+                "It carried goods only within the West, so the West stayed cut off from the East."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "format": "tap_choice",
+              "subject": "Language Arts",
+              "skill": "inverted order",
+              "prompt": "How can you find the subject in \"Over the fence jumped the goat\"?",
+              "answer": "Restate it in normal order: \"The goat jumped over the fence,\" so the subject is goat.",
+              "rubric": [
+                "answer",
+                "reason"
+              ],
+              "tapToHear": "How can you find the subject in \"Over the fence jumped the goat\"?",
+              "topic": "patterns-s-v-s-v-do-s-v-do-io",
+              "originalFormat": "explain_why",
+              "choices": [
+                "Find the first noun in the sentence, so the subject is fence.",
+                "Find the noun that receives the action, so the subject is fence.",
+                "Restate it in normal order: \"The goat jumped over the fence,\" so the subject is goat."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "standard → scientific",
+              "level": "medium",
+              "prompt": "Write 8,450,000 in scientific notation.",
+              "steps": [
+                {
+                  "step": "Move the decimal after the first digit",
+                  "answer": "8.45",
+                  "hint": "8.450000",
+                  "reasonIfShown": "Decimal goes right after the 8."
+                },
+                {
+                  "step": "Count places moved",
+                  "answer": "6",
+                  "hint": "8,450,000 → 6 places.",
+                  "reasonIfShown": "Places moved = exponent."
+                },
+                {
+                  "step": "Drop trailing zeros only",
+                  "answer": "8.45 × 10^6",
+                  "hint": "Trailing zeros after 5 go.",
+                  "reasonIfShown": "Keep zeros between digits."
+                }
+              ],
+              "answer": "8.45 × 10^6",
+              "mode": "step_by_step",
+              "topic": "scientific-notation"
+            },
+            {
+              "format": "tap_choice",
+              "subject": "Language Arts",
+              "skill": "PN vs PA",
+              "prompt": "What is the difference between a predicate noun and a predicate adjective?",
+              "answer": "A predicate noun renames the subject; a predicate adjective describes or modifies the subject.",
+              "rubric": [
+                "answer",
+                "reason"
+              ],
+              "tapToHear": "What is the difference between a predicate noun and a predicate adjective?",
+              "topic": "patterns-s-lv-pn-s-lv-pa",
+              "originalFormat": "explain_why",
+              "choices": [
+                "A predicate noun renames the subject; a predicate adjective describes or modifies the subject.",
+                "A predicate noun describes the subject; a predicate adjective renames the subject.",
+                "A predicate noun renames the direct object; a predicate adjective describes the verb."
+              ],
+              "correctIndex": 0
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "metric conversion, smaller → larger",
+              "level": "medium",
+              "prompt": "Convert 275 mL to liters.",
+              "steps": [
+                {
+                  "step": "Count steps",
+                  "answer": "3",
+                  "hint": "mL → cL → dL → L.",
+                  "reasonIfShown": "Three steps."
+                },
+                {
+                  "step": "Direction: smaller to larger → divide",
+                  "answer": "left 3",
+                  "hint": "Decimal moves left.",
+                  "reasonIfShown": "Larger units need fewer of them."
+                },
+                {
+                  "step": "Move the decimal",
+                  "answer": "0.275",
+                  "hint": "275 → 0.275.",
+                  "reasonIfShown": "Three places left."
+                }
+              ],
+              "answer": "0.275 L",
+              "mode": "step_by_step",
+              "topic": "the-metric-system"
+            }
+          ],
+          "itemCount": 6
+        }
+      },
+      "catechismAndScripture": {
+        "label": "Bible & Catechism",
+        "note": "separate section; content from CATECHISM-PLAN.md / SCRIPTURE-MEMORY-PLAN.md"
+      },
+      "sessionRules": {
+        "timer": false,
+        "softCapMinutes": 20,
+        "overtimeMinutes": 10,
+        "hardStopMinutes": 30,
+        "unfinishedCarryOver": "unfinished items go first next day"
+      },
+      "note": "Jan 11–15 Learn overlay not built in this pass (full Learn overlay scope is Jan 4–8); Daily Review covers the unit review/test topics. Jan 13–15 lessons have no method notes yet."
+    },
+    {
+      "date": "2027-01-12",
+      "weekday": "Tuesday",
+      "todaysLessons": {
+        "label": "Today's Lessons",
+        "organizedBy": "today's Monarch lessons/subjects",
+        "groups": []
+      },
+      "dailyReview": {
+        "label": "Daily Review",
+        "mixed": true,
+        "topicsIncluded": [
+          "terminating-and-repeating-decimals",
+          "fractions-as-decimals",
+          "the-midwest",
+          "astronomers",
+          "structure-subject-and-predicate",
+          "using-decimals",
+          "the-west",
+          "patterns-s-v-s-v-do-s-v-do-io",
+          "scientific-notation",
+          "patterns-s-lv-pn-s-lv-pa",
+          "the-metric-system"
+        ],
+        "facts": {
+          "label": "Facts",
+          "goal": "modest daily goal (set at launch)",
+          "items": [
+            {
+              "format": "build_it",
+              "subject": "Mathematics",
+              "skill": "decimal → fraction lowest terms steps",
+              "prompt": "Build Monarch's steps for turning a terminating decimal into a fraction in lowest terms.",
+              "stepsInOrder": [
+                "Read the decimal by its place value (digits after the decimal = numerator; farthest place value = denominator)",
+                "Reduce: find the GCF of numerator and denominator and divide both by it",
+                "Mixed number: whole part stays; convert only the decimal part"
+              ],
+              "memoryAid": "Place value writes it • GCF shrinks it • Divide back to check it.",
+              "tapToHear": "Build Monarch's steps for turning a terminating decimal into a fraction in lowest terms.",
+              "topic": "terminating-and-repeating-decimals"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Language Arts",
+              "skill": "simple vs complete subject",
+              "prompt": "True or false? In \"The small boy kicked the red ball,\" the simple subject is \"The small boy.\"",
+              "answer": "False",
+              "fix": "\"The small boy\" is the complete subject; the simple subject is \"boy.\"",
+              "tapToHear": "True or false? In \"The small boy kicked the red ball,\" the simple subject is \"The small boy.\"",
+              "topic": "structure-subject-and-predicate"
+            },
+            {
+              "format": "matching",
+              "subject": "Mathematics",
+              "skill": "formulas",
+              "prompt": "Match each formula to what it finds.",
+              "pairs": [
+                [
+                  "distance ÷ time",
+                  "rate"
+                ],
+                [
+                  "area ÷ width",
+                  "length"
+                ],
+                [
+                  "3.14 × diameter",
+                  "circumference"
+                ],
+                [
+                  "rate × price",
+                  "sales tax"
+                ]
+              ],
+              "tapToHear": "Match each formula to what it finds.",
+              "topic": "using-decimals"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "History & Geography",
+              "skill": "high and low points",
+              "prompt": "True or false? Denali is the highest point in the contiguous United States.",
+              "answer": "False",
+              "fix": "Mt. Whitney is the highest point in the contiguous United States; Denali is the highest in North America.",
+              "tapToHear": "True or false? Denali is the highest point in the contiguous United States.",
+              "topic": "the-west"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Language Arts",
+              "skill": "indirect object needs a direct object",
+              "prompt": "True or false? A sentence can have an indirect object without a direct object.",
+              "answer": "False",
+              "fix": "An indirect object only exists with a direct object.",
+              "tapToHear": "True or false? A sentence can have an indirect object without a direct object.",
+              "topic": "patterns-s-v-s-v-do-s-v-do-io"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Mathematics",
+              "skill": "valid scientific notation",
+              "prompt": "True or false? 12.5 × 10^4 is written correctly in scientific notation.",
+              "answer": "False",
+              "fix": "12.5 is not less than 10; move the decimal: 1.25 × 10^5.",
+              "tapToHear": "True or false? 12.5 × 10^4 is written correctly in scientific notation.",
+              "topic": "scientific-notation"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Language Arts",
+              "skill": "adverb after linking verb",
+              "prompt": "True or false? In \"The boy is here,\" \"here\" is a predicate adjective.",
+              "answer": "False",
+              "fix": "\"Here\" is an adverb (\"the here boy\" does not make sense), so the pattern is S/V.",
+              "tapToHear": "True or false? In \"The boy is here,\" \"here\" is a predicate adjective.",
+              "topic": "patterns-s-lv-pn-s-lv-pa"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Mathematics",
+              "skill": "dal vs dl",
+              "prompt": "True or false? dl means dekaliter.",
+              "answer": "False",
+              "fix": "dl = deciliter (0.1 L); dal = dekaliter (10 L).",
+              "tapToHear": "True or false? dl means dekaliter.",
+              "topic": "the-metric-system"
+            },
+            {
+              "format": "ordering",
+              "subject": "History & Geography",
+              "skill": "Midwest history timeline",
+              "prompt": "Put these events in order.",
+              "items": [
+                "Louisiana Purchase",
+                "McCormick reaper",
+                "Daniel Boone and the Cumberland Gap",
+                "Northwest Ordinance"
+              ],
+              "answer": [
+                "Daniel Boone and the Cumberland Gap (1775)",
+                "Northwest Ordinance (1785 & 1787)",
+                "Louisiana Purchase (1803)",
+                "McCormick reaper (1831)"
+              ],
+              "tapToHear": "Put these events in order.",
+              "topic": "the-midwest"
+            },
+            {
+              "format": "sorting",
+              "subject": "Science",
+              "skill": "refracting vs reflecting",
+              "prompt": "Sort each clue into Refracting telescope or Reflecting telescope.",
+              "groups": {
+                "Refracting telescope": [
+                  "objective lens",
+                  "image inverted",
+                  "largest about 40-inch (Yerkes)"
+                ],
+                "Reflecting telescope": [
+                  "mirror gathers light",
+                  "no color edge",
+                  "easier to make large mirrors (200-inch Palomar)",
+                  "first built by Newton"
+                ]
+              },
+              "tapToHear": "Sort each clue into Refracting telescope or Reflecting telescope.",
+              "topic": "astronomers"
+            }
+          ],
+          "itemCount": 10
+        },
+        "problemSolving": {
+          "label": "Problem solving",
+          "goal": "modest daily goal (set at launch)",
+          "stepRules": {
+            "layout": "Full worked layout stays on screen and fills in as the student goes; current step highlighted.",
+            "wrongStepBlocks": true,
+            "firstMiss": "hint + retry (same step)",
+            "secondMiss": "show that step's correct value with a one-line reason; student types it in before continuing",
+            "afterHelpedStep": "fresh look-alike problem afterward; skill returns in 1-2 days",
+            "correctedValueCarriesForward": true,
+            "basicFactSlip": "a basic-fact slip inside a procedure goes to the Facts drill, not against the procedure skill",
+            "freshNumbers": "every appearance, including retries and review",
+            "ramp": "easy -> medium -> tricky (IXL-inspired), no score point drops"
+          },
+          "items": [
+            {
+              "subject": "Mathematics",
+              "skill": "terminating decimal → fraction in lowest terms",
+              "level": "easy",
+              "prompt": "Write 0.85 as a fraction in lowest terms.",
+              "steps": [
+                {
+                  "step": "Place value",
+                  "answer": "85/100",
+                  "hint": "Hundredths.",
+                  "reasonIfShown": "Two digits after the decimal."
+                },
+                {
+                  "step": "Divide by the GCF",
+                  "answer": "17/20",
+                  "hint": "GCF of 85 and 100 is 5.",
+                  "reasonIfShown": "Reduce until no common factor is left."
+                },
+                {
+                  "step": "Divide back to check",
+                  "answer": "0.85",
+                  "hint": "17 ÷ 20.",
+                  "reasonIfShown": "Must give the original decimal."
+                }
+              ],
+              "answer": "17/20",
+              "mode": "step_by_step",
+              "source": "missed skill Dec 18",
+              "topic": "terminating-and-repeating-decimals"
+            },
+            {
+              "format": "tap_choice",
+              "subject": "Language Arts",
+              "skill": "PN vs PA",
+              "prompt": "What is the difference between a predicate noun and a predicate adjective?",
+              "answer": "A predicate noun renames the subject; a predicate adjective describes or modifies the subject.",
+              "rubric": [
+                "answer",
+                "reason"
+              ],
+              "tapToHear": "What is the difference between a predicate noun and a predicate adjective?",
+              "topic": "patterns-s-lv-pn-s-lv-pa",
+              "originalFormat": "explain_why",
+              "choices": [
+                "A predicate noun describes the subject; a predicate adjective renames the subject.",
+                "A predicate noun renames the subject; a predicate adjective describes or modifies the subject.",
+                "A predicate noun renames the direct object; a predicate adjective describes the verb."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "metric conversion, smaller → larger",
+              "level": "medium",
+              "prompt": "Convert 275 mL to liters.",
+              "steps": [
+                {
+                  "step": "Count steps",
+                  "answer": "3",
+                  "hint": "mL → cL → dL → L.",
+                  "reasonIfShown": "Three steps."
+                },
+                {
+                  "step": "Direction: smaller to larger → divide",
+                  "answer": "left 3",
+                  "hint": "Decimal moves left.",
+                  "reasonIfShown": "Larger units need fewer of them."
+                },
+                {
+                  "step": "Move the decimal",
+                  "answer": "0.275",
+                  "hint": "275 → 0.275.",
+                  "reasonIfShown": "Three places left."
+                }
+              ],
+              "answer": "0.275 L",
+              "mode": "step_by_step",
+              "topic": "the-metric-system"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "fraction → decimal, rounded",
+              "level": "tricky",
+              "prompt": "Write 5/6 as a decimal rounded to the nearest hundredth.",
+              "steps": [
+                {
+                  "step": "Divide one place farther than hundredths",
+                  "answer": "0.833…",
+                  "hint": "Go to the thousandths place.",
+                  "reasonIfShown": "Rounding to hundredths needs the thousandths digit."
+                },
+                {
+                  "step": "Round to the nearest hundredth",
+                  "answer": "0.83",
+                  "hint": "Look at the thousandths digit 3; it is less than 5.",
+                  "reasonIfShown": "3 < 5, so 0.83 stays."
+                }
+              ],
+              "answer": "≈ 0.83",
+              "mode": "step_by_step",
+              "answerFormat": "use ≈ for a rounded value",
+              "topic": "fractions-as-decimals"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "decimal + fraction in the same form",
+              "level": "tricky",
+              "prompt": "Add 0.35 + 2/5 and give the answer as a fraction in lowest terms.",
+              "steps": [
+                {
+                  "step": "Write both in the same form",
+                  "answer": "0.35 = 7/20; 2/5 = 8/20",
+                  "hint": "0.35 = 35/100 = 7/20; 2/5 = 8/20.",
+                  "reasonIfShown": "Fractions need a common denominator to add."
+                },
+                {
+                  "step": "Add",
+                  "answer": "15/20",
+                  "hint": "7/20 + 8/20.",
+                  "reasonIfShown": "Add numerators, keep the denominator."
+                },
+                {
+                  "step": "Reduce to lowest terms",
+                  "answer": "3/4",
+                  "hint": "Divide 15 and 20 by 5.",
+                  "reasonIfShown": "Lowest terms means no common factor left."
+                }
+              ],
+              "answer": "3/4",
+              "mode": "step_by_step",
+              "watchFor": "stopped before reducing — see Dec 18 missed skill",
+              "topic": "using-decimals"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "placeholder zeros",
+              "level": "tricky",
+              "prompt": "Write 90,060,000,000 in scientific notation.",
+              "steps": [
+                {
+                  "step": "Move the decimal after the first digit",
+                  "answer": "9.0060000000",
+                  "hint": "Between 9 and 6 there are zeros.",
+                  "reasonIfShown": "Zeros between digits are placeholders."
+                },
+                {
+                  "step": "Count places moved",
+                  "answer": "10",
+                  "hint": "Ten places.",
+                  "reasonIfShown": "Places moved = exponent."
+                },
+                {
+                  "step": "Drop trailing zeros only",
+                  "answer": "9.006 × 10^10",
+                  "hint": "Keep the two zeros between 9 and 6.",
+                  "reasonIfShown": "Only trailing zeros are dropped."
+                }
+              ],
+              "answer": "9.006 × 10^10",
+              "mode": "step_by_step",
+              "topic": "scientific-notation"
+            }
+          ],
+          "itemCount": 6
+        }
+      },
+      "catechismAndScripture": {
+        "label": "Bible & Catechism",
+        "note": "separate section; content from CATECHISM-PLAN.md / SCRIPTURE-MEMORY-PLAN.md"
+      },
+      "sessionRules": {
+        "timer": false,
+        "softCapMinutes": 20,
+        "overtimeMinutes": 10,
+        "hardStopMinutes": 30,
+        "unfinishedCarryOver": "unfinished items go first next day"
+      },
+      "note": "Jan 11–15 Learn overlay not built in this pass (full Learn overlay scope is Jan 4–8); Daily Review covers the unit review/test topics. Jan 13–15 lessons have no method notes yet."
+    },
+    {
+      "date": "2027-01-13",
+      "weekday": "Wednesday",
+      "todaysLessons": {
+        "label": "Today's Lessons",
+        "organizedBy": "today's Monarch lessons/subjects",
+        "groups": []
+      },
+      "dailyReview": {
+        "label": "Daily Review",
+        "mixed": true,
+        "topicsIncluded": [
+          "terminating-and-repeating-decimals",
+          "fractions-as-decimals",
+          "the-midwest",
+          "astronomers",
+          "structure-subject-and-predicate",
+          "using-decimals",
+          "the-west",
+          "patterns-s-v-s-v-do-s-v-do-io",
+          "scientific-notation",
+          "patterns-s-lv-pn-s-lv-pa",
+          "the-metric-system"
+        ],
+        "facts": {
+          "label": "Facts",
+          "goal": "modest daily goal (set at launch)",
+          "items": [
+            {
+              "format": "build_it",
+              "subject": "Mathematics",
+              "skill": "decimal → fraction lowest terms steps",
+              "prompt": "Build Monarch's steps for turning a terminating decimal into a fraction in lowest terms.",
+              "stepsInOrder": [
+                "Read the decimal by its place value (digits after the decimal = numerator; farthest place value = denominator)",
+                "Reduce: find the GCF of numerator and denominator and divide both by it",
+                "Mixed number: whole part stays; convert only the decimal part"
+              ],
+              "memoryAid": "Place value writes it • GCF shrinks it • Divide back to check it.",
+              "tapToHear": "Build Monarch's steps for turning a terminating decimal into a fraction in lowest terms.",
+              "topic": "terminating-and-repeating-decimals"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Mathematics",
+              "skill": "valid scientific notation",
+              "prompt": "True or false? 12.5 × 10^4 is written correctly in scientific notation.",
+              "answer": "False",
+              "fix": "12.5 is not less than 10; move the decimal: 1.25 × 10^5.",
+              "tapToHear": "True or false? 12.5 × 10^4 is written correctly in scientific notation.",
+              "topic": "scientific-notation"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Language Arts",
+              "skill": "adverb after linking verb",
+              "prompt": "True or false? In \"The boy is here,\" \"here\" is a predicate adjective.",
+              "answer": "False",
+              "fix": "\"Here\" is an adverb (\"the here boy\" does not make sense), so the pattern is S/V.",
+              "tapToHear": "True or false? In \"The boy is here,\" \"here\" is a predicate adjective.",
+              "topic": "patterns-s-lv-pn-s-lv-pa"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Mathematics",
+              "skill": "dal vs dl",
+              "prompt": "True or false? dl means dekaliter.",
+              "answer": "False",
+              "fix": "dl = deciliter (0.1 L); dal = dekaliter (10 L).",
+              "tapToHear": "True or false? dl means dekaliter.",
+              "topic": "the-metric-system"
+            },
+            {
+              "format": "ordering",
+              "subject": "History & Geography",
+              "skill": "Midwest history timeline",
+              "prompt": "Put these events in order.",
+              "items": [
+                "Louisiana Purchase",
+                "McCormick reaper",
+                "Daniel Boone and the Cumberland Gap",
+                "Northwest Ordinance"
+              ],
+              "answer": [
+                "Daniel Boone and the Cumberland Gap (1775)",
+                "Northwest Ordinance (1785 & 1787)",
+                "Louisiana Purchase (1803)",
+                "McCormick reaper (1831)"
+              ],
+              "tapToHear": "Put these events in order.",
+              "topic": "the-midwest"
+            },
+            {
+              "format": "sorting",
+              "subject": "Science",
+              "skill": "refracting vs reflecting",
+              "prompt": "Sort each clue into Refracting telescope or Reflecting telescope.",
+              "groups": {
+                "Refracting telescope": [
+                  "objective lens",
+                  "image inverted",
+                  "largest about 40-inch (Yerkes)"
+                ],
+                "Reflecting telescope": [
+                  "mirror gathers light",
+                  "no color edge",
+                  "easier to make large mirrors (200-inch Palomar)",
+                  "first built by Newton"
+                ]
+              },
+              "tapToHear": "Sort each clue into Refracting telescope or Reflecting telescope.",
+              "topic": "astronomers"
+            },
+            {
+              "format": "ordering",
+              "subject": "History & Geography",
+              "skill": "Western history timeline",
+              "prompt": "Put these events in order.",
+              "items": [
+                "gold discovered",
+                "Homestead Act",
+                "transcontinental railroad",
+                "Oregon treaty with England"
+              ],
+              "answer": [
+                "Oregon treaty with England (1846)",
+                "gold discovered (1848)",
+                "Homestead Act (1862)",
+                "transcontinental railroad (1869)"
+              ],
+              "tapToHear": "Put these events in order.",
+              "topic": "the-west"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Language Arts",
+              "skill": "test for indirect object",
+              "prompt": "What two words can you place in front of a word to test whether it is an indirect object?",
+              "answer": "to or for",
+              "tapToHear": "What two words can you place in front of a word to test whether it is an indirect object?",
+              "topic": "patterns-s-v-s-v-do-s-v-do-io"
+            },
+            {
+              "format": "sorting",
+              "subject": "Mathematics",
+              "skill": "valid vs not valid",
+              "prompt": "Sort each into Valid scientific notation or Not valid.",
+              "groups": {
+                "Valid": [
+                  "4.08 × 10^6",
+                  "9 × 10^12",
+                  "1.0 × 10^3"
+                ],
+                "Not valid": [
+                  "0.62 × 10^5",
+                  "10 × 10^4",
+                  "23.1 × 10^2"
+                ]
+              },
+              "tapToHear": "Sort each into Valid scientific notation or Not valid.",
+              "topic": "scientific-notation"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Language Arts",
+              "skill": "linking verbs",
+              "prompt": "Name five linking verbs.",
+              "answer": "is, am, are, was, were (also be, being, been, become, seem, appear, taste, feel, smell)",
+              "tapToHear": "Name five linking verbs.",
+              "topic": "patterns-s-lv-pn-s-lv-pa"
+            }
+          ],
+          "itemCount": 10
+        },
+        "problemSolving": {
+          "label": "Problem solving",
+          "goal": "modest daily goal (set at launch)",
+          "stepRules": {
+            "layout": "Full worked layout stays on screen and fills in as the student goes; current step highlighted.",
+            "wrongStepBlocks": true,
+            "firstMiss": "hint + retry (same step)",
+            "secondMiss": "show that step's correct value with a one-line reason; student types it in before continuing",
+            "afterHelpedStep": "fresh look-alike problem afterward; skill returns in 1-2 days",
+            "correctedValueCarriesForward": true,
+            "basicFactSlip": "a basic-fact slip inside a procedure goes to the Facts drill, not against the procedure skill",
+            "freshNumbers": "every appearance, including retries and review",
+            "ramp": "easy -> medium -> tricky (IXL-inspired), no score point drops"
+          },
+          "items": [
+            {
+              "subject": "Mathematics",
+              "skill": "terminating decimal → fraction in lowest terms",
+              "level": "easy",
+              "prompt": "Write 0.85 as a fraction in lowest terms.",
+              "steps": [
+                {
+                  "step": "Place value",
+                  "answer": "85/100",
+                  "hint": "Hundredths.",
+                  "reasonIfShown": "Two digits after the decimal."
+                },
+                {
+                  "step": "Divide by the GCF",
+                  "answer": "17/20",
+                  "hint": "GCF of 85 and 100 is 5.",
+                  "reasonIfShown": "Reduce until no common factor is left."
+                },
+                {
+                  "step": "Divide back to check",
+                  "answer": "0.85",
+                  "hint": "17 ÷ 20.",
+                  "reasonIfShown": "Must give the original decimal."
+                }
+              ],
+              "answer": "17/20",
+              "mode": "step_by_step",
+              "source": "missed skill Dec 18",
+              "topic": "terminating-and-repeating-decimals"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "decimal + fraction in the same form",
+              "level": "tricky",
+              "prompt": "Add 0.35 + 2/5 and give the answer as a fraction in lowest terms.",
+              "steps": [
+                {
+                  "step": "Write both in the same form",
+                  "answer": "0.35 = 7/20; 2/5 = 8/20",
+                  "hint": "0.35 = 35/100 = 7/20; 2/5 = 8/20.",
+                  "reasonIfShown": "Fractions need a common denominator to add."
+                },
+                {
+                  "step": "Add",
+                  "answer": "15/20",
+                  "hint": "7/20 + 8/20.",
+                  "reasonIfShown": "Add numerators, keep the denominator."
+                },
+                {
+                  "step": "Reduce to lowest terms",
+                  "answer": "3/4",
+                  "hint": "Divide 15 and 20 by 5.",
+                  "reasonIfShown": "Lowest terms means no common factor left."
+                }
+              ],
+              "answer": "3/4",
+              "mode": "step_by_step",
+              "watchFor": "stopped before reducing — see Dec 18 missed skill",
+              "topic": "using-decimals"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "placeholder zeros",
+              "level": "tricky",
+              "prompt": "Write 90,060,000,000 in scientific notation.",
+              "steps": [
+                {
+                  "step": "Move the decimal after the first digit",
+                  "answer": "9.0060000000",
+                  "hint": "Between 9 and 6 there are zeros.",
+                  "reasonIfShown": "Zeros between digits are placeholders."
+                },
+                {
+                  "step": "Count places moved",
+                  "answer": "10",
+                  "hint": "Ten places.",
+                  "reasonIfShown": "Places moved = exponent."
+                },
+                {
+                  "step": "Drop trailing zeros only",
+                  "answer": "9.006 × 10^10",
+                  "hint": "Keep the two zeros between 9 and 6.",
+                  "reasonIfShown": "Only trailing zeros are dropped."
+                }
+              ],
+              "answer": "9.006 × 10^10",
+              "mode": "step_by_step",
+              "topic": "scientific-notation"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "metric conversion across many prefixes",
+              "level": "tricky",
+              "prompt": "Convert 2.4 hg to centigrams.",
+              "steps": [
+                {
+                  "step": "Count steps",
+                  "answer": "4",
+                  "hint": "hg → dag → g → dg → cg.",
+                  "reasonIfShown": "Four steps."
+                },
+                {
+                  "step": "Direction",
+                  "answer": "right 4",
+                  "hint": "hg is larger than cg.",
+                  "reasonIfShown": "Larger → smaller = multiply."
+                },
+                {
+                  "step": "Move the decimal",
+                  "answer": "24000",
+                  "hint": "2.4 → 24,000.",
+                  "reasonIfShown": "Four places right."
+                }
+              ],
+              "answer": "24,000 cg",
+              "mode": "step_by_step",
+              "topic": "the-metric-system"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "fraction → decimal (terminating)",
+              "level": "easy",
+              "prompt": "Write 7/8 as a decimal.",
+              "steps": [
+                {
+                  "step": "Put the numerator inside the division box",
+                  "answer": "7 ÷ 8",
+                  "hint": "The top dog goes in the dog house.",
+                  "reasonIfShown": "Numerator = dividend."
+                },
+                {
+                  "step": "Divide, adding zeros after the decimal point",
+                  "answer": "0.875",
+                  "hint": "70 ÷ 8 = 8 r6; 60 ÷ 8 = 7 r4; 40 ÷ 8 = 5.",
+                  "reasonIfShown": "Remainder 0 means it terminates."
+                }
+              ],
+              "answer": "0.875",
+              "mode": "step_by_step",
+              "topic": "fractions-as-decimals"
+            },
+            {
+              "format": "tap_choice",
+              "subject": "History & Geography",
+              "skill": "continental climate",
+              "prompt": "Why does the Midwest have warm summers and cold winters?",
+              "answer": "It is far from the ocean and has no mountains to block the winds.",
+              "rubric": [
+                "answer",
+                "reason",
+                "unit detail"
+              ],
+              "tapToHear": "Why does the Midwest have warm summers and cold winters?",
+              "topic": "the-midwest",
+              "originalFormat": "explain_why",
+              "choices": [
+                "It is close to the ocean, which keeps the air mild all year.",
+                "High mountains surround it and trap warm air in the summer.",
+                "It is far from the ocean and has no mountains to block the winds."
+              ],
+              "correctIndex": 2
+            }
+          ],
+          "itemCount": 6
+        }
+      },
+      "catechismAndScripture": {
+        "label": "Bible & Catechism",
+        "note": "separate section; content from CATECHISM-PLAN.md / SCRIPTURE-MEMORY-PLAN.md"
+      },
+      "sessionRules": {
+        "timer": false,
+        "softCapMinutes": 20,
+        "overtimeMinutes": 10,
+        "hardStopMinutes": 30,
+        "unfinishedCarryOver": "unfinished items go first next day"
+      },
+      "note": "Jan 11–15 Learn overlay not built in this pass (full Learn overlay scope is Jan 4–8); Daily Review covers the unit review/test topics. Jan 13–15 lessons have no method notes yet."
+    },
+    {
+      "date": "2027-01-14",
+      "weekday": "Thursday",
+      "todaysLessons": {
+        "label": "Today's Lessons",
+        "organizedBy": "today's Monarch lessons/subjects",
+        "groups": []
+      },
+      "dailyReview": {
+        "label": "Daily Review",
+        "mixed": true,
+        "topicsIncluded": [
+          "terminating-and-repeating-decimals",
+          "fractions-as-decimals",
+          "the-midwest",
+          "astronomers",
+          "structure-subject-and-predicate",
+          "using-decimals",
+          "the-west",
+          "patterns-s-v-s-v-do-s-v-do-io",
+          "scientific-notation",
+          "patterns-s-lv-pn-s-lv-pa",
+          "the-metric-system"
+        ],
+        "facts": {
+          "label": "Facts",
+          "goal": "modest daily goal (set at launch)",
+          "items": [
+            {
+              "format": "build_it",
+              "subject": "Mathematics",
+              "skill": "decimal → fraction lowest terms steps",
+              "prompt": "Build Monarch's steps for turning a terminating decimal into a fraction in lowest terms.",
+              "stepsInOrder": [
+                "Read the decimal by its place value (digits after the decimal = numerator; farthest place value = denominator)",
+                "Reduce: find the GCF of numerator and denominator and divide both by it",
+                "Mixed number: whole part stays; convert only the decimal part"
+              ],
+              "memoryAid": "Place value writes it • GCF shrinks it • Divide back to check it.",
+              "tapToHear": "Build Monarch's steps for turning a terminating decimal into a fraction in lowest terms.",
+              "topic": "terminating-and-repeating-decimals"
+            },
+            {
+              "format": "sorting",
+              "subject": "Science",
+              "skill": "refracting vs reflecting",
+              "prompt": "Sort each clue into Refracting telescope or Reflecting telescope.",
+              "groups": {
+                "Refracting telescope": [
+                  "objective lens",
+                  "image inverted",
+                  "largest about 40-inch (Yerkes)"
+                ],
+                "Reflecting telescope": [
+                  "mirror gathers light",
+                  "no color edge",
+                  "easier to make large mirrors (200-inch Palomar)",
+                  "first built by Newton"
+                ]
+              },
+              "tapToHear": "Sort each clue into Refracting telescope or Reflecting telescope.",
+              "topic": "astronomers"
+            },
+            {
+              "format": "ordering",
+              "subject": "History & Geography",
+              "skill": "Western history timeline",
+              "prompt": "Put these events in order.",
+              "items": [
+                "gold discovered",
+                "Homestead Act",
+                "transcontinental railroad",
+                "Oregon treaty with England"
+              ],
+              "answer": [
+                "Oregon treaty with England (1846)",
+                "gold discovered (1848)",
+                "Homestead Act (1862)",
+                "transcontinental railroad (1869)"
+              ],
+              "tapToHear": "Put these events in order.",
+              "topic": "the-west"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Language Arts",
+              "skill": "test for indirect object",
+              "prompt": "What two words can you place in front of a word to test whether it is an indirect object?",
+              "answer": "to or for",
+              "tapToHear": "What two words can you place in front of a word to test whether it is an indirect object?",
+              "topic": "patterns-s-v-s-v-do-s-v-do-io"
+            },
+            {
+              "format": "sorting",
+              "subject": "Mathematics",
+              "skill": "valid vs not valid",
+              "prompt": "Sort each into Valid scientific notation or Not valid.",
+              "groups": {
+                "Valid": [
+                  "4.08 × 10^6",
+                  "9 × 10^12",
+                  "1.0 × 10^3"
+                ],
+                "Not valid": [
+                  "0.62 × 10^5",
+                  "10 × 10^4",
+                  "23.1 × 10^2"
+                ]
+              },
+              "tapToHear": "Sort each into Valid scientific notation or Not valid.",
+              "topic": "scientific-notation"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Language Arts",
+              "skill": "linking verbs",
+              "prompt": "Name five linking verbs.",
+              "answer": "is, am, are, was, were (also be, being, been, become, seem, appear, taste, feel, smell)",
+              "tapToHear": "Name five linking verbs.",
+              "topic": "patterns-s-lv-pn-s-lv-pa"
+            },
+            {
+              "format": "matching",
+              "subject": "Mathematics",
+              "skill": "base units",
+              "prompt": "Match each base unit to what it measures.",
+              "pairs": [
+                [
+                  "meter",
+                  "length"
+                ],
+                [
+                  "liter",
+                  "volume"
+                ],
+                [
+                  "gram",
+                  "mass"
+                ]
+              ],
+              "tapToHear": "Match each base unit to what it measures.",
+              "topic": "the-metric-system"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "History & Geography",
+              "skill": "resources",
+              "prompt": "What is the Midwest's most valuable natural resource?",
+              "answer": "fertile soil",
+              "tapToHear": "What is the Midwest's most valuable natural resource?",
+              "topic": "the-midwest"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Science",
+              "skill": "rotate vs revolve",
+              "prompt": "True or false? The Earth's rotation causes the year.",
+              "answer": "False",
+              "fix": "The Earth's rotation causes the day; its revolution causes the year.",
+              "tapToHear": "True or false? The Earth's rotation causes the year.",
+              "topic": "astronomers"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "History & Geography",
+              "skill": "Homestead Act",
+              "prompt": "How many acres did the Homestead Act of 1862 offer, and for how many years of farming?",
+              "answer": "160 acres, farmed for 5 years",
+              "tapToHear": "How many acres did the Homestead Act of 1862 offer, and for how many years of farming?",
+              "topic": "the-west"
+            }
+          ],
+          "itemCount": 10
+        },
+        "problemSolving": {
+          "label": "Problem solving",
+          "goal": "modest daily goal (set at launch)",
+          "stepRules": {
+            "layout": "Full worked layout stays on screen and fills in as the student goes; current step highlighted.",
+            "wrongStepBlocks": true,
+            "firstMiss": "hint + retry (same step)",
+            "secondMiss": "show that step's correct value with a one-line reason; student types it in before continuing",
+            "afterHelpedStep": "fresh look-alike problem afterward; skill returns in 1-2 days",
+            "correctedValueCarriesForward": true,
+            "basicFactSlip": "a basic-fact slip inside a procedure goes to the Facts drill, not against the procedure skill",
+            "freshNumbers": "every appearance, including retries and review",
+            "ramp": "easy -> medium -> tricky (IXL-inspired), no score point drops"
+          },
+          "items": [
+            {
+              "subject": "Mathematics",
+              "skill": "terminating decimal → fraction in lowest terms",
+              "level": "easy",
+              "prompt": "Write 0.85 as a fraction in lowest terms.",
+              "steps": [
+                {
+                  "step": "Place value",
+                  "answer": "85/100",
+                  "hint": "Hundredths.",
+                  "reasonIfShown": "Two digits after the decimal."
+                },
+                {
+                  "step": "Divide by the GCF",
+                  "answer": "17/20",
+                  "hint": "GCF of 85 and 100 is 5.",
+                  "reasonIfShown": "Reduce until no common factor is left."
+                },
+                {
+                  "step": "Divide back to check",
+                  "answer": "0.85",
+                  "hint": "17 ÷ 20.",
+                  "reasonIfShown": "Must give the original decimal."
+                }
+              ],
+              "answer": "17/20",
+              "mode": "step_by_step",
+              "source": "missed skill Dec 18",
+              "topic": "terminating-and-repeating-decimals"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "fraction → decimal (terminating)",
+              "level": "easy",
+              "prompt": "Write 7/8 as a decimal.",
+              "steps": [
+                {
+                  "step": "Put the numerator inside the division box",
+                  "answer": "7 ÷ 8",
+                  "hint": "The top dog goes in the dog house.",
+                  "reasonIfShown": "Numerator = dividend."
+                },
+                {
+                  "step": "Divide, adding zeros after the decimal point",
+                  "answer": "0.875",
+                  "hint": "70 ÷ 8 = 8 r6; 60 ÷ 8 = 7 r4; 40 ÷ 8 = 5.",
+                  "reasonIfShown": "Remainder 0 means it terminates."
+                }
+              ],
+              "answer": "0.875",
+              "mode": "step_by_step",
+              "topic": "fractions-as-decimals"
+            },
+            {
+              "format": "tap_choice",
+              "subject": "History & Geography",
+              "skill": "continental climate",
+              "prompt": "Why does the Midwest have warm summers and cold winters?",
+              "answer": "It is far from the ocean and has no mountains to block the winds.",
+              "rubric": [
+                "answer",
+                "reason",
+                "unit detail"
+              ],
+              "tapToHear": "Why does the Midwest have warm summers and cold winters?",
+              "topic": "the-midwest",
+              "originalFormat": "explain_why",
+              "choices": [
+                "It is far from the ocean and has no mountains to block the winds.",
+                "It is close to the ocean, which keeps the air mild all year.",
+                "High mountains surround it and trap warm air in the summer."
+              ],
+              "correctIndex": 0
+            },
+            {
+              "format": "tap_choice",
+              "subject": "Science",
+              "skill": "simplest explanation",
+              "prompt": "Which statement gives the principle about the simplest explanation?",
+              "answer": "The simplest explanation that accounts for all observations and information is usually correct.",
+              "rubric": [
+                "answer",
+                "unit detail"
+              ],
+              "tapToHear": "Which statement gives the principle about the simplest explanation?",
+              "topic": "astronomers",
+              "originalFormat": "explain_why",
+              "choices": [
+                "The most detailed explanation is usually correct, even if it leaves out some observations.",
+                "The simplest explanation that accounts for all observations and information is usually correct.",
+                "The explanation that most scientists agree on is always correct."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "format": "labeling",
+              "subject": "Language Arts",
+              "skill": "identify simple subject and verb",
+              "prompt": "Label the simple subject and the simple predicate (verb) in: \"My older sister baked fresh bread.\"",
+              "labels": [
+                {
+                  "part": "sister",
+                  "label": "simple subject"
+                },
+                {
+                  "part": "baked",
+                  "label": "simple predicate (verb)"
+                }
+              ],
+              "tapToHear": "Label the simple subject and the simple predicate (verb) in: \"My older sister baked fresh bread.\"",
+              "topic": "structure-subject-and-predicate"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "discount and sale price",
+              "level": "easy",
+              "prompt": "A $28.00 book is 1/4 off. Find the sale price.",
+              "steps": [
+                {
+                  "step": "Write the fraction off as a decimal",
+                  "answer": "0.25",
+                  "hint": "1/4 = 0.25.",
+                  "reasonIfShown": "Same form makes multiplying easy."
+                },
+                {
+                  "step": "discount = original × decimal off",
+                  "answer": "7.00",
+                  "hint": "28 × 0.25.",
+                  "reasonIfShown": "One-fourth of 28 is 7."
+                },
+                {
+                  "step": "sale price = original − discount",
+                  "answer": "21.00",
+                  "hint": "28 − 7.",
+                  "reasonIfShown": "Subtract the discount from the original price."
+                }
+              ],
+              "answer": "$21.00",
+              "mode": "step_by_step",
+              "topic": "using-decimals"
+            }
+          ],
+          "itemCount": 6
+        }
+      },
+      "catechismAndScripture": {
+        "label": "Bible & Catechism",
+        "note": "separate section; content from CATECHISM-PLAN.md / SCRIPTURE-MEMORY-PLAN.md"
+      },
+      "sessionRules": {
+        "timer": false,
+        "softCapMinutes": 20,
+        "overtimeMinutes": 10,
+        "hardStopMinutes": 30,
+        "unfinishedCarryOver": "unfinished items go first next day"
+      },
+      "note": "Jan 11–15 Learn overlay not built in this pass (full Learn overlay scope is Jan 4–8); Daily Review covers the unit review/test topics. Jan 13–15 lessons have no method notes yet."
+    },
+    {
+      "date": "2027-01-15",
+      "weekday": "Friday",
+      "todaysLessons": {
+        "label": "Today's Lessons",
+        "organizedBy": "today's Monarch lessons/subjects",
+        "groups": []
+      },
+      "dailyReview": {
+        "label": "Daily Review",
+        "mixed": true,
+        "topicsIncluded": [
+          "terminating-and-repeating-decimals",
+          "fractions-as-decimals",
+          "the-midwest",
+          "astronomers",
+          "structure-subject-and-predicate",
+          "using-decimals",
+          "the-west",
+          "patterns-s-v-s-v-do-s-v-do-io",
+          "scientific-notation",
+          "patterns-s-lv-pn-s-lv-pa",
+          "the-metric-system"
+        ],
+        "facts": {
+          "label": "Facts",
+          "goal": "modest daily goal (set at launch)",
+          "items": [
+            {
+              "format": "build_it",
+              "subject": "Mathematics",
+              "skill": "decimal → fraction lowest terms steps",
+              "prompt": "Build Monarch's steps for turning a terminating decimal into a fraction in lowest terms.",
+              "stepsInOrder": [
+                "Read the decimal by its place value (digits after the decimal = numerator; farthest place value = denominator)",
+                "Reduce: find the GCF of numerator and denominator and divide both by it",
+                "Mixed number: whole part stays; convert only the decimal part"
+              ],
+              "memoryAid": "Place value writes it • GCF shrinks it • Divide back to check it.",
+              "tapToHear": "Build Monarch's steps for turning a terminating decimal into a fraction in lowest terms.",
+              "topic": "terminating-and-repeating-decimals"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Language Arts",
+              "skill": "linking verbs",
+              "prompt": "Name five linking verbs.",
+              "answer": "is, am, are, was, were (also be, being, been, become, seem, appear, taste, feel, smell)",
+              "tapToHear": "Name five linking verbs.",
+              "topic": "patterns-s-lv-pn-s-lv-pa"
+            },
+            {
+              "format": "matching",
+              "subject": "Mathematics",
+              "skill": "base units",
+              "prompt": "Match each base unit to what it measures.",
+              "pairs": [
+                [
+                  "meter",
+                  "length"
+                ],
+                [
+                  "liter",
+                  "volume"
+                ],
+                [
+                  "gram",
+                  "mass"
+                ]
+              ],
+              "tapToHear": "Match each base unit to what it measures.",
+              "topic": "the-metric-system"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "History & Geography",
+              "skill": "resources",
+              "prompt": "What is the Midwest's most valuable natural resource?",
+              "answer": "fertile soil",
+              "tapToHear": "What is the Midwest's most valuable natural resource?",
+              "topic": "the-midwest"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Science",
+              "skill": "rotate vs revolve",
+              "prompt": "True or false? The Earth's rotation causes the year.",
+              "answer": "False",
+              "fix": "The Earth's rotation causes the day; its revolution causes the year.",
+              "tapToHear": "True or false? The Earth's rotation causes the year.",
+              "topic": "astronomers"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "History & Geography",
+              "skill": "Homestead Act",
+              "prompt": "How many acres did the Homestead Act of 1862 offer, and for how many years of farming?",
+              "answer": "160 acres, farmed for 5 years",
+              "tapToHear": "How many acres did the Homestead Act of 1862 offer, and for how many years of farming?",
+              "topic": "the-west"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Science",
+              "skill": "telescope tools",
+              "prompt": "Which tool tells the composition of stars by their spectrum?",
+              "answer": "spectroscope",
+              "tapToHear": "Which tool tells the composition of stars by their spectrum?",
+              "topic": "astronomers"
+            },
+            {
+              "format": "matching",
+              "subject": "Mathematics",
+              "skill": "fraction–decimal equivalents",
+              "prompt": "Match each fraction to its decimal.",
+              "pairs": [
+                [
+                  "1/2",
+                  "0.5"
+                ],
+                [
+                  "1/4",
+                  "0.25"
+                ],
+                [
+                  "1/8",
+                  "0.125"
+                ],
+                [
+                  "3/4",
+                  "0.75"
+                ],
+                [
+                  "1/5",
+                  "0.2"
+                ],
+                [
+                  "1/3",
+                  "0.3̄"
+                ]
+              ],
+              "tapToHear": "Match each fraction to its decimal.",
+              "topic": "fractions-as-decimals"
+            },
+            {
+              "format": "matching",
+              "subject": "History & Geography",
+              "skill": "Midwest vocabulary",
+              "prompt": "Match each word to its meaning.",
+              "pairs": [
+                [
+                  "blizzard",
+                  "a severe snowstorm with high winds"
+                ],
+                [
+                  "levee",
+                  "a bank built next to a river to prevent it from flooding"
+                ],
+                [
+                  "rain shadow",
+                  "the area on the leeward side of a mountain that is very dry because it is sheltered from rain"
+                ],
+                [
+                  "tornado",
+                  "a severe wind storm with a funnel-shaped cloud"
+                ]
+              ],
+              "tapToHear": "Match each word to its meaning.",
+              "topic": "the-midwest"
+            },
+            {
+              "format": "matching",
+              "subject": "Science",
+              "skill": "astronomer vocabulary",
+              "prompt": "Match each word to its definition.",
+              "pairs": [
+                [
+                  "aphelion",
+                  "point in a planet's orbit that is farthest from the sun"
+                ],
+                [
+                  "perihelion",
+                  "point in a planet's orbit that is nearest the sun"
+                ],
+                [
+                  "ellipse",
+                  "oval having both ends alike"
+                ],
+                [
+                  "heliocentric theory",
+                  "having or representing the sun as the center"
+                ],
+                [
+                  "treatise",
+                  "formal written work dealing with some subject"
+                ]
+              ],
+              "tapToHear": "Match each word to its definition.",
+              "topic": "astronomers"
+            }
+          ],
+          "itemCount": 10
+        },
+        "problemSolving": {
+          "label": "Problem solving",
+          "goal": "modest daily goal (set at launch)",
+          "stepRules": {
+            "layout": "Full worked layout stays on screen and fills in as the student goes; current step highlighted.",
+            "wrongStepBlocks": true,
+            "firstMiss": "hint + retry (same step)",
+            "secondMiss": "show that step's correct value with a one-line reason; student types it in before continuing",
+            "afterHelpedStep": "fresh look-alike problem afterward; skill returns in 1-2 days",
+            "correctedValueCarriesForward": true,
+            "basicFactSlip": "a basic-fact slip inside a procedure goes to the Facts drill, not against the procedure skill",
+            "freshNumbers": "every appearance, including retries and review",
+            "ramp": "easy -> medium -> tricky (IXL-inspired), no score point drops"
+          },
+          "items": [
+            {
+              "subject": "Mathematics",
+              "skill": "terminating decimal → fraction in lowest terms",
+              "level": "easy",
+              "prompt": "Write 0.85 as a fraction in lowest terms.",
+              "steps": [
+                {
+                  "step": "Place value",
+                  "answer": "85/100",
+                  "hint": "Hundredths.",
+                  "reasonIfShown": "Two digits after the decimal."
+                },
+                {
+                  "step": "Divide by the GCF",
+                  "answer": "17/20",
+                  "hint": "GCF of 85 and 100 is 5.",
+                  "reasonIfShown": "Reduce until no common factor is left."
+                },
+                {
+                  "step": "Divide back to check",
+                  "answer": "0.85",
+                  "hint": "17 ÷ 20.",
+                  "reasonIfShown": "Must give the original decimal."
+                }
+              ],
+              "answer": "17/20",
+              "mode": "step_by_step",
+              "source": "missed skill Dec 18",
+              "topic": "terminating-and-repeating-decimals"
+            },
+            {
+              "format": "labeling",
+              "subject": "Language Arts",
+              "skill": "identify simple subject and verb",
+              "prompt": "Label the simple subject and the simple predicate (verb) in: \"My older sister baked fresh bread.\"",
+              "labels": [
+                {
+                  "part": "sister",
+                  "label": "simple subject"
+                },
+                {
+                  "part": "baked",
+                  "label": "simple predicate (verb)"
+                }
+              ],
+              "tapToHear": "Label the simple subject and the simple predicate (verb) in: \"My older sister baked fresh bread.\"",
+              "topic": "structure-subject-and-predicate"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "discount and sale price",
+              "level": "easy",
+              "prompt": "A $28.00 book is 1/4 off. Find the sale price.",
+              "steps": [
+                {
+                  "step": "Write the fraction off as a decimal",
+                  "answer": "0.25",
+                  "hint": "1/4 = 0.25.",
+                  "reasonIfShown": "Same form makes multiplying easy."
+                },
+                {
+                  "step": "discount = original × decimal off",
+                  "answer": "7.00",
+                  "hint": "28 × 0.25.",
+                  "reasonIfShown": "One-fourth of 28 is 7."
+                },
+                {
+                  "step": "sale price = original − discount",
+                  "answer": "21.00",
+                  "hint": "28 − 7.",
+                  "reasonIfShown": "Subtract the discount from the original price."
+                }
+              ],
+              "answer": "$21.00",
+              "mode": "step_by_step",
+              "topic": "using-decimals"
+            },
+            {
+              "format": "tap_choice",
+              "subject": "History & Geography",
+              "skill": "Great Basin",
+              "prompt": "Why does water in the Great Basin not reach the ocean?",
+              "answer": "The Great Basin is surrounded by higher land, so water is trapped and evaporates.",
+              "rubric": [
+                "answer",
+                "reason",
+                "unit detail"
+              ],
+              "tapToHear": "Why does water in the Great Basin not reach the ocean?",
+              "topic": "the-west",
+              "originalFormat": "explain_why",
+              "choices": [
+                "The Great Basin slopes toward the Pacific, so its rivers flow quickly to the ocean.",
+                "The Great Basin is covered in ice, so its water stays frozen all year.",
+                "The Great Basin is surrounded by higher land, so water is trapped and evaporates."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "format": "labeling",
+              "subject": "Language Arts",
+              "skill": "label S, V, IO, DO",
+              "prompt": "Label each part: \"The teacher gave the class a quiz.\"",
+              "labels": [
+                {
+                  "part": "teacher",
+                  "label": "S"
+                },
+                {
+                  "part": "gave",
+                  "label": "V"
+                },
+                {
+                  "part": "class",
+                  "label": "IO"
+                },
+                {
+                  "part": "quiz",
+                  "label": "DO"
+                }
+              ],
+              "tapToHear": "Label each part: \"The teacher gave the class a quiz.\"",
+              "topic": "patterns-s-v-s-v-do-s-v-do-io"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "scientific → standard",
+              "level": "easy",
+              "prompt": "Write 3.07 × 10^4 in standard notation.",
+              "steps": [
+                {
+                  "step": "Read the exponent",
+                  "answer": "4",
+                  "hint": "The exponent tells how many places to move.",
+                  "reasonIfShown": "Exponent 4 → 4 places."
+                },
+                {
+                  "step": "Move the decimal right, add zeros as needed",
+                  "answer": "30700",
+                  "hint": "3.07 → 30,700.",
+                  "reasonIfShown": "Moving right makes the number bigger."
+                }
+              ],
+              "answer": "30,700",
+              "mode": "step_by_step",
+              "topic": "scientific-notation"
+            }
+          ],
+          "itemCount": 6
+        }
+      },
+      "catechismAndScripture": {
+        "label": "Bible & Catechism",
+        "note": "separate section; content from CATECHISM-PLAN.md / SCRIPTURE-MEMORY-PLAN.md"
+      },
+      "sessionRules": {
+        "timer": false,
+        "softCapMinutes": 20,
+        "overtimeMinutes": 10,
+        "hardStopMinutes": 30,
+        "unfinishedCarryOver": "unfinished items go first next day"
+      },
+      "note": "Jan 11–15 Learn overlay not built in this pass (full Learn overlay scope is Jan 4–8); Daily Review covers the unit review/test topics. Jan 13–15 lessons have no method notes yet."
+    }
+  ],
+  "parentOnly": {
+    "assessmentsByDay": {
+      "2027-01-04": [
+        "Language Arts 7th Grade — Test: Biographies and Grammar (Affixes)"
+      ],
+      "2027-01-05": [],
+      "2027-01-06": [
+        "General Science I — Quiz 3: Astronomers"
+      ],
+      "2027-01-07": [
+        "History and Geography 7th Grade — Project: My Own State (due)"
+      ],
+      "2027-01-08": [
+        "General Science I — Test: Earth in Space (Part 1)",
+        "Mathematics 700 Fundamentals — Quiz 2: Applying Decimals",
+        "History and Geography 7th Grade — Quiz 3: Physical and Cultural Regions of the Midwest and the West",
+        "Language Arts 7th Grade — Essay: Using Sentence Patterns (due)"
+      ],
+      "2027-01-11": [
+        "Mathematics 700 Fundamentals — Review"
+      ],
+      "2027-01-12": [
+        "Language Arts 7th Grade — Quiz 1: Sentence Structure and Patterns",
+        "Language Arts 7th Grade — Spelling Quiz 1: Content Area Words",
+        "Mathematics 700 Fundamentals — Test",
+        "History and Geography 7th Grade — Test: History and Geography of Our States"
+      ],
+      "2027-01-13": [],
+      "2027-01-14": [
+        "General Science I — Quiz 1: The Sun's Energy"
+      ],
+      "2027-01-15": []
+    },
+    "note": "Quiz/test names are parent-only; kid-facing content never names a quiz or test."
+  }
+}

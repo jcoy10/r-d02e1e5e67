@@ -1,0 +1,172 @@
+{
+  "student": "Madison",
+  "slug": "spelling-lesson-4-antonyms",
+  "subject": "Language Arts",
+  "course": "Language Arts 4th Grade",
+  "unit": "Word Play",
+  "monarchLesson": "Spelling Lesson 4: Antonyms",
+  "scheduledDate": "2027-01-08",
+  "kidFacingSection": "Today's Lessons",
+  "learn": {
+    "curiosityHook": "If \"noisy\" and \"quiet\" are opposites, how many other opposite pairs are hiding in this week's spelling list?",
+    "screens": [
+      {
+        "kind": "teach",
+        "title": "Antonyms are words with opposite meanings",
+        "body": [
+          "Antonym pairs: before/after, ahead/behind, bitter/sweet, clean/dirty, enemy/friend, noisy/quiet, afloat/sunken.",
+          "Other spelling words on the list: accept, afraid, bright, decline, lazy."
+        ],
+        "tapToHear": "Antonym pairs: before/after, ahead/behind, bitter/sweet, clean/dirty, enemy/friend, noisy/quiet, afloat/sunken. Other spelling words on the list: accept, afraid, bright, decline, lazy.",
+        "diagram": {
+          "type": "antonym_pair_cards",
+          "spec": "Seven pairs of cards joined by '↔ opposite'; tap to hear each word and its Monarch meaning."
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "ABC order and unscrambling",
+        "body": [
+          "Put spelling words in alphabetical order; when words start with the same letters, compare the next letter (accept, afloat, afraid, after, ahead).",
+          "Unscramble letters to make a spelling word, using its antonym as a hint."
+        ],
+        "tapToHear": "Put spelling words in alphabetical order; when words start with the same letters, compare the next letter (accept, afloat, afraid, after, ahead). Unscramble letters to make a spelling word, using its antonym as a hint.",
+        "workedExample": {
+          "problem": "Alphabetical order: after, accept, afraid",
+          "steps": [
+            "All start with af-",
+            "Third letter: t, c, r",
+            "accept, afraid, after"
+          ]
+        }
+      },
+      {
+        "kind": "solo_flight",
+        "title": "Solo flight",
+        "prompt": "Which spelling word is the antonym of \"noisy\"?",
+        "answer": "quiet",
+        "hintsAllowed": false,
+        "note": "One no-hint check before Monarch.",
+        "tapToHear": "Which spelling word is the antonym of \"noisy\"?"
+      }
+    ],
+    "screenCount": 3
+  },
+  "dailyReviewBank": {
+    "facts": [
+      {
+        "format": "matching",
+        "subject": "Language Arts",
+        "skill": "antonym pairs",
+        "prompt": "Match each word to its antonym.",
+        "pairs": [
+          [
+            "before",
+            "after"
+          ],
+          [
+            "ahead",
+            "behind"
+          ],
+          [
+            "bitter",
+            "sweet"
+          ],
+          [
+            "clean",
+            "dirty"
+          ],
+          [
+            "enemy",
+            "friend"
+          ],
+          [
+            "noisy",
+            "quiet"
+          ],
+          [
+            "afloat",
+            "sunken"
+          ]
+        ],
+        "tapToHear": "Match each word to its antonym."
+      },
+      {
+        "format": "ordering",
+        "subject": "Language Arts",
+        "skill": "alphabetical order with same first letters",
+        "prompt": "Put these spelling words in alphabetical order.",
+        "items": [
+          "after",
+          "accept",
+          "ahead",
+          "afraid",
+          "afloat"
+        ],
+        "answer": [
+          "accept",
+          "afloat",
+          "afraid",
+          "after",
+          "ahead"
+        ],
+        "tapToHear": "Put these spelling words in alphabetical order."
+      },
+      {
+        "format": "recall_before_choices",
+        "subject": "Language Arts",
+        "skill": "spelling meanings",
+        "prompt": "Before looking at choices, say what \"decline\" means.",
+        "answer": "to slope downward; decay",
+        "choices": [
+          "to slope downward; decay",
+          "to willingly take what is offered",
+          "submerged",
+          "full of noise"
+        ],
+        "tapToHear": "Before looking at choices, say what \"decline\" means."
+      },
+      {
+        "format": "sorting",
+        "subject": "Language Arts",
+        "skill": "phonics sorts",
+        "prompt": "Sort the words by spelling pattern.",
+        "groups": {
+          "\"ea\" words": [
+            "ahead",
+            "clean"
+          ],
+          "Silent final e": [
+            "before",
+            "decline"
+          ],
+          "Ending in y": [
+            "dirty",
+            "noisy",
+            "lazy"
+          ]
+        },
+        "tapToHear": "Sort the words by spelling pattern."
+      }
+    ],
+    "problemSolving": [
+      {
+        "format": "fill_in",
+        "subject": "Language Arts",
+        "skill": "unscramble with antonym hint",
+        "prompt": "Unscramble \"etews\" (antonym of bitter).",
+        "answer": "sweet",
+        "tapToHear": "Unscramble \"etews\" (antonym of bitter)."
+      },
+      {
+        "format": "fill_in",
+        "subject": "Language Arts",
+        "skill": "sentence completion with antonyms",
+        "prompt": "Fill in the antonym: \"The library is ___, but the playground is noisy.\"",
+        "answer": "quiet",
+        "tapToHear": "Fill in the antonym: \"The library is ___, but the playground is noisy.\""
+      }
+    ]
+  },
+  "sourceNotes": "method-notes/madison/spelling-lesson-4-antonyms.md"
+}

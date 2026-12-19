@@ -1,0 +1,244 @@
+{
+  "student": "Silas",
+  "slug": "democracy",
+  "subject": "History & Geography",
+  "course": "History and Geography 5th Grade",
+  "unit": "Thirteen Colonies Become a New Nation",
+  "monarchLesson": "Democracy",
+  "scheduledDate": "2027-01-08",
+  "kidFacingSection": "Today's Lessons",
+  "learn": {
+    "curiosityHook": "Why is a cracked bell in Philadelphia one of America's most famous symbols of freedom?",
+    "screens": [
+      {
+        "kind": "vocab",
+        "title": "Democracy words",
+        "body": [
+          "Tap each word to hear its meaning."
+        ],
+        "tapToHear": "Tap each word to hear its meaning.",
+        "vocab": [
+          {
+            "term": "allegiance",
+            "definition": "loyalty and service"
+          },
+          {
+            "term": "duty",
+            "definition": "an obligation or requirement; a tax placed on imports (products coming into a country) and exports (products going out of a country)"
+          },
+          {
+            "term": "endowed",
+            "definition": "to be given a special gift"
+          },
+          {
+            "term": "ideal",
+            "definition": "a perfect pattern to live up to"
+          },
+          {
+            "term": "justice",
+            "definition": "fair treatment"
+          },
+          {
+            "term": "patriotism",
+            "definition": "loyalty to one's country"
+          },
+          {
+            "term": "pledge",
+            "definition": "a promise"
+          },
+          {
+            "term": "pursuit",
+            "definition": "the act of seeking"
+          },
+          {
+            "term": "symbol",
+            "definition": "a picture or item that stands for something"
+          }
+        ]
+      },
+      {
+        "kind": "teach",
+        "title": "Beliefs about democracy and the Bill of Rights",
+        "body": [
+          "The Declaration of Independence stated beliefs about democracy: all men are created equal; the people hold the highest power through voting. In a democratic republic, people elect representatives.",
+          "Four basic truths: all men are created equal; endowed by their Creator with rights (life, liberty, pursuit of happiness); government gets its power from the people; people may change the government if it doesn't protect their rights.",
+          "Bill of Rights freedoms: religion, speech, press, peaceful assembly."
+        ],
+        "tapToHear": "The Declaration of Independence stated beliefs about democracy: all men are created equal; the people hold the highest power through voting. In a democratic republic, people elect representatives. Four basic truths: all men are created equal; endowed by their Creator with rights (life, liberty, pursuit of happiness); government gets its power from the people; people may change the government if it doesn't protect their rights. Bill of Rights freedoms: religion, speech, press, peaceful assembly.",
+        "faithConnection": {
+          "text": "Monarch's lesson grounds the equal worth of every person in Scripture: \"And he made from one man every nation of mankind to live on all the face of the earth...\" (Acts 17:26, ESV)"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Symbols and flag rules",
+        "body": [
+          "Symbols: the Liberty Bell (Philadelphia; cracked, not rung since 1846; \"Proclaim liberty throughout all the land\"); the Statue of Liberty (New York, a gift from France); the flag \"Old Glory\" or \"Stars and Stripes.\"",
+          "Flag rules: take it down at sunset unless it is lit; never let it touch the ground or water; men and boys remove hats; burn it when torn; at half-mast, raise it to the top first, then lower it.",
+          "Flag history: on June 14, 1777, the Continental Congress set 13 stripes, red and white, and 13 white stars in a blue field."
+        ],
+        "tapToHear": "Symbols: the Liberty Bell (Philadelphia; cracked, not rung since 1846; \"Proclaim liberty throughout all the land\"); the Statue of Liberty (New York, a gift from France); the flag \"Old Glory\" or \"Stars and Stripes.\" Flag rules: take it down at sunset unless it is lit; never let it touch the ground or water; men and boys remove hats; burn it when torn; at half-mast, raise it to the top first, then lower it. Flag history: on June 14, 1777, the Continental Congress set 13 stripes, red and white, and 13 white stars in a blue field.",
+        "diagram": {
+          "type": "flag_rules_chart",
+          "spec": "Drawing of the U.S. flag on a staff with callouts: top of staff, never touch ground, lit if flown at night, half-mast order (raise to top → lower)."
+        }
+      },
+      {
+        "kind": "solo_flight",
+        "title": "Solo flight",
+        "prompt": "Name two freedoms listed in the Bill of Rights.",
+        "answer": "religion and speech (also press, peaceful assembly)",
+        "hintsAllowed": false,
+        "note": "One no-hint check before Monarch.",
+        "tapToHear": "Name two freedoms listed in the Bill of Rights."
+      }
+    ],
+    "screenCount": 4,
+    "endOfLessonCheckoff": {
+      "kind": "monarch_checkoff",
+      "label": "I watched/completed this in Monarch",
+      "monarchMedia": [
+        "Video 1:10 with transcript",
+        "Photos"
+      ],
+      "loggedTo": "Parent Page",
+      "proofQuestion": false
+    }
+  },
+  "dailyReviewBank": {
+    "facts": [
+      {
+        "format": "matching",
+        "subject": "History & Geography",
+        "skill": "democracy vocabulary",
+        "prompt": "Match each word to its meaning.",
+        "pairs": [
+          [
+            "allegiance",
+            "loyalty and service"
+          ],
+          [
+            "endowed",
+            "to be given a special gift"
+          ],
+          [
+            "justice",
+            "fair treatment"
+          ],
+          [
+            "patriotism",
+            "loyalty to one's country"
+          ],
+          [
+            "pledge",
+            "a promise"
+          ],
+          [
+            "symbol",
+            "a picture or item that stands for something"
+          ]
+        ],
+        "tapToHear": "Match each word to its meaning."
+      },
+      {
+        "format": "sorting",
+        "subject": "History & Geography",
+        "skill": "Bill of Rights freedoms",
+        "prompt": "Which of these are freedoms in the Bill of Rights?",
+        "items": [
+          "religion",
+          "speech",
+          "owning land",
+          "press",
+          "peaceful assembly"
+        ],
+        "answer": [
+          "religion",
+          "speech",
+          "press",
+          "peaceful assembly"
+        ],
+        "tapToHear": "Which of these are freedoms in the Bill of Rights?"
+      },
+      {
+        "format": "matching",
+        "subject": "History & Geography",
+        "skill": "American symbols",
+        "prompt": "Match each symbol to its fact.",
+        "pairs": [
+          [
+            "Liberty Bell",
+            "Philadelphia; cracked; not rung since 1846"
+          ],
+          [
+            "Statue of Liberty",
+            "New York; gift from France"
+          ],
+          [
+            "flag",
+            "\"Old Glory\" or \"Stars and Stripes\""
+          ]
+        ],
+        "tapToHear": "Match each symbol to its fact."
+      },
+      {
+        "format": "true_false_fix_it",
+        "subject": "History & Geography",
+        "skill": "flag rules",
+        "prompt": "True or false? A torn flag should be thrown in the trash.",
+        "answer": "False",
+        "fix": "A torn flag should be burned.",
+        "tapToHear": "True or false? A torn flag should be thrown in the trash."
+      },
+      {
+        "format": "recall_before_choices",
+        "subject": "History & Geography",
+        "skill": "flag date",
+        "prompt": "On what date did the Continental Congress set the flag's 13 stripes and 13 stars?",
+        "answer": "June 14, 1777",
+        "tapToHear": "On what date did the Continental Congress set the flag's 13 stripes and 13 stars?"
+      }
+    ],
+    "problemSolving": [
+      {
+        "format": "tap_choice",
+        "subject": "History & Geography",
+        "skill": "half-mast",
+        "prompt": "How is a flag flown at half-mast?",
+        "answer": "Raise it to the top of the staff first, then lower it to half-mast; raise it to the top again before lowering it for the day.",
+        "rubric": [
+          "answer",
+          "unit detail"
+        ],
+        "tapToHear": "How is a flag flown at half-mast?",
+        "originalFormat": "explain_why",
+        "choices": [
+          "Raise it straight to the halfway point, then lower it from there at the end of the day.",
+          "Raise it to the top of the staff first, then lower it to half-mast; raise it to the top again before lowering it for the day.",
+          "Lower it to the bottom of the staff first, then raise it halfway up."
+        ],
+        "correctIndex": 1
+      },
+      {
+        "format": "tap_choice",
+        "subject": "History & Geography",
+        "skill": "freedom and responsibility",
+        "prompt": "What is the relationship between freedom and responsibility?",
+        "answer": "For every freedom you enjoy, you have a responsibility to keep that freedom.",
+        "rubric": [
+          "answer",
+          "reason"
+        ],
+        "tapToHear": "What is the relationship between freedom and responsibility?",
+        "originalFormat": "explain_why",
+        "choices": [
+          "Freedom means you have no responsibilities to anyone else.",
+          "Responsibilities belong only to leaders, not to people who enjoy freedoms.",
+          "For every freedom you enjoy, you have a responsibility to keep that freedom."
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "sourceNotes": "method-notes/silas/democracy.md"
+}

@@ -1,0 +1,178 @@
+{
+  "student": "Jordyn",
+  "slug": "historical-perspectives",
+  "subject": "History & Geography",
+  "course": "World Geography",
+  "unit": "Uses of Geography",
+  "monarchLesson": "Historical Perspectives",
+  "scheduledDate": "2027-01-07",
+  "kidFacingSection": "Today's Lessons",
+  "learn": {
+    "curiosityHook": "Why do geographers say history is a story and geography is its setting?",
+    "screens": [
+      {
+        "kind": "teach",
+        "title": "Setting the scene",
+        "body": [
+          "History is a story; geography is its setting — each affects the other.",
+          "The first settlers came from Asia. Europeans sought wealth, freedom, and adventure."
+        ],
+        "tapToHear": "History is a story; geography is its setting — each affects the other. The first settlers came from Asia. Europeans sought wealth, freedom, and adventure.",
+        "diagram": {
+          "type": "north_america_timeline_map",
+          "spec": "Outline map of North America with timeline pins: Greenland — Eric the Red ~981; Canada — Cartier 1534, Quebec 1608; US — St. Augustine 1565; Mexico — Spanish conquer Aztecs 1519, independence 1821."
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Greenland and Canada",
+        "body": [
+          "Greenland: the Inuit were first; Eric the Red about 981; Hans Egede 1721; Denmark took control in 1814; strategic (WWII US bases; 1951 defense agreement); joined the EU in 1972 and withdrew in 1985 over fishing quotas.",
+          "Canada: Leif Eriksson about 1000 (failed); Cartier 1534, \"New France\"; Quebec 1608; French and Indian War 1763 → British; French/English conflict in Quebec; Nunavut (Inuit self-rule); peacekeeper."
+        ],
+        "tapToHear": "Greenland: the Inuit were first; Eric the Red about 981; Hans Egede 1721; Denmark took control in 1814; strategic (WWII US bases; 1951 defense agreement); joined the EU in 1972 and withdrew in 1985 over fishing quotas. Canada: Leif Eriksson about 1000 (failed); Cartier 1534, \"New France\"; Quebec 1608; French and Indian War 1763 → British; French/English conflict in Quebec; Nunavut (Inuit self-rule); peacekeeper."
+      },
+      {
+        "kind": "teach",
+        "title": "United States and Mexico",
+        "body": [
+          "US: St. Augustine 1565 (Spanish); French Louisiana; English 13 colonies on the Atlantic coast; Revolutionary War; westward movement (population, gold, Homestead Act); Civil War; two world wars; Cold War (US vs USSR).",
+          "Mexico: Maya and Aztecs (Tenochtitlan/Mexico City); Spanish conquered the Aztecs in 1519, New Spain for 300 years; independence 1810–1821; Mexican-American War lost about half its territory; Juárez 1855; Maximilian 1864–67; petroleum; NAFTA 1994; WTO 1996."
+        ],
+        "tapToHear": "US: St. Augustine 1565 (Spanish); French Louisiana; English 13 colonies on the Atlantic coast; Revolutionary War; westward movement (population, gold, Homestead Act); Civil War; two world wars; Cold War (US vs USSR). Mexico: Maya and Aztecs (Tenochtitlan/Mexico City); Spanish conquered the Aztecs in 1519, New Spain for 300 years; independence 1810–1821; Mexican-American War lost about half its territory; Juárez 1855; Maximilian 1864–67; petroleum; NAFTA 1994; WTO 1996."
+      },
+      {
+        "kind": "solo_flight",
+        "title": "Solo flight",
+        "prompt": "Who formed the first European settlement in Greenland?",
+        "answer": "Eric the Red",
+        "hintsAllowed": false,
+        "note": "One no-hint check before Monarch.",
+        "accept": [
+          "Eric the Red",
+          "Erik the Red"
+        ],
+        "tapToHear": "Who formed the first European settlement in Greenland?"
+      }
+    ],
+    "screenCount": 4,
+    "endOfLessonCheckoff": {
+      "kind": "monarch_checkoff",
+      "label": "I watched/completed this in Monarch",
+      "monarchMedia": [
+        "Video 2:22 (modern Mexico)",
+        "Printable outline map of North America",
+        "Long reading"
+      ],
+      "loggedTo": "Parent Page",
+      "proofQuestion": false
+    }
+  },
+  "dailyReviewBank": {
+    "facts": [
+      {
+        "format": "matching",
+        "subject": "History & Geography",
+        "skill": "North American history",
+        "prompt": "Match each country to a fact from its history.",
+        "pairs": [
+          [
+            "Greenland",
+            "Eric the Red formed the first European settlement"
+          ],
+          [
+            "Canada",
+            "France had the first successful settlements"
+          ],
+          [
+            "United States",
+            "English 13 colonies on the Atlantic coast"
+          ],
+          [
+            "Mexico",
+            "Maya and Aztec civilizations before Europeans"
+          ]
+        ],
+        "tapToHear": "Match each country to a fact from its history."
+      },
+      {
+        "format": "ordering",
+        "subject": "History & Geography",
+        "skill": "Mexico timeline",
+        "prompt": "Put these events in Mexico's history in order.",
+        "items": [
+          "independence",
+          "Spanish conquer the Aztecs",
+          "NAFTA",
+          "Mexican-American War"
+        ],
+        "answer": [
+          "Spanish conquer the Aztecs (1519)",
+          "independence (1821)",
+          "Mexican-American War (1846–48)",
+          "NAFTA (1994)"
+        ],
+        "tapToHear": "Put these events in Mexico's history in order."
+      },
+      {
+        "format": "true_false_fix_it",
+        "subject": "History & Geography",
+        "skill": "first inhabitants",
+        "prompt": "True or false? The first inhabitants of Greenland were the Vikings.",
+        "answer": "False",
+        "fix": "The first inhabitants of Greenland were the Inuit; Eric the Red, a Viking, formed the first European settlement.",
+        "tapToHear": "True or false? The first inhabitants of Greenland were the Vikings."
+      },
+      {
+        "format": "recall_before_choices",
+        "subject": "History & Geography",
+        "skill": "history and geography",
+        "prompt": "How do geographers describe the relationship between history and geography?",
+        "answer": "History is a story; geography is its setting.",
+        "tapToHear": "How do geographers describe the relationship between history and geography?"
+      }
+    ],
+    "problemSolving": [
+      {
+        "format": "tap_choice",
+        "subject": "History & Geography",
+        "skill": "westward movement",
+        "prompt": "Why did settlers move west in the United States?",
+        "answer": "Population growth, the discovery of gold, and land offered by the Homestead Act drew settlers west.",
+        "rubric": [
+          "answer",
+          "reason",
+          "unit detail"
+        ],
+        "tapToHear": "Why did settlers move west in the United States?",
+        "originalFormat": "explain_why",
+        "choices": [
+          "Settlers moved west mainly to escape the gold rush happening in the East.",
+          "The government closed western lands, so settlers moved there to protest.",
+          "Population growth, the discovery of gold, and land offered by the Homestead Act drew settlers west."
+        ],
+        "correctIndex": 2
+      },
+      {
+        "format": "tap_choice",
+        "subject": "History & Geography",
+        "skill": "Greenland strategic",
+        "prompt": "Why was Greenland strategically important?",
+        "answer": "Its location between North America and Europe made it useful for defense, with US bases in WWII and a 1951 defense agreement.",
+        "rubric": [
+          "answer",
+          "reason"
+        ],
+        "tapToHear": "Why was Greenland strategically important?",
+        "originalFormat": "explain_why",
+        "choices": [
+          "Its location between North America and Europe made it useful for defense, with US bases in WWII and a 1951 defense agreement.",
+          "Its warm climate and large farms made it important for feeding Europe.",
+          "It was far from both North America and Europe, so no country wanted to defend it."
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  "sourceNotes": "method-notes/jordyn/historical-perspectives.md"
+}

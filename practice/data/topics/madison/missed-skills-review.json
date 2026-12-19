@@ -1,0 +1,98 @@
+{
+  "student": "Madison",
+  "slug": "missed-skills-review",
+  "subject": "Science",
+  "course": "Science 400 / History and Geography 4th Grade",
+  "unit": "Earlier units",
+  "monarchLesson": "Missed skills review",
+  "scheduledDate": "2026-12-15",
+  "kidFacingSection": "Daily Review",
+  "dailyReviewBank": {
+    "facts": [
+      {
+        "format": "matching",
+        "subject": "Science",
+        "skill": "resource jobs (missed Dec 15)",
+        "prompt": "Match each resource to its job.",
+        "pairs": [
+          [
+            "water",
+            "makes energy (dams)"
+          ],
+          [
+            "air",
+            "holds heat after sunset"
+          ],
+          [
+            "sun",
+            "source of light"
+          ]
+        ],
+        "source": "missed skill Dec 15: Resources",
+        "tapToHear": "Match each resource to its job."
+      },
+      {
+        "format": "matching",
+        "subject": "History & Geography",
+        "skill": "land vs water words (missed Dec 14)",
+        "prompt": "Match each word to its meaning.",
+        "pairs": [
+          [
+            "continent",
+            "one of the great seven land masses"
+          ],
+          [
+            "isthmus",
+            "a narrow strip of land connecting two larger pieces of land"
+          ],
+          [
+            "peninsula",
+            "land surrounded by water on three sides"
+          ],
+          [
+            "harbor",
+            "a sheltered place where ships anchor"
+          ],
+          [
+            "mouth",
+            "where a river flows into a larger body of water"
+          ]
+        ],
+        "source": "missed skill Dec 14: Seaport Cities",
+        "tapToHear": "Match each word to its meaning."
+      },
+      {
+        "format": "true_false_fix_it",
+        "subject": "Science",
+        "skill": "food chain direction (missed Dec 15)",
+        "prompt": "True or false? A food chain starts with the animal that eats.",
+        "answer": "False",
+        "fix": "A food chain starts with the plant (or the sun); the arrow means \"gives energy to.\"",
+        "source": "missed skill Dec 15: Food Chains",
+        "tapToHear": "True or false? A food chain starts with the animal that eats."
+      }
+    ],
+    "problemSolving": [
+      {
+        "format": "ordering",
+        "subject": "Science",
+        "skill": "food chain order",
+        "prompt": "Put in food-chain order, starting with the producer: hawk, grass, grasshopper.",
+        "items": [
+          "hawk",
+          "grass",
+          "grasshopper"
+        ],
+        "answer": [
+          "grass",
+          "grasshopper",
+          "hawk"
+        ],
+        "source": "missed skill Dec 15: Food Chains",
+        "tapToHear": "Put in food-chain order, starting with the producer: hawk, grass, grasshopper."
+      }
+    ]
+  },
+  "sourceNotes": "method-notes/madison/(missed-skills.md)",
+  "note": "Review-only topic carrying Madison's Dec 14–15 missed skills into Daily Review."
+}

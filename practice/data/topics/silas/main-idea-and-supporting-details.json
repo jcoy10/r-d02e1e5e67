@@ -1,0 +1,201 @@
+{
+  "student": "Silas",
+  "slug": "main-idea-and-supporting-details",
+  "subject": "Language Arts",
+  "course": "Language Arts 5th Grade",
+  "unit": "Effective Communication",
+  "monarchLesson": "Main Idea and Supporting Details",
+  "scheduledDate": "2027-01-08",
+  "kidFacingSection": "Today's Lessons",
+  "learn": {
+    "curiosityHook": "Can a paragraph tell you something important without ever saying it out loud?",
+    "screens": [
+      {
+        "kind": "vocab",
+        "title": "Reading words",
+        "body": [
+          "Tap each word to hear its meaning."
+        ],
+        "tapToHear": "Tap each word to hear its meaning.",
+        "vocab": [
+          {
+            "term": "analyze",
+            "definition": "to examine carefully; separate into parts to find out what something is made of"
+          },
+          {
+            "term": "imply",
+            "definition": "to mean something without saying it outright; suggest"
+          },
+          {
+            "term": "infer",
+            "definition": "to find out by thinking; conclude"
+          },
+          {
+            "term": "particle",
+            "definition": "a very little bit"
+          },
+          {
+            "term": "microscopic",
+            "definition": "anything so tiny that it cannot be seen without using a microscope"
+          },
+          {
+            "term": "toxicity",
+            "definition": "poisonous quality"
+          },
+          {
+            "term": "geologist",
+            "definition": "a person who knows about the science that deals with the earth's crust, the layers of the earth's crust, and their history"
+          }
+        ]
+      },
+      {
+        "kind": "teach",
+        "title": "Main idea, topic sentence, supporting details",
+        "body": [
+          "The main idea is what the paragraph is about; the topic sentence introduces it. The topic sentence can be introductory (beginning), within the paragraph, or summary (end).",
+          "Supporting details are factual information (whole or part sentences) about the main idea.",
+          "Note-taking hints: use correct, reliable information; be brief and use your own words; write only important information; highlight supporting details."
+        ],
+        "tapToHear": "The main idea is what the paragraph is about; the topic sentence introduces it. The topic sentence can be introductory (beginning), within the paragraph, or summary (end). Supporting details are factual information (whole or part sentences) about the main idea. Note-taking hints: use correct, reliable information; be brief and use your own words; write only important information; highlight supporting details."
+      },
+      {
+        "kind": "teach",
+        "title": "Inference, facts, and opinions",
+        "body": [
+          "An inference is \"reading between the lines\": ideas that are implied, not stated, and can be proved with supporting details.",
+          "A fact is a statement that has been proven; an opinion is what a person thinks or feels about a fact (it varies by person)."
+        ],
+        "tapToHear": "An inference is \"reading between the lines\": ideas that are implied, not stated, and can be proved with supporting details. A fact is a statement that has been proven; an opinion is what a person thinks or feels about a fact (it varies by person).",
+        "diagram": {
+          "type": "main_idea_map",
+          "spec": "Center box 'Main idea' with three arrows to 'Supporting detail' boxes; side note: topic sentence can be at beginning, middle, or end."
+        }
+      },
+      {
+        "kind": "solo_flight",
+        "title": "Solo flight",
+        "prompt": "Is \"Winter is the best season\" a fact or an opinion?",
+        "answer": "opinion",
+        "hintsAllowed": false,
+        "note": "One no-hint check before Monarch.",
+        "tapToHear": "Is \"Winter is the best season\" a fact or an opinion?"
+      }
+    ],
+    "screenCount": 4,
+    "endOfLessonCheckoff": {
+      "kind": "monarch_checkoff",
+      "label": "I watched/completed this in Monarch",
+      "monarchMedia": [
+        "Video 1:21 \"Looking For Main Ideas\"",
+        "Video 0:52 on inferring",
+        "Reading passage: \"Eating Snow Is Not Cool!\""
+      ],
+      "loggedTo": "Parent Page",
+      "proofQuestion": false
+    }
+  },
+  "dailyReviewBank": {
+    "facts": [
+      {
+        "format": "matching",
+        "subject": "Language Arts",
+        "skill": "reading vocabulary",
+        "prompt": "Match each word to its meaning.",
+        "pairs": [
+          [
+            "infer",
+            "to find out by thinking; conclude"
+          ],
+          [
+            "imply",
+            "to mean something without saying it outright; suggest"
+          ],
+          [
+            "analyze",
+            "to examine carefully; separate into parts to find out what something is made of"
+          ],
+          [
+            "particle",
+            "a very little bit"
+          ]
+        ],
+        "tapToHear": "Match each word to its meaning."
+      },
+      {
+        "format": "sorting",
+        "subject": "Language Arts",
+        "skill": "fact or opinion",
+        "prompt": "Sort each statement into Fact or Opinion.",
+        "groups": {
+          "Fact": [
+            "Water freezes at 32°F.",
+            "A geologist studies the earth's crust."
+          ],
+          "Opinion": [
+            "Snow is beautiful.",
+            "Winter is the best season."
+          ]
+        },
+        "tapToHear": "Sort each statement into Fact or Opinion."
+      },
+      {
+        "format": "recall_before_choices",
+        "subject": "Language Arts",
+        "skill": "topic sentence locations",
+        "prompt": "Where can a topic sentence be found in a paragraph?",
+        "answer": "at the beginning (introductory), within the paragraph, or at the end (summary)",
+        "tapToHear": "Where can a topic sentence be found in a paragraph?"
+      },
+      {
+        "format": "true_false_fix_it",
+        "subject": "Language Arts",
+        "skill": "inference",
+        "prompt": "True or false? An inference is stated directly in the paragraph.",
+        "answer": "False",
+        "fix": "An inference is implied, not stated — \"reading between the lines\" — and can be proved with supporting details.",
+        "tapToHear": "True or false? An inference is stated directly in the paragraph."
+      }
+    ],
+    "problemSolving": [
+      {
+        "format": "tap_choice",
+        "subject": "Language Arts",
+        "skill": "supporting details",
+        "prompt": "What do supporting details do?",
+        "answer": "Supporting details give factual information about the main idea.",
+        "rubric": [
+          "answer",
+          "unit detail"
+        ],
+        "tapToHear": "What do supporting details do?",
+        "originalFormat": "explain_why",
+        "choices": [
+          "Supporting details introduce a new main idea for each paragraph.",
+          "Supporting details give factual information about the main idea.",
+          "Supporting details give the reader's opinion about the topic."
+        ],
+        "correctIndex": 1
+      },
+      {
+        "format": "tap_choice",
+        "subject": "Language Arts",
+        "skill": "find the main idea",
+        "prompt": "Read: \"City parks help everyone. They give families a place to play. They give birds and squirrels a home. They also clean the air.\" What is the main idea?",
+        "answer": "City parks help everyone.",
+        "rubric": [
+          "main idea",
+          "supporting details named"
+        ],
+        "tapToHear": "Read: \"City parks help everyone. They give families a place to play. They give birds and squirrels a home. They also clean the air.\" What is the main idea?",
+        "originalFormat": "answer_the_question",
+        "choices": [
+          "They give birds and squirrels a home.",
+          "They also clean the air.",
+          "City parks help everyone."
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "sourceNotes": "method-notes/silas/main-idea-and-supporting-details.md"
+}

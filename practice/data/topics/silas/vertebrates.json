@@ -1,0 +1,185 @@
+{
+  "student": "Silas",
+  "slug": "vertebrates",
+  "subject": "Science",
+  "course": "Science_500",
+  "unit": "Animals: Life Cycles",
+  "monarchLesson": "Vertebrates",
+  "scheduledDate": "2027-01-05",
+  "kidFacingSection": "Today's Lessons",
+  "learn": {
+    "curiosityHook": "Do a frog, a bear, and a dolphin have anything in common on the inside?",
+    "screens": [
+      {
+        "kind": "vocab",
+        "title": "Vertebrate",
+        "body": [
+          "Tap each word to hear its meaning."
+        ],
+        "tapToHear": "Tap each word to hear its meaning.",
+        "vocab": [
+          {
+            "term": "vertebrate",
+            "definition": "an animal with a backbone"
+          }
+        ]
+      },
+      {
+        "kind": "teach",
+        "title": "What vertebrates share",
+        "body": [
+          "The backbone connects to other bones that protect organs and give shape.",
+          "Examples: frogs, bears, lizards, wolves, dolphins.",
+          "5 vertebrate categories: amphibians, birds, fish, mammals, reptiles."
+        ],
+        "tapToHear": "The backbone connects to other bones that protect organs and give shape. Examples: frogs, bears, lizards, wolves, dolphins. 5 vertebrate categories: amphibians, birds, fish, mammals, reptiles.",
+        "diagram": {
+          "type": "vertebrate_skeleton",
+          "spec": "Simple side-view skeleton outline of a dog with the backbone highlighted and ribs labeled 'protect organs'; five small icons below labeled amphibians, birds, fish, mammals, reptiles."
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Life stages of vertebrates",
+        "body": [
+          "Life stages: beginning → growth → adulthood → old age → death.",
+          "All begin as fertilized egg cells inside the female's reproductive organs. Some lay eggs (hatch); others give birth to live young (born).",
+          "Growth stage: takes food by mouth — some feed themselves, some are fed by adults; some eat solid food, some milk. It is a time of learning (find food, protect self, function with its species).",
+          "Old age: fur or hair color change, wrinkles, less active, eat less to conserve energy; weakness, disease → death."
+        ],
+        "tapToHear": "Life stages: beginning → growth → adulthood → old age → death. All begin as fertilized egg cells inside the female's reproductive organs. Some lay eggs (hatch); others give birth to live young (born). Growth stage: takes food by mouth — some feed themselves, some are fed by adults; some eat solid food, some milk. It is a time of learning (find food, protect self, function with its species). Old age: fur or hair color change, wrinkles, less active, eat less to conserve energy; weakness, disease → death.",
+        "diagram": {
+          "type": "life_stage_line",
+          "spec": "Horizontal arrow with 5 labeled boxes: beginning, growth, adulthood, old age, death."
+        }
+      },
+      {
+        "kind": "solo_flight",
+        "title": "Solo flight",
+        "prompt": "What are the five life stages of a vertebrate, in order?",
+        "answer": "beginning, growth, adulthood, old age, death",
+        "hintsAllowed": false,
+        "note": "One no-hint check before Monarch.",
+        "tapToHear": "What are the five life stages of a vertebrate, in order?"
+      }
+    ],
+    "screenCount": 4,
+    "endOfLessonCheckoff": {
+      "kind": "monarch_checkoff",
+      "label": "I watched/completed this in Monarch",
+      "monarchMedia": [
+        "Audio with transcript"
+      ],
+      "loggedTo": "Parent Page",
+      "proofQuestion": false
+    }
+  },
+  "dailyReviewBank": {
+    "facts": [
+      {
+        "format": "ordering",
+        "subject": "Science",
+        "skill": "life stages",
+        "prompt": "Put the life stages of a vertebrate in order.",
+        "items": [
+          "old age",
+          "beginning",
+          "death",
+          "growth",
+          "adulthood"
+        ],
+        "answer": [
+          "beginning",
+          "growth",
+          "adulthood",
+          "old age",
+          "death"
+        ],
+        "tapToHear": "Put the life stages of a vertebrate in order."
+      },
+      {
+        "format": "matching",
+        "subject": "Science",
+        "skill": "vertebrate categories",
+        "prompt": "Sort these animals into their vertebrate category.",
+        "pairs": [
+          [
+            "frog",
+            "amphibian"
+          ],
+          [
+            "bear",
+            "mammal"
+          ],
+          [
+            "lizard",
+            "reptile"
+          ],
+          [
+            "dolphin",
+            "mammal"
+          ]
+        ],
+        "tapToHear": "Sort these animals into their vertebrate category."
+      },
+      {
+        "format": "recall_before_choices",
+        "subject": "Science",
+        "skill": "vertebrate definition",
+        "prompt": "What is a vertebrate?",
+        "answer": "an animal with a backbone",
+        "tapToHear": "What is a vertebrate?"
+      },
+      {
+        "format": "true_false_fix_it",
+        "subject": "Science",
+        "skill": "beginning of life",
+        "prompt": "True or false? All vertebrates begin as fertilized egg cells.",
+        "answer": "True",
+        "tapToHear": "True or false? All vertebrates begin as fertilized egg cells."
+      }
+    ],
+    "problemSolving": [
+      {
+        "format": "tap_choice",
+        "subject": "Science",
+        "skill": "growth stage learning",
+        "prompt": "What does a young vertebrate learn during the growth stage?",
+        "answer": "It learns to find food, protect itself, and function with its own species.",
+        "rubric": [
+          "answer",
+          "unit detail"
+        ],
+        "tapToHear": "What does a young vertebrate learn during the growth stage?",
+        "originalFormat": "explain_why",
+        "choices": [
+          "It learns to care for its own young and to build a nest.",
+          "It learns to find food, protect itself, and function with its own species.",
+          "It learns to slow down and rest as it reaches old age."
+        ],
+        "correctIndex": 1
+      },
+      {
+        "format": "tap_choice",
+        "subject": "Science",
+        "skill": "backbone job",
+        "prompt": "What does the backbone do?",
+        "answer": "The backbone connects to other bones that protect organs and give the body shape.",
+        "rubric": [
+          "answer",
+          "unit detail"
+        ],
+        "tapToHear": "What does the backbone do?",
+        "originalFormat": "explain_why",
+        "choices": [
+          "The backbone pumps blood through the body and helps it breathe.",
+          "The backbone stores food and water for the animal.",
+          "The backbone connects to other bones that protect organs and give the body shape."
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "sourceNotes": "method-notes/silas/vertebrates.md",
+  "statusNote": "Already completed early (75%, Dec 18). Left untouched; content used for Daily Review."
+}

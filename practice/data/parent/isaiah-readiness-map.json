@@ -1,0 +1,178 @@
+{
+  "student": "Isaiah",
+  "parentOnly": true,
+  "builtOn": "2026-12-18",
+  "topics": [
+    {
+      "topic": "fractions-as-decimals",
+      "feeds": [
+        "Quiz 2: Applying Decimals (Jan 8)",
+        "Review (Jan 11)",
+        "Mathematics Test (Jan 12)"
+      ],
+      "skills": [
+        "fraction → decimal by division",
+        "mixed/improper → decimal",
+        "rounding; ≈",
+        "repeating → bar"
+      ],
+      "readinessSignals": [
+        "solo flight correct without hints",
+        "step-by-step misses on division"
+      ]
+    },
+    {
+      "topic": "using-decimals",
+      "feeds": [
+        "Quiz 2: Applying Decimals (Jan 8)",
+        "Review (Jan 11)",
+        "Mathematics Test (Jan 12)"
+      ],
+      "skills": [
+        "same form before computing",
+        "discount/sale price",
+        "rate = distance ÷ time",
+        "formulas"
+      ],
+      "readinessSignals": [
+        "discount computed then subtracted"
+      ]
+    },
+    {
+      "topic": "scientific-notation",
+      "feeds": [
+        "Quiz 2: Applying Decimals (Jan 8)",
+        "Review (Jan 11)",
+        "Mathematics Test (Jan 12)"
+      ],
+      "skills": [
+        "both directions",
+        "valid notation"
+      ],
+      "readinessSignals": [
+        "placeholder zeros kept"
+      ]
+    },
+    {
+      "topic": "the-metric-system",
+      "feeds": [
+        "Quiz 2: Applying Decimals (Jan 8)",
+        "Review (Jan 11)",
+        "Mathematics Test (Jan 12)"
+      ],
+      "skills": [
+        "prefix order",
+        "direction of decimal move",
+        "dal vs dl"
+      ],
+      "readinessSignals": [
+        "correct direction on smaller → larger"
+      ]
+    },
+    {
+      "topic": "terminating-and-repeating-decimals",
+      "feeds": [
+        "Quiz 2: Applying Decimals (Jan 8)",
+        "Review (Jan 11)",
+        "Mathematics Test (Jan 12)"
+      ],
+      "missedSkill": {
+        "date": "2026-12-18",
+        "skill": "Terminating decimals -> fractions/mixed numbers reduced to lowest terms",
+        "questions": [
+          4,
+          5,
+          6
+        ],
+        "score": "7/10, attempt 1"
+      },
+      "readinessSignals": [
+        "reduces to lowest terms",
+        "divides back to check"
+      ]
+    },
+    {
+      "topic": "astronomers",
+      "feeds": [
+        "Quiz 3: Astronomers (Jan 6)",
+        "Test: Earth in Space (Part 1) (Jan 8)"
+      ],
+      "skills": [
+        "astronomers and contributions",
+        "telescope types and parts",
+        "rotate vs revolve"
+      ],
+      "readinessSignals": [
+        "matching astronomers without choices first"
+      ]
+    },
+    {
+      "topic": "the-midwest",
+      "feeds": [
+        "Quiz 3: Physical and Cultural Regions of the Midwest and the West (Jan 8)",
+        "Test: History and Geography of Our States (Jan 12)",
+        "Project: My Own State (due Jan 7)"
+      ],
+      "skills": [
+        "two sections and states",
+        "climate",
+        "resources and belts",
+        "history"
+      ],
+      "readinessSignals": []
+    },
+    {
+      "topic": "the-west",
+      "feeds": [
+        "Quiz 3: Physical and Cultural Regions of the Midwest and the West (Jan 8)",
+        "Test: History and Geography of Our States (Jan 12)"
+      ],
+      "skills": [
+        "landform regions",
+        "rivers",
+        "history"
+      ],
+      "readinessSignals": []
+    },
+    {
+      "topic": "structure-subject-and-predicate",
+      "feeds": [
+        "Quiz 1: Sentence Structure and Patterns (Jan 12)",
+        "Essay: Using Sentence Patterns (due Jan 8)"
+      ],
+      "skills": [
+        "simple vs complete subject/predicate"
+      ],
+      "readinessSignals": []
+    },
+    {
+      "topic": "patterns-s-v-s-v-do-s-v-do-io",
+      "feeds": [
+        "Quiz 1: Sentence Structure and Patterns (Jan 12)",
+        "Essay: Using Sentence Patterns (due Jan 8)"
+      ],
+      "skills": [
+        "DO and IO",
+        "inverted order"
+      ],
+      "readinessSignals": []
+    },
+    {
+      "topic": "patterns-s-lv-pn-s-lv-pa",
+      "feeds": [
+        "Quiz 1: Sentence Structure and Patterns (Jan 12)",
+        "Essay: Using Sentence Patterns (due Jan 8)"
+      ],
+      "skills": [
+        "PN vs PA",
+        "adverb trap"
+      ],
+      "readinessSignals": []
+    }
+  ],
+  "gaps": [
+    "Language Arts Test: Biographies and Grammar (Affixes) (Jan 4) and Spelling Quiz 1: Content Area Words (Jan 12): no method notes captured; no content built.",
+    "Jan 13–15 lessons (The Sun's Energy, Writing Complete Sentences, Working with Variables and Expressions, Understanding Anthropology, Effective Sentences: Vivid Modifiers, Translating Word Sentences): no method notes yet.",
+    "Learn overlay for Jan 11–15 not in scope of this pass."
+  ]
+}

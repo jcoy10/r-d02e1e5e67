@@ -1,0 +1,240 @@
+{
+  "student": "Isaiah",
+  "slug": "scientific-notation",
+  "subject": "Mathematics",
+  "course": "Mathematics 700 Fundamentals",
+  "unit": "Unit 3: Decimals",
+  "monarchLesson": "Scientific Notation",
+  "scheduledDate": "2027-01-06",
+  "kidFacingSection": "Today's Lessons",
+  "learn": {
+    "curiosityHook": "How can 7 followed by 22 zeros fit on one short line?",
+    "screens": [
+      {
+        "kind": "vocab",
+        "title": "Two ways to write a number",
+        "body": [
+          "scientific notation — the method of writing very large numbers as a number greater than or equal to 1 but less than 10, times a power of 10",
+          "standard notation — a number written out using digits"
+        ],
+        "tapToHear": "scientific notation — the method of writing very large numbers as a number greater than or equal to 1 but less than 10, times a power of 10 standard notation — a number written out using digits",
+        "vocab": [
+          {
+            "term": "scientific notation",
+            "definition": "the method of writing very large numbers as a number greater than or equal to 1 but less than 10, times a power of 10"
+          },
+          {
+            "term": "standard notation",
+            "definition": "a number written out using digits"
+          }
+        ]
+      },
+      {
+        "kind": "teach",
+        "title": "Scientific → standard",
+        "body": [
+          "Move the decimal point right by the exponent, adding zeros as needed."
+        ],
+        "tapToHear": "Move the decimal point right by the exponent, adding zeros as needed.",
+        "diagram": {
+          "type": "decimal_hop_line",
+          "spec": "Digits 2 . 0 4 6 with 5 hops to the right drawn as numbered arcs; landing spot marked; result 204,600."
+        },
+        "workedExample": {
+          "problem": "2.046 × 10^5",
+          "steps": [
+            "Move the decimal 5 places right",
+            "2.046 → 204,600"
+          ]
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Standard → scientific (3 steps)",
+        "body": [
+          "(1) Move the decimal directly after the first digit.",
+          "(2) Count the places moved = exponent.",
+          "(3) Drop trailing zeros only (keep placeholder zeros between digits).",
+          "It is valid only if the first factor is ≥ 1 and < 10."
+        ],
+        "tapToHear": "(1) Move the decimal directly after the first digit. (2) Count the places moved = exponent. (3) Drop trailing zeros only (keep placeholder zeros between digits). It is valid only if the first factor is ≥ 1 and < 10.",
+        "workedExample": {
+          "problem": "503,700,000",
+          "steps": [
+            "Decimal after the first digit: 5.03700000",
+            "Moved 8 places → exponent 8",
+            "Drop trailing zeros: 5.037 × 10^8"
+          ]
+        }
+      },
+      {
+        "kind": "solo_flight",
+        "title": "Solo flight",
+        "prompt": "Write 63,200,000 in scientific notation.",
+        "answer": "6.32 × 10^7",
+        "hintsAllowed": false,
+        "note": "One no-hint check before Monarch.",
+        "accept": [
+          "6.32 x 10^7",
+          "6.32 × 10^7",
+          "6.32*10^7"
+        ],
+        "tapToHear": "Write 63,200,000 in scientific notation."
+      }
+    ],
+    "screenCount": 4,
+    "endOfLessonCheckoff": {
+      "kind": "monarch_checkoff",
+      "label": "I watched/completed this in Monarch",
+      "monarchMedia": [
+        "Video 3:02",
+        "Slide animations 1:02 and 0:52"
+      ],
+      "loggedTo": "Parent Page",
+      "proofQuestion": false
+    }
+  },
+  "dailyReviewBank": {
+    "facts": [
+      {
+        "format": "matching",
+        "subject": "Mathematics",
+        "skill": "scientific notation vocabulary",
+        "prompt": "Match each term to its definition.",
+        "pairs": [
+          [
+            "scientific notation",
+            "the method of writing very large numbers as a number greater than or equal to 1 but less than 10, times a power of 10"
+          ],
+          [
+            "standard notation",
+            "a number written out using digits"
+          ]
+        ],
+        "tapToHear": "Match each term to its definition."
+      },
+      {
+        "format": "build_it",
+        "subject": "Mathematics",
+        "skill": "standard → scientific steps",
+        "prompt": "Build Monarch's 3 steps for standard → scientific notation.",
+        "stepsInOrder": [
+          "Move the decimal directly after the first digit",
+          "Count the places moved = exponent",
+          "Drop trailing zeros only"
+        ],
+        "monarchExactWording": true,
+        "tapToHear": "Build Monarch's 3 steps for standard → scientific notation."
+      },
+      {
+        "format": "true_false_fix_it",
+        "subject": "Mathematics",
+        "skill": "valid scientific notation",
+        "prompt": "True or false? 12.5 × 10^4 is written correctly in scientific notation.",
+        "answer": "False",
+        "fix": "12.5 is not less than 10; move the decimal: 1.25 × 10^5.",
+        "tapToHear": "True or false? 12.5 × 10^4 is written correctly in scientific notation."
+      },
+      {
+        "format": "sorting",
+        "subject": "Mathematics",
+        "skill": "valid vs not valid",
+        "prompt": "Sort each into Valid scientific notation or Not valid.",
+        "groups": {
+          "Valid": [
+            "4.08 × 10^6",
+            "9 × 10^12",
+            "1.0 × 10^3"
+          ],
+          "Not valid": [
+            "0.62 × 10^5",
+            "10 × 10^4",
+            "23.1 × 10^2"
+          ]
+        },
+        "tapToHear": "Sort each into Valid scientific notation or Not valid."
+      }
+    ],
+    "problemSolving": [
+      {
+        "subject": "Mathematics",
+        "skill": "scientific → standard",
+        "level": "easy",
+        "prompt": "Write 3.07 × 10^4 in standard notation.",
+        "steps": [
+          {
+            "step": "Read the exponent",
+            "answer": "4",
+            "hint": "The exponent tells how many places to move.",
+            "reasonIfShown": "Exponent 4 → 4 places."
+          },
+          {
+            "step": "Move the decimal right, add zeros as needed",
+            "answer": "30700",
+            "hint": "3.07 → 30,700.",
+            "reasonIfShown": "Moving right makes the number bigger."
+          }
+        ],
+        "answer": "30,700",
+        "mode": "step_by_step"
+      },
+      {
+        "subject": "Mathematics",
+        "skill": "standard → scientific",
+        "level": "medium",
+        "prompt": "Write 8,450,000 in scientific notation.",
+        "steps": [
+          {
+            "step": "Move the decimal after the first digit",
+            "answer": "8.45",
+            "hint": "8.450000",
+            "reasonIfShown": "Decimal goes right after the 8."
+          },
+          {
+            "step": "Count places moved",
+            "answer": "6",
+            "hint": "8,450,000 → 6 places.",
+            "reasonIfShown": "Places moved = exponent."
+          },
+          {
+            "step": "Drop trailing zeros only",
+            "answer": "8.45 × 10^6",
+            "hint": "Trailing zeros after 5 go.",
+            "reasonIfShown": "Keep zeros between digits."
+          }
+        ],
+        "answer": "8.45 × 10^6",
+        "mode": "step_by_step"
+      },
+      {
+        "subject": "Mathematics",
+        "skill": "placeholder zeros",
+        "level": "tricky",
+        "prompt": "Write 90,060,000,000 in scientific notation.",
+        "steps": [
+          {
+            "step": "Move the decimal after the first digit",
+            "answer": "9.0060000000",
+            "hint": "Between 9 and 6 there are zeros.",
+            "reasonIfShown": "Zeros between digits are placeholders."
+          },
+          {
+            "step": "Count places moved",
+            "answer": "10",
+            "hint": "Ten places.",
+            "reasonIfShown": "Places moved = exponent."
+          },
+          {
+            "step": "Drop trailing zeros only",
+            "answer": "9.006 × 10^10",
+            "hint": "Keep the two zeros between 9 and 6.",
+            "reasonIfShown": "Only trailing zeros are dropped."
+          }
+        ],
+        "answer": "9.006 × 10^10",
+        "mode": "step_by_step"
+      }
+    ]
+  },
+  "sourceNotes": "method-notes/isaiah/scientific-notation.md"
+}

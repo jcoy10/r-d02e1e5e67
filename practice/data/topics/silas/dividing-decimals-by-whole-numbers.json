@@ -1,0 +1,233 @@
+{
+  "student": "Silas",
+  "slug": "dividing-decimals-by-whole-numbers",
+  "subject": "Mathematics",
+  "course": "Mathematics 500",
+  "unit": "Dividing Whole Numbers and Decimals",
+  "monarchLesson": "Dividing Decimals by Whole Numbers",
+  "scheduledDate": "2027-01-06",
+  "kidFacingSection": "Today's Lessons",
+  "learn": {
+    "curiosityHook": "Where does the decimal point go in the answer when you divide a decimal?",
+    "screens": [
+      {
+        "kind": "teach",
+        "title": "Division words and grids",
+        "body": [
+          "Dividend = amount being divided; divisor = number of groups; quotient = amount in each group.",
+          "Trailing zeros don't change a decimal's value (0.4 = 0.40).",
+          "Grid method: shade the dividend on a hundredths grid, split the shaded squares into equal groups (the divisor); squares per group = quotient (0.24 ÷ 6 = 0.04)."
+        ],
+        "tapToHear": "Dividend = amount being divided; divisor = number of groups; quotient = amount in each group. Trailing zeros don't change a decimal's value (0.4 = 0.40). Grid method: shade the dividend on a hundredths grid, split the shaded squares into equal groups (the divisor); squares per group = quotient (0.24 ÷ 6 = 0.04).",
+        "diagram": {
+          "type": "hundredths_grid",
+          "spec": "10×10 grid with 24 squares shaded; shaded squares circled in 6 equal groups of 4; label 0.24 ÷ 6 = 0.04."
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Long division with decimals",
+        "body": [
+          "Divide the same way as whole numbers, plus a final step: bring the decimal point straight up from the dividend into the quotient.",
+          "Estimate first by rounding the dividend to a compatible whole number (23.8 ÷ 7 ≈ 21 ÷ 7 = 3).",
+          "Write 0 in the quotient when the divisor doesn't go into a digit (54.18 ÷ 9 = 6.02); write a leading 0 when no digit is left of the decimal (4.0 ÷ 5 = 0.8)."
+        ],
+        "tapToHear": "Divide the same way as whole numbers, plus a final step: bring the decimal point straight up from the dividend into the quotient. Estimate first by rounding the dividend to a compatible whole number (23.8 ÷ 7 ≈ 21 ÷ 7 = 3). Write 0 in the quotient when the divisor doesn't go into a digit (54.18 ÷ 9 = 6.02); write a leading 0 when no digit is left of the decimal (4.0 ÷ 5 = 0.8).",
+        "workedExample": {
+          "problem": "36.24 ÷ 6",
+          "steps": [
+            "Estimate: 36 ÷ 6 = 6",
+            "6 goes into 36 six times → 6",
+            "Bring down 2 tenths: 6 goes into 2 zero times → 0",
+            "Bring down 4 hundredths: 24 ÷ 6 = 4",
+            "Decimal straight up → 6.04"
+          ]
+        }
+      },
+      {
+        "kind": "solo_flight",
+        "title": "Solo flight",
+        "prompt": "What is 25.5 ÷ 5?",
+        "answer": "5.1",
+        "hintsAllowed": false,
+        "note": "One no-hint check before Monarch.",
+        "tapToHear": "What is 25.5 ÷ 5?"
+      }
+    ],
+    "screenCount": 3,
+    "endOfLessonCheckoff": {
+      "kind": "monarch_checkoff",
+      "label": "I watched/completed this in Monarch",
+      "monarchMedia": [
+        "Two audio/video segments with transcripts",
+        "Grid model images",
+        "Scratch-paper practice activity"
+      ],
+      "loggedTo": "Parent Page",
+      "proofQuestion": false
+    }
+  },
+  "dailyReviewBank": {
+    "facts": [
+      {
+        "format": "matching",
+        "subject": "Mathematics",
+        "skill": "division vocabulary",
+        "prompt": "Match each word to its meaning.",
+        "pairs": [
+          [
+            "dividend",
+            "the number being divided"
+          ],
+          [
+            "divisor",
+            "the number of parts that the dividend is being divided into"
+          ],
+          [
+            "quotient",
+            "the result of dividing two numbers"
+          ]
+        ],
+        "tapToHear": "Match each word to its meaning."
+      },
+      {
+        "format": "build_it",
+        "subject": "Mathematics",
+        "skill": "decimal long division last step",
+        "prompt": "What is the final step when dividing decimals with long division?",
+        "answer": [
+          "bring",
+          "the",
+          "decimal",
+          "point",
+          "straight",
+          "up",
+          "from",
+          "the",
+          "dividend",
+          "into",
+          "the",
+          "quotient"
+        ],
+        "monarchExactWording": true,
+        "tapToHear": "What is the final step when dividing decimals with long division?",
+        "items": [
+          "quotient",
+          "the",
+          "into",
+          "dividend",
+          "the",
+          "from",
+          "up",
+          "straight",
+          "point",
+          "decimal",
+          "the",
+          "bring"
+        ]
+      },
+      {
+        "format": "true_false_fix_it",
+        "subject": "Mathematics",
+        "skill": "trailing zeros",
+        "prompt": "True or false? 0.4 and 0.40 have different values.",
+        "answer": "False",
+        "fix": "Trailing zeros don't change a decimal's value: 0.4 = 0.40.",
+        "tapToHear": "True or false? 0.4 and 0.40 have different values."
+      }
+    ],
+    "problemSolving": [
+      {
+        "subject": "Mathematics",
+        "skill": "decimal ÷ whole number",
+        "level": "easy",
+        "prompt": "Divide 25.5 ÷ 5.",
+        "steps": [
+          {
+            "step": "Estimate",
+            "answer": "about 5",
+            "hint": "25 ÷ 5 = 5.",
+            "reasonIfShown": "Estimate first."
+          },
+          {
+            "step": "Divide the whole part",
+            "answer": "5",
+            "hint": "25 ÷ 5 = 5.",
+            "reasonIfShown": "Same as whole-number division."
+          },
+          {
+            "step": "Divide the tenths; decimal straight up",
+            "answer": "5.1",
+            "hint": "5 ÷ 5 = 1 tenth.",
+            "reasonIfShown": "Bring the decimal point straight up."
+          }
+        ],
+        "answer": "5.1",
+        "mode": "step_by_step"
+      },
+      {
+        "subject": "Mathematics",
+        "skill": "zero in the quotient",
+        "level": "medium",
+        "prompt": "Divide 48.24 ÷ 8.",
+        "steps": [
+          {
+            "step": "Estimate",
+            "answer": "about 6",
+            "hint": "48 ÷ 8 = 6.",
+            "reasonIfShown": "Estimate first."
+          },
+          {
+            "step": "Whole part",
+            "answer": "6",
+            "hint": "48 ÷ 8 = 6.",
+            "reasonIfShown": "Divide."
+          },
+          {
+            "step": "Tenths",
+            "answer": "0",
+            "hint": "8 doesn't go into 2 tenths → write 0.",
+            "reasonIfShown": "Zero holds the place."
+          },
+          {
+            "step": "Hundredths; decimal straight up",
+            "answer": "6.03",
+            "hint": "24 ÷ 8 = 3.",
+            "reasonIfShown": "Decimal straight up."
+          }
+        ],
+        "answer": "6.03",
+        "mode": "step_by_step"
+      },
+      {
+        "subject": "Mathematics",
+        "skill": "leading zero in quotient",
+        "level": "tricky",
+        "prompt": "Divide 3.6 ÷ 4.",
+        "steps": [
+          {
+            "step": "Estimate",
+            "answer": "less than 1",
+            "hint": "3.6 is less than 4.",
+            "reasonIfShown": "The quotient is less than 1."
+          },
+          {
+            "step": "Divide",
+            "answer": "36 tenths ÷ 4 = 9 tenths",
+            "hint": "Think of 3.6 as 36 tenths.",
+            "reasonIfShown": "9 tenths = 0.9."
+          },
+          {
+            "step": "Write the leading 0",
+            "answer": "0.9",
+            "hint": "No digit left of the decimal.",
+            "reasonIfShown": "Write 0 before the decimal point."
+          }
+        ],
+        "answer": "0.9",
+        "mode": "step_by_step"
+      }
+    ]
+  },
+  "sourceNotes": "method-notes/silas/dividing-decimals-by-whole-numbers.md"
+}

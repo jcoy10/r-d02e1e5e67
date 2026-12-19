@@ -1,0 +1,106 @@
+{
+  "student": "Madison",
+  "slug": "relation-symbols-review",
+  "subject": "Mathematics",
+  "course": "Mathematics 400",
+  "unit": "Whole Numbers and Fractions",
+  "monarchLesson": "Review: Relation Symbols",
+  "scheduledDate": "2027-01-11",
+  "kidFacingSection": "Daily Review",
+  "dailyReviewBank": {
+    "facts": [
+      {
+        "format": "matching",
+        "subject": "Mathematics",
+        "skill": "relation symbol vocabulary",
+        "prompt": "Match each word to its meaning.",
+        "pairs": [
+          [
+            "greater than",
+            "sign used to show which number is larger"
+          ],
+          [
+            "less than",
+            "sign used to show which number is smaller"
+          ],
+          [
+            "symbol",
+            "sign that we use to stand for something"
+          ]
+        ],
+        "tapToHear": "Match each word to its meaning."
+      },
+      {
+        "format": "recall_before_choices",
+        "subject": "Mathematics",
+        "skill": "four relation signs",
+        "prompt": "Name the four relation signs.",
+        "answer": "<, >, =, ≠",
+        "tapToHear": "Name the four relation signs."
+      },
+      {
+        "format": "true_false_fix_it",
+        "subject": "Mathematics",
+        "skill": "open end points to larger",
+        "prompt": "True or false? The point of the arrow points to the larger number.",
+        "answer": "False",
+        "fix": "The large (open) end points to the larger number; the point points to the smaller.",
+        "tapToHear": "True or false? The point of the arrow points to the larger number."
+      }
+    ],
+    "problemSolving": [
+      {
+        "subject": "Mathematics",
+        "skill": "compare numbers with < or >",
+        "level": "easy",
+        "prompt": "Write < or > : 3,022 ___ 3,220.",
+        "steps": [
+          {
+            "step": "Compare from the left",
+            "answer": "thousands same (3), hundreds same (0)",
+            "hint": "Read left to right.",
+            "reasonIfShown": "Start with the biggest place."
+          },
+          {
+            "step": "Compare tens",
+            "answer": "2 vs 2, same",
+            "hint": "Tens digits are both 2.",
+            "reasonIfShown": "Go to the next place: ones 2 vs 0."
+          },
+          {
+            "step": "Choose the sign",
+            "answer": "<",
+            "hint": "3,022 is smaller.",
+            "reasonIfShown": "Open end faces 3,220."
+          }
+        ],
+        "answer": "<",
+        "mode": "step_by_step"
+      },
+      {
+        "subject": "Mathematics",
+        "skill": "choose = or ≠",
+        "level": "medium",
+        "prompt": "Write = or ≠ : 45,010 ___ 45,100.",
+        "steps": [
+          {
+            "step": "Compare place by place",
+            "answer": "hundreds: 0 vs 1",
+            "hint": "Look from the left.",
+            "reasonIfShown": "Hundreds differ."
+          },
+          {
+            "step": "Choose the sign",
+            "answer": "≠",
+            "hint": "The numbers are not equal.",
+            "reasonIfShown": "≠ means not equal."
+          }
+        ],
+        "answer": "≠",
+        "mode": "step_by_step"
+      }
+    ]
+  },
+  "sourceNotes": "method-notes/madison/relation-symbols-review.md",
+  "note": "Review-only topic for Jan 11–15 Daily Review; no Learn overlay (scope is Jan 4–8)."
+}

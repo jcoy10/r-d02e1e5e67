@@ -1,0 +1,233 @@
+{
+  "student": "Madison",
+  "slug": "northern-hemisphere-deserts",
+  "subject": "History & Geography",
+  "course": "History and Geography 4th Grade",
+  "unit": "Deserts",
+  "monarchLesson": "Northern Hemisphere Deserts",
+  "scheduledDate": "2027-01-06",
+  "kidFacingSection": "Today's Lessons",
+  "learn": {
+    "curiosityHook": "Which continent is the only one on Earth without a desert?",
+    "screens": [
+      {
+        "kind": "vocab",
+        "title": "Desert words",
+        "body": [
+          "Tap each word to hear its meaning."
+        ],
+        "tapToHear": "Tap each word to hear its meaning.",
+        "vocab": [
+          {
+            "term": "Arabian Peninsula",
+            "definition": "a piece of land in southwest Asia by the Red Sea, the Indian Ocean, and the Persian Gulf"
+          },
+          {
+            "term": "altitude",
+            "definition": "height above the level of the ocean"
+          },
+          {
+            "term": "barren",
+            "definition": "not able to produce much"
+          },
+          {
+            "term": "continent",
+            "definition": "one of the great seven land masses on Earth: North America, South America, Africa, Europe, Asia, Australia, Antarctica"
+          },
+          {
+            "term": "gorge",
+            "definition": "a deep, narrow valley, usually steep and rocky"
+          },
+          {
+            "term": "Sahel",
+            "definition": "an area south of the Sahara Desert that has periods without enough rain for crops and pastures"
+          },
+          {
+            "term": "riverbed",
+            "definition": "the channel in which a river flows"
+          }
+        ]
+      },
+      {
+        "kind": "teach",
+        "title": "Sahara and Arabian Desert",
+        "body": [
+          "Europe is the only continent without a desert. The Northern Hemisphere is above the equator.",
+          "Sahara (North Africa): largest desert, about the size of the United States, touches 10 countries; the name means desert in Arabic. The Atlas Mountains block moisture; the Nile River and oases are the only places to grow food. The Sahel is on its southern edge.",
+          "Arabian Desert (Arabian Peninsula): the Rub al-Khali (Empty Quarter) is the largest continuous sand desert. Mountains along the Red Sea block moisture. No rivers; dry riverbeds are called wadis. Rich in oil; Saudi Arabia exports more oil than any nation."
+        ],
+        "tapToHear": "Europe is the only continent without a desert. The Northern Hemisphere is above the equator. Sahara (North Africa): largest desert, about the size of the United States, touches 10 countries; the name means desert in Arabic. The Atlas Mountains block moisture; the Nile River and oases are the only places to grow food. The Sahel is on its southern edge. Arabian Desert (Arabian Peninsula): the Rub al-Khali (Empty Quarter) is the largest continuous sand desert. Mountains along the Red Sea block moisture. No rivers; dry riverbeds are called wadis. Rich in oil; Saudi Arabia exports more oil than any nation.",
+        "diagram": {
+          "type": "world_deserts_north_map",
+          "spec": "Redrawn world map with equator marked; shade Sahara, Arabian Desert, Gobi, American Southwest deserts, Thar; label Atlas Mountains, Nile, Rub al-Khali, steppes."
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Gobi and the American Southwest",
+        "body": [
+          "Gobi (Mongolia, Asia): coldest and furthest north desert; 110°F in summer to −40°F in winter; mountains on 3 sides; about 8 inches of rain a year; no oases; grassy plains called steppes where Mongols raise livestock.",
+          "American Southwest (United States and Mexico): Colorado and Painted Deserts have colorful rock layers; Death Valley in the Mojave is the lowest point in North America (−282 ft).",
+          "Great Basin: largest desert totally in the United States; Great Salt Lake is salty from evaporation. The Colorado River runs through deep gorges such as the Grand Canyon."
+        ],
+        "tapToHear": "Gobi (Mongolia, Asia): coldest and furthest north desert; 110°F in summer to −40°F in winter; mountains on 3 sides; about 8 inches of rain a year; no oases; grassy plains called steppes where Mongols raise livestock. American Southwest (United States and Mexico): Colorado and Painted Deserts have colorful rock layers; Death Valley in the Mojave is the lowest point in North America (−282 ft). Great Basin: largest desert totally in the United States; Great Salt Lake is salty from evaporation. The Colorado River runs through deep gorges such as the Grand Canyon."
+      },
+      {
+        "kind": "solo_flight",
+        "title": "Solo flight",
+        "prompt": "Which is the only continent without a desert?",
+        "answer": "Europe",
+        "hintsAllowed": false,
+        "note": "One no-hint check before Monarch.",
+        "tapToHear": "Which is the only continent without a desert?"
+      }
+    ],
+    "screenCount": 4,
+    "endOfLessonCheckoff": {
+      "kind": "monarch_checkoff",
+      "label": "I watched/completed this in Monarch",
+      "monarchMedia": [
+        "Video 1:28 \"Deserts of the Northern Hemisphere\" with transcript",
+        "World desert map and photos"
+      ],
+      "loggedTo": "Parent Page",
+      "proofQuestion": false
+    }
+  },
+  "dailyReviewBank": {
+    "facts": [
+      {
+        "format": "matching",
+        "subject": "History & Geography",
+        "skill": "deserts and continents",
+        "prompt": "Match each desert to where it is.",
+        "pairs": [
+          [
+            "Sahara",
+            "North Africa"
+          ],
+          [
+            "Arabian Desert",
+            "Arabian Peninsula, southwest Asia"
+          ],
+          [
+            "Gobi",
+            "Mongolia, Asia"
+          ],
+          [
+            "Great Basin",
+            "United States"
+          ],
+          [
+            "Thar",
+            "India–Pakistan border"
+          ]
+        ],
+        "tapToHear": "Match each desert to where it is."
+      },
+      {
+        "format": "matching",
+        "subject": "History & Geography",
+        "skill": "desert vocabulary",
+        "prompt": "Match each word to its meaning.",
+        "pairs": [
+          [
+            "barren",
+            "not able to produce much"
+          ],
+          [
+            "gorge",
+            "a deep, narrow valley, usually steep and rocky"
+          ],
+          [
+            "altitude",
+            "height above the level of the ocean"
+          ],
+          [
+            "Sahel",
+            "an area south of the Sahara that has periods without enough rain for crops and pastures"
+          ]
+        ],
+        "tapToHear": "Match each word to its meaning."
+      },
+      {
+        "format": "true_false_fix_it",
+        "subject": "History & Geography",
+        "skill": "Gobi climate",
+        "prompt": "True or false? The Gobi is the hottest desert in the world.",
+        "answer": "False",
+        "fix": "The Gobi is the coldest and furthest north desert; winters can reach −40°F.",
+        "tapToHear": "True or false? The Gobi is the hottest desert in the world."
+      },
+      {
+        "format": "recall_before_choices",
+        "subject": "History & Geography",
+        "skill": "Rub al-Khali",
+        "prompt": "What is the largest continuous sand desert?",
+        "answer": "the Rub al-Khali (Empty Quarter)",
+        "tapToHear": "What is the largest continuous sand desert?"
+      },
+      {
+        "format": "sorting",
+        "subject": "History & Geography",
+        "skill": "land and water words (missed skill Dec 14)",
+        "prompt": "Sort each word: is it land, or is it water or next to water?",
+        "groups": {
+          "Land": [
+            "continent",
+            "isthmus",
+            "plain"
+          ],
+          "Water or next to water": [
+            "coast",
+            "riverbed",
+            "harbor"
+          ]
+        },
+        "source": "missed skill Dec 14: Seaport Cities land vs water words",
+        "tapToHear": "Sort each word: is it land, or is it water or next to water?"
+      }
+    ],
+    "problemSolving": [
+      {
+        "format": "tap_choice",
+        "subject": "History & Geography",
+        "skill": "dry riverbeds",
+        "prompt": "Why does the Arabian Desert have dry riverbeds called wadis?",
+        "answer": "The Arabian Desert has no rivers, so only dry riverbeds, called wadis, remain.",
+        "rubric": [
+          "answer",
+          "reason"
+        ],
+        "tapToHear": "Why does the Arabian Desert have dry riverbeds called wadis?",
+        "originalFormat": "explain_why",
+        "choices": [
+          "The Arabian Desert has no rivers, so only dry riverbeds, called wadis, remain.",
+          "The Arabian Desert has many rivers that dry up only in winter.",
+          "Wadis are canals people dug to carry water across the desert."
+        ],
+        "correctIndex": 0
+      },
+      {
+        "format": "tap_choice",
+        "subject": "History & Geography",
+        "skill": "Sahara moisture",
+        "prompt": "Why does the Sahara get so little rain?",
+        "answer": "The Atlas Mountains block moisture from reaching the Sahara.",
+        "rubric": [
+          "answer",
+          "reason"
+        ],
+        "tapToHear": "Why does the Sahara get so little rain?",
+        "originalFormat": "explain_why",
+        "choices": [
+          "The Sahara is next to the ocean, and ocean winds carry the rain away.",
+          "The Atlas Mountains block moisture from reaching the Sahara.",
+          "The Sahara is too hot for clouds to form anywhere near it."
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "sourceNotes": "method-notes/madison/northern-hemisphere-deserts.md"
+}

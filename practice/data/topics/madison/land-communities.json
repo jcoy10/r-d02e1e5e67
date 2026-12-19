@@ -1,0 +1,187 @@
+{
+  "student": "Madison",
+  "slug": "land-communities",
+  "subject": "Science",
+  "course": "Science 400",
+  "unit": "Unit 3: Man and His Environment",
+  "monarchLesson": "Land Communities",
+  "scheduledDate": "2027-01-06",
+  "kidFacingSection": "Today's Lessons",
+  "learn": {
+    "curiosityHook": "How does a desert animal find water where it almost never rains?",
+    "screens": [
+      {
+        "kind": "vocab",
+        "title": "Land community words",
+        "body": [
+          "Tap each word to hear its meaning."
+        ],
+        "tapToHear": "Tap each word to hear its meaning.",
+        "vocab": [
+          {
+            "term": "dew",
+            "definition": "moisture from the air that condenses and collects in small drops on cool surfaces during the night"
+          },
+          {
+            "term": "saguaro",
+            "definition": "a tall cactus of Arizona"
+          }
+        ]
+      },
+      {
+        "kind": "teach",
+        "title": "Field and desert communities",
+        "body": [
+          "Field: wild fields that were never disturbed are best for seeing communities. Rabbits nest lined with fur; prairie dogs live in underground homes with \"many rooms\" and a back door.",
+          "Desert: very little rain, so animals get water from their food, and plants and animals use night dew. Plants: cactus (stores water), mesquite (roots go 100 ft down to underground streams), sagebrush.",
+          "Elf owls nest in saguaro holes made by woodpeckers. Desert mammals: camel, mule deer, jackrabbits, prairie dogs, pack rats, kangaroo rats. Decomposers: turkey vultures, termites.",
+          "A true community has producers, consumers, and decomposers."
+        ],
+        "tapToHear": "Field: wild fields that were never disturbed are best for seeing communities. Rabbits nest lined with fur; prairie dogs live in underground homes with \"many rooms\" and a back door. Desert: very little rain, so animals get water from their food, and plants and animals use night dew. Plants: cactus (stores water), mesquite (roots go 100 ft down to underground streams), sagebrush. Elf owls nest in saguaro holes made by woodpeckers. Desert mammals: camel, mule deer, jackrabbits, prairie dogs, pack rats, kangaroo rats. Decomposers: turkey vultures, termites. A true community has producers, consumers, and decomposers."
+      },
+      {
+        "kind": "teach",
+        "title": "Forest communities",
+        "body": [
+          "A forest has three levels: top (upper branches, lots of light), middle (young trees, bushes, birds, climbers), lower (ferns, berries; bears, deer, foxes).",
+          "Forest animals: squirrels, chipmunks, porcupines, raccoons, opossums, snakes, eagles, owls, insects, fungi."
+        ],
+        "tapToHear": "A forest has three levels: top (upper branches, lots of light), middle (young trees, bushes, birds, climbers), lower (ferns, berries; bears, deer, foxes). Forest animals: squirrels, chipmunks, porcupines, raccoons, opossums, snakes, eagles, owls, insects, fungi.",
+        "diagram": {
+          "type": "forest_layers",
+          "spec": "Side view of a forest with three labeled bands: top (upper branches, lots of light), middle (young trees, bushes, birds, climbers), lower (ferns, berries; bears, deer, foxes)."
+        }
+      },
+      {
+        "kind": "solo_flight",
+        "title": "Solo flight",
+        "prompt": "Where do elf owls nest?",
+        "answer": "in saguaro holes made by woodpeckers",
+        "hintsAllowed": false,
+        "note": "One no-hint check before Monarch.",
+        "accept": [
+          "saguaro holes",
+          "in saguaro holes made by woodpeckers",
+          "saguaro"
+        ],
+        "tapToHear": "Where do elf owls nest?"
+      }
+    ],
+    "screenCount": 4,
+    "endOfLessonCheckoff": {
+      "kind": "monarch_checkoff",
+      "label": "I watched/completed this in Monarch",
+      "monarchMedia": [
+        "Audio/video with transcript at end of lesson"
+      ],
+      "loggedTo": "Parent Page",
+      "proofQuestion": false
+    }
+  },
+  "dailyReviewBank": {
+    "facts": [
+      {
+        "format": "matching",
+        "subject": "Science",
+        "skill": "land community vocabulary",
+        "prompt": "Match each word to its meaning.",
+        "pairs": [
+          [
+            "dew",
+            "moisture from the air that condenses and collects in small drops on cool surfaces during the night"
+          ],
+          [
+            "saguaro",
+            "a tall cactus of Arizona"
+          ]
+        ],
+        "tapToHear": "Match each word to its meaning."
+      },
+      {
+        "format": "sorting",
+        "subject": "Science",
+        "skill": "field, desert, forest",
+        "prompt": "Sort each into Field, Desert, or Forest community.",
+        "groups": {
+          "Field": [
+            "rabbits' fur-lined nests",
+            "prairie dogs' underground homes"
+          ],
+          "Desert": [
+            "mesquite with 100 ft roots",
+            "elf owls in saguaro holes",
+            "kangaroo rats"
+          ],
+          "Forest": [
+            "three levels: top, middle, lower",
+            "porcupines and raccoons"
+          ]
+        },
+        "tapToHear": "Sort each into Field, Desert, or Forest community."
+      },
+      {
+        "format": "ordering",
+        "subject": "Science",
+        "skill": "forest levels",
+        "prompt": "Put the forest levels in order from top to bottom.",
+        "items": [
+          "lower: ferns and berries",
+          "top: upper branches",
+          "middle: young trees and bushes"
+        ],
+        "answer": [
+          "top: upper branches",
+          "middle: young trees and bushes",
+          "lower: ferns and berries"
+        ],
+        "tapToHear": "Put the forest levels in order from top to bottom."
+      },
+      {
+        "format": "recall_before_choices",
+        "subject": "Science",
+        "skill": "true community",
+        "prompt": "What three kinds of living things does a true community have?",
+        "answer": "producers, consumers, and decomposers",
+        "tapToHear": "What three kinds of living things does a true community have?"
+      }
+    ],
+    "problemSolving": [
+      {
+        "format": "tap_choice",
+        "subject": "Science",
+        "skill": "desert water",
+        "prompt": "How do desert animals and plants get water?",
+        "answer": "Animals get water from their food, and plants and animals use the dew that forms at night.",
+        "rubric": [
+          "answer",
+          "reason"
+        ],
+        "tapToHear": "How do desert animals and plants get water?",
+        "originalFormat": "explain_why",
+        "choices": [
+          "Animals get water from their food, and plants and animals use the dew that forms at night.",
+          "Animals drink only from rivers, and plants store rain from summer storms.",
+          "Plants get water from animals, and animals get water only from melting snow."
+        ],
+        "correctIndex": 0
+      },
+      {
+        "format": "tap_choice",
+        "subject": "Science",
+        "skill": "resource jobs (missed skill Dec 15)",
+        "prompt": "Which resource is the source of light for a community?",
+        "answer": "The sun is the source of light.",
+        "source": "missed skill Dec 15: Resources",
+        "tapToHear": "Which resource is the source of light for a community?",
+        "originalFormat": "explain_why",
+        "choices": [
+          "The moon is the source of light.",
+          "The sun is the source of light.",
+          "Fire is the source of light."
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "sourceNotes": "method-notes/madison/land-communities.md"
+}

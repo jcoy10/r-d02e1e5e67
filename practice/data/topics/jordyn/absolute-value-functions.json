@@ -1,0 +1,219 @@
+{
+  "student": "Jordyn",
+  "slug": "absolute-value-functions",
+  "subject": "Mathematics",
+  "course": "Algebra I Fundamentals",
+  "unit": "Graphing Linear Functions",
+  "monarchLesson": "Absolute Value Functions",
+  "scheduledDate": "2027-01-08",
+  "kidFacingSection": "Today's Lessons",
+  "learn": {
+    "curiosityHook": "Why does the graph of y = |x| look like a V, and what happens to the V when a number sneaks inside the bars?",
+    "screens": [
+      {
+        "kind": "vocab",
+        "title": "Absolute value and translation",
+        "body": [
+          "Tap each word to hear its meaning."
+        ],
+        "tapToHear": "Absolute value and translation.",
+        "vocab": [
+          {
+            "term": "absolute value",
+            "definition": "the distance that a number is from zero on the number line; always positive"
+          },
+          {
+            "term": "translation",
+            "definition": "a shift or slide of a graph in the coordinate plane"
+          }
+        ]
+      },
+      {
+        "kind": "teach",
+        "title": "The parent graph and up/down shifts",
+        "body": [
+          "y = |x| is a V opening up, with its vertex at the origin; y = −|x| opens down (reflection over the x-axis).",
+          "y = |x| + c moves the graph up c; y = |x| − c moves it down c (the number is outside the bars)."
+        ],
+        "tapToHear": "y = |x| is a V opening up, with its vertex at the origin; y = −|x| opens down (reflection over the x-axis). y = |x| + c moves the graph up c; y = |x| − c moves it down c (the number is outside the bars).",
+        "diagram": {
+          "type": "abs_value_family",
+          "spec": "Grid with y = |x| (vertex origin), y = |x| + 3 (vertex (0, 3)), y = |x| − 2 (vertex (0, −2)); vertices labeled."
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Left/right shifts and combined shifts",
+        "body": [
+          "y = |x + c| moves left c; y = |x − c| moves right c (inside the bars — opposite direction).",
+          "y = |x + c| + k: do both shifts.",
+          "Build a table of values to graph."
+        ],
+        "tapToHear": "y = |x + c| moves left c; y = |x − c| moves right c (inside the bars — opposite direction). y = |x + c| + k: do both shifts. Build a table of values to graph.",
+        "diagram": {
+          "type": "abs_value_horizontal",
+          "spec": "Grid with y = |x| and y = |x − 4| (vertex (4, 0)) and y = |x + 2| − 1 (vertex (−2, −1))."
+        },
+        "workedExample": {
+          "problem": "Describe y = |x + 2| − 1",
+          "steps": [
+            "Inside +2 → left 2",
+            "Outside −1 → down 1",
+            "Vertex (−2, −1)"
+          ]
+        }
+      },
+      {
+        "kind": "solo_flight",
+        "title": "Solo flight",
+        "prompt": "Where is the vertex of y = |x − 5|?",
+        "answer": "(5, 0)",
+        "hintsAllowed": false,
+        "note": "One no-hint check before Monarch.",
+        "accept": [
+          "(5, 0)",
+          "(5,0)"
+        ],
+        "tapToHear": "Where is the vertex of y = |x − 5|?"
+      }
+    ],
+    "screenCount": 4,
+    "endOfLessonCheckoff": {
+      "kind": "monarch_checkoff",
+      "label": "I watched/completed this in Monarch",
+      "monarchMedia": [
+        "Video 2:11 with transcript",
+        "Example animation",
+        "Drag-and-drop association (equation → graph) — done in Monarch"
+      ],
+      "loggedTo": "Parent Page",
+      "proofQuestion": false
+    }
+  },
+  "dailyReviewBank": {
+    "facts": [
+      {
+        "format": "matching",
+        "subject": "Mathematics",
+        "skill": "absolute value vocabulary",
+        "prompt": "Match each word to its definition.",
+        "pairs": [
+          [
+            "absolute value",
+            "the distance that a number is from zero on the number line; always positive"
+          ],
+          [
+            "translation",
+            "a shift or slide of a graph in the coordinate plane"
+          ]
+        ],
+        "tapToHear": "Match each word to its definition."
+      },
+      {
+        "format": "sorting",
+        "subject": "Mathematics",
+        "skill": "direction of shifts",
+        "prompt": "Sort each equation by how y = |x| moves.",
+        "groups": {
+          "Up": [
+            "y = |x| + 6"
+          ],
+          "Down": [
+            "y = |x| − 3"
+          ],
+          "Left": [
+            "y = |x + 4|"
+          ],
+          "Right": [
+            "y = |x − 2|"
+          ]
+        },
+        "tapToHear": "Sort each equation by how y = |x| moves."
+      },
+      {
+        "format": "true_false_fix_it",
+        "subject": "Mathematics",
+        "skill": "inside the bars",
+        "prompt": "True or false? y = |x + 3| moves the graph of y = |x| right 3.",
+        "answer": "False",
+        "fix": "Inside the bars works in the opposite direction: y = |x + 3| moves left 3.",
+        "tapToHear": "True or false? y = |x + 3| moves the graph of y = |x| right 3."
+      }
+    ],
+    "problemSolving": [
+      {
+        "subject": "Mathematics",
+        "skill": "vertical translation",
+        "level": "easy",
+        "prompt": "Describe the translation of y = |x| − 4.",
+        "steps": [
+          {
+            "step": "Where is the number?",
+            "answer": "outside the bars",
+            "hint": "−4 is outside.",
+            "reasonIfShown": "Outside → up or down."
+          },
+          {
+            "step": "Direction",
+            "answer": "down 4",
+            "hint": "Minus outside → down.",
+            "reasonIfShown": "Vertex (0, −4)."
+          }
+        ],
+        "answer": "down 4",
+        "mode": "step_by_step"
+      },
+      {
+        "subject": "Mathematics",
+        "skill": "horizontal translation",
+        "level": "medium",
+        "prompt": "Describe the translation of y = |x + 7|.",
+        "steps": [
+          {
+            "step": "Where is the number?",
+            "answer": "inside the bars",
+            "hint": "+7 is inside.",
+            "reasonIfShown": "Inside → left or right, opposite sign."
+          },
+          {
+            "step": "Direction",
+            "answer": "left 7",
+            "hint": "Plus inside → left.",
+            "reasonIfShown": "Vertex (−7, 0)."
+          }
+        ],
+        "answer": "left 7",
+        "mode": "step_by_step"
+      },
+      {
+        "subject": "Mathematics",
+        "skill": "combined translation, table of values",
+        "level": "tricky",
+        "prompt": "Find the vertex of y = |x − 3| + 2 and give y when x = 1.",
+        "steps": [
+          {
+            "step": "Horizontal shift",
+            "answer": "right 3",
+            "hint": "−3 inside.",
+            "reasonIfShown": "Vertex x = 3."
+          },
+          {
+            "step": "Vertical shift",
+            "answer": "up 2",
+            "hint": "+2 outside.",
+            "reasonIfShown": "Vertex (3, 2)."
+          },
+          {
+            "step": "Evaluate at x = 1",
+            "answer": "4",
+            "hint": "|1 − 3| + 2 = 2 + 2.",
+            "reasonIfShown": "Table of values checks the graph."
+          }
+        ],
+        "answer": "vertex (3, 2); y = 4",
+        "mode": "step_by_step"
+      }
+    ]
+  },
+  "sourceNotes": "method-notes/jordyn/absolute-value-functions.md"
+}

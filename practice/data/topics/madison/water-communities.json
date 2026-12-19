@@ -1,0 +1,200 @@
+{
+  "student": "Madison",
+  "slug": "water-communities",
+  "subject": "Science",
+  "course": "Science 400",
+  "unit": "Unit 3: Man and His Environment",
+  "monarchLesson": "Water Communities",
+  "scheduledDate": "2027-01-05",
+  "kidFacingSection": "Today's Lessons",
+  "learn": {
+    "curiosityHook": "What tiny living things, too small to see without a microscope, feed almost the whole ocean?",
+    "screens": [
+      {
+        "kind": "vocab",
+        "title": "Water community words",
+        "body": [
+          "Tap each word to hear its meaning."
+        ],
+        "tapToHear": "Tap each word to hear its meaning.",
+        "vocab": [
+          {
+            "term": "habitat",
+            "definition": "a place where an animal or plant naturally lives or grows"
+          },
+          {
+            "term": "plankton",
+            "definition": "small organisms that live in water"
+          }
+        ]
+      },
+      {
+        "kind": "teach",
+        "title": "Salt-water communities",
+        "body": [
+          "Two common water communities: salt water (oceans and seas) and rivers.",
+          "Ocean layers: top (lots of sunlight), middle \"twilight\" layer (mostly dark, few plants), bottom (can be more than 3,000 ft; completely dark; no plants, very few animals).",
+          "Ocean living things fall into 3 groups: strong swimmers (fish, squid, dolphins); ocean floor life (seaweed, crabs, starfish); plankton.",
+          "Plankton = thousands of kinds of tiny algae and animals. Plankton are the main producer of the community: algae use sunlight → plankton animals eat algae → other animals eat plankton."
+        ],
+        "tapToHear": "Two common water communities: salt water (oceans and seas) and rivers. Ocean layers: top (lots of sunlight), middle \"twilight\" layer (mostly dark, few plants), bottom (can be more than 3,000 ft; completely dark; no plants, very few animals). Ocean living things fall into 3 groups: strong swimmers (fish, squid, dolphins); ocean floor life (seaweed, crabs, starfish); plankton. Plankton = thousands of kinds of tiny algae and animals. Plankton are the main producer of the community: algae use sunlight → plankton animals eat algae → other animals eat plankton.",
+        "diagram": {
+          "type": "ocean_layers",
+          "spec": "Side view of ocean: top layer bright yellow labeled 'lots of sunlight'; middle layer dim labeled 'twilight, mostly dark, few plants'; bottom black labeled 'completely dark, no plants'. Three icons: strong swimmer (dolphin), ocean floor (crab/starfish), plankton (tiny dots with magnifier)."
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "River communities",
+        "body": [
+          "Rivers are used for water, transportation, food, and water power.",
+          "A river is a habitat; each organism is a link in a food chain as a producer, consumer, or decomposer.",
+          "Crayfish = decomposer: eats the remains of dead fish and animals and keeps the riverbank clean.",
+          "Beaver = cuts wood for dams; dams conserve water in floods and make ponds in dry seasons."
+        ],
+        "tapToHear": "Rivers are used for water, transportation, food, and water power. A river is a habitat; each organism is a link in a food chain as a producer, consumer, or decomposer. Crayfish = decomposer: eats the remains of dead fish and animals and keeps the riverbank clean. Beaver = cuts wood for dams; dams conserve water in floods and make ponds in dry seasons.",
+        "faithConnection": {
+          "text": "Even the smallest creatures have their place in God's world. \"O LORD, how manifold are your works! In wisdom have you made them all; the earth is full of your creatures.\" (Psalm 104:24, ESV)"
+        }
+      },
+      {
+        "kind": "solo_flight",
+        "title": "Solo flight",
+        "prompt": "Which ocean group is the main producer of the ocean community?",
+        "answer": "plankton",
+        "hintsAllowed": false,
+        "note": "One no-hint check before Monarch.",
+        "tapToHear": "Which ocean group is the main producer of the ocean community?"
+      }
+    ],
+    "screenCount": 4,
+    "endOfLessonCheckoff": {
+      "kind": "monarch_checkoff",
+      "label": "I watched/completed this in Monarch",
+      "monarchMedia": [
+        "Video 0:40 (river communities) with transcript",
+        "Salt-water communities image"
+      ],
+      "loggedTo": "Parent Page",
+      "proofQuestion": false
+    }
+  },
+  "dailyReviewBank": {
+    "facts": [
+      {
+        "format": "matching",
+        "subject": "Science",
+        "skill": "water community vocabulary",
+        "prompt": "Match each word to its meaning.",
+        "pairs": [
+          [
+            "habitat",
+            "a place where an animal or plant naturally lives or grows"
+          ],
+          [
+            "plankton",
+            "small organisms that live in water"
+          ]
+        ],
+        "tapToHear": "Match each word to its meaning."
+      },
+      {
+        "format": "sorting",
+        "subject": "Science",
+        "skill": "three ocean groups",
+        "prompt": "Sort each living thing into its ocean group.",
+        "groups": {
+          "Strong swimmers": [
+            "fish",
+            "squid",
+            "dolphins"
+          ],
+          "Ocean floor life": [
+            "seaweed",
+            "crabs",
+            "starfish"
+          ],
+          "Plankton": [
+            "tiny algae",
+            "tiny animals that eat algae"
+          ]
+        },
+        "tapToHear": "Sort each living thing into its ocean group."
+      },
+      {
+        "format": "ordering",
+        "subject": "Science",
+        "skill": "ocean layers",
+        "prompt": "Put the ocean layers in order from top to bottom.",
+        "items": [
+          "bottom: completely dark",
+          "top: lots of sunlight",
+          "middle: twilight layer"
+        ],
+        "answer": [
+          "top: lots of sunlight",
+          "middle: twilight layer",
+          "bottom: completely dark"
+        ],
+        "tapToHear": "Put the ocean layers in order from top to bottom."
+      },
+      {
+        "format": "true_false_fix_it",
+        "subject": "Science",
+        "skill": "decomposers",
+        "prompt": "True or false? A crayfish is a producer in a river community.",
+        "answer": "False",
+        "fix": "A crayfish is a decomposer: it eats the remains of dead fish and animals and keeps the riverbank clean.",
+        "tapToHear": "True or false? A crayfish is a producer in a river community."
+      },
+      {
+        "format": "recall_before_choices",
+        "subject": "Science",
+        "skill": "beavers",
+        "prompt": "Why are beaver dams helpful?",
+        "answer": "They conserve water in floods and make ponds in dry seasons.",
+        "tapToHear": "Why are beaver dams helpful?"
+      }
+    ],
+    "problemSolving": [
+      {
+        "format": "tap_choice",
+        "subject": "Science",
+        "skill": "plankton food chain",
+        "prompt": "How does plankton feed the ocean community?",
+        "answer": "Algae in the plankton use sunlight to make food, plankton animals eat the algae, and other animals eat the plankton.",
+        "rubric": [
+          "answer",
+          "reason"
+        ],
+        "tapToHear": "How does plankton feed the ocean community?",
+        "originalFormat": "explain_why",
+        "choices": [
+          "Algae in the plankton use sunlight to make food, plankton animals eat the algae, and other animals eat the plankton.",
+          "Plankton animals make their own food from sunlight, and the algae eat the plankton animals.",
+          "Plankton get their food from the ocean floor, and sunlight is not needed."
+        ],
+        "correctIndex": 0
+      },
+      {
+        "format": "ordering",
+        "subject": "Science",
+        "skill": "food chain direction (missed skill Dec 15)",
+        "prompt": "Put this river food chain in order, starting with the producer. Remember: the arrow means \"gives energy to.\"",
+        "items": [
+          "small fish",
+          "algae",
+          "crayfish"
+        ],
+        "answer": [
+          "algae",
+          "small fish",
+          "crayfish"
+        ],
+        "source": "missed skill Dec 15: Food Chains",
+        "tapToHear": "Put this river food chain in order, starting with the producer. Remember: the arrow means \"gives energy to.\""
+      }
+    ]
+  },
+  "sourceNotes": "method-notes/madison/water-communities.md"
+}

@@ -1,0 +1,206 @@
+{
+  "student": "Isaiah",
+  "slug": "patterns-s-lv-pn-s-lv-pa",
+  "subject": "Language Arts",
+  "course": "Language Arts 7th Grade",
+  "unit": "Sentence Structure",
+  "monarchLesson": "Patterns: S/LV/PN, S/LV/PA",
+  "scheduledDate": "2027-01-07",
+  "kidFacingSection": "Today's Lessons",
+  "learn": {
+    "curiosityHook": "If a verb doesn't show any action at all, what is it doing in the sentence?",
+    "screens": [
+      {
+        "kind": "vocab",
+        "title": "Linking verb words",
+        "body": [
+          "Tap each word to hear its meaning."
+        ],
+        "tapToHear": "Linking verb words.",
+        "vocab": [
+          {
+            "term": "linking verb",
+            "definition": "a verb of being, seeming or condition that connects the subject to a predicate noun or a predicate adjective"
+          },
+          {
+            "term": "predicate noun",
+            "definition": "a noun or pronoun that follows a linking verb and renames the subject"
+          },
+          {
+            "term": "predicate adjective",
+            "definition": "a word that follows a linking verb and describes or modifies the subject"
+          },
+          {
+            "term": "adverb",
+            "definition": "a word that tells how, when, where, or how much about other words"
+          }
+        ]
+      },
+      {
+        "kind": "teach",
+        "title": "Linking verbs and predicate nouns",
+        "body": [
+          "Linking verbs: is, am, are, be, being, been, become, was, were, seem (also appear, taste, feel, smell, will be, have been). They are intransitive — no direct object.",
+          "A predicate noun renames the subject (it can be compound)."
+        ],
+        "tapToHear": "Linking verbs: is, am, are, be, being, been, become, was, were, seem (also appear, taste, feel, smell, will be, have been). They are intransitive — no direct object. A predicate noun renames the subject (it can be compound).",
+        "workedExample": {
+          "problem": "Mr. Lee is our coach.",
+          "steps": [
+            "Subject: Mr. Lee; linking verb: is",
+            "coach renames Mr. Lee → predicate noun",
+            "Pattern: S-LV-PN"
+          ]
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Predicate adjectives, and the adverb trap",
+        "body": [
+          "A predicate adjective describes the subject (it can be compound).",
+          "Test for a predicate adjective: put the word before the subject (\"the kind boy\" ✓; \"the here boy\" ✗ → adverb).",
+          "\"The boy is here\" — here is an adverb, so the pattern is S/V, not a linking-verb pattern.",
+          "Three patterns use action verbs and two use linking verbs: find subject + verb, then decide if the verb shows action."
+        ],
+        "tapToHear": "A predicate adjective describes the subject (it can be compound). Test for a predicate adjective: put the word before the subject (\"the kind boy\" ✓; \"the here boy\" ✗ → adverb). \"The boy is here\" — here is an adverb, so the pattern is S/V, not a linking-verb pattern. Three patterns use action verbs and two use linking verbs: find subject + verb, then decide if the verb shows action.",
+        "diagram": {
+          "type": "five_patterns_chart",
+          "spec": "Chart: action-verb patterns S-V, S-V-DO, S-V-IO-DO; linking-verb patterns S-LV-PN, S-LV-PA; side note 'adverb after is → S/V'."
+        },
+        "workedExample": {
+          "problem": "The soup smells delicious.",
+          "steps": [
+            "Subject: soup; linking verb: smells",
+            "delicious describes soup → predicate adjective",
+            "Pattern: S-LV-PA"
+          ]
+        }
+      },
+      {
+        "kind": "solo_flight",
+        "title": "Solo flight",
+        "prompt": "In \"The trail was steep,\" is \"steep\" a predicate noun or a predicate adjective?",
+        "answer": "predicate adjective",
+        "hintsAllowed": false,
+        "note": "One no-hint check before Monarch.",
+        "tapToHear": "In \"The trail was steep,\" is \"steep\" a predicate noun or a predicate adjective?"
+      }
+    ],
+    "screenCount": 4,
+    "endOfLessonCheckoff": {
+      "kind": "monarch_checkoff",
+      "label": "I watched/completed this in Monarch",
+      "monarchMedia": [
+        "Video 0:55 with transcript"
+      ],
+      "loggedTo": "Parent Page",
+      "proofQuestion": false
+    }
+  },
+  "dailyReviewBank": {
+    "facts": [
+      {
+        "format": "matching",
+        "subject": "Language Arts",
+        "skill": "linking verb vocabulary",
+        "prompt": "Match each word to its definition.",
+        "pairs": [
+          [
+            "linking verb",
+            "a verb of being, seeming or condition that connects the subject to a predicate noun or a predicate adjective"
+          ],
+          [
+            "predicate noun",
+            "a noun or pronoun that follows a linking verb and renames the subject"
+          ],
+          [
+            "predicate adjective",
+            "a word that follows a linking verb and describes or modifies the subject"
+          ],
+          [
+            "adverb",
+            "a word that tells how, when, where, or how much about other words"
+          ]
+        ],
+        "tapToHear": "Match each word to its definition."
+      },
+      {
+        "format": "sorting",
+        "subject": "Language Arts",
+        "skill": "PN vs PA",
+        "prompt": "Sort the underlined word by type: predicate noun or predicate adjective.",
+        "groups": {
+          "Predicate noun": [
+            "My aunt is a [pilot].",
+            "Whales are [mammals]."
+          ],
+          "Predicate adjective": [
+            "The lake looks [cold].",
+            "These apples taste [sweet]."
+          ]
+        },
+        "tapToHear": "Sort the underlined word by type: predicate noun or predicate adjective."
+      },
+      {
+        "format": "true_false_fix_it",
+        "subject": "Language Arts",
+        "skill": "adverb after linking verb",
+        "prompt": "True or false? In \"The boy is here,\" \"here\" is a predicate adjective.",
+        "answer": "False",
+        "fix": "\"Here\" is an adverb (\"the here boy\" does not make sense), so the pattern is S/V.",
+        "tapToHear": "True or false? In \"The boy is here,\" \"here\" is a predicate adjective."
+      },
+      {
+        "format": "recall_before_choices",
+        "subject": "Language Arts",
+        "skill": "linking verbs",
+        "prompt": "Name five linking verbs.",
+        "answer": "is, am, are, was, were (also be, being, been, become, seem, appear, taste, feel, smell)",
+        "tapToHear": "Name five linking verbs."
+      }
+    ],
+    "problemSolving": [
+      {
+        "format": "labeling",
+        "subject": "Language Arts",
+        "skill": "label S, LV, PN/PA",
+        "prompt": "Label each part: \"The puppies were playful.\"",
+        "labels": [
+          {
+            "part": "puppies",
+            "label": "S"
+          },
+          {
+            "part": "were",
+            "label": "LV"
+          },
+          {
+            "part": "playful",
+            "label": "PA"
+          }
+        ],
+        "tapToHear": "Label each part: \"The puppies were playful.\""
+      },
+      {
+        "format": "tap_choice",
+        "subject": "Language Arts",
+        "skill": "PN vs PA",
+        "prompt": "What is the difference between a predicate noun and a predicate adjective?",
+        "answer": "A predicate noun renames the subject; a predicate adjective describes or modifies the subject.",
+        "rubric": [
+          "answer",
+          "reason"
+        ],
+        "tapToHear": "What is the difference between a predicate noun and a predicate adjective?",
+        "originalFormat": "explain_why",
+        "choices": [
+          "A predicate noun describes the subject; a predicate adjective renames the subject.",
+          "A predicate noun renames the direct object; a predicate adjective describes the verb.",
+          "A predicate noun renames the subject; a predicate adjective describes or modifies the subject."
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "sourceNotes": "method-notes/isaiah/patterns-s-lv-pn-s-lv-pa.md"
+}

@@ -1,0 +1,202 @@
+{
+  "student": "Isaiah",
+  "slug": "the-west",
+  "subject": "History & Geography",
+  "course": "History and Geography 7th Grade",
+  "unit": "Regions of the U.S. (Midwest & West)",
+  "monarchLesson": "The West",
+  "scheduledDate": "2027-01-05",
+  "kidFacingSection": "Today's Lessons",
+  "learn": {
+    "curiosityHook": "Where in the United States can you stand at the highest point and, a short drive away, the lowest point?",
+    "screens": [
+      {
+        "kind": "teach",
+        "title": "Western states and landform regions",
+        "body": [
+          "Western states: Alaska, Arizona, California, Colorado, Hawaii, Idaho, Montana, Nevada, New Mexico, Oregon, Utah, Washington, Wyoming.",
+          "Landform regions: Great Plains, Rocky Mountains (highest and longest in the contiguous U.S.), Intermountain Region (plateaus and basins; Grand Canyon more than 1 mile deep; Great Basin, where water is trapped and evaporates; Great Salt Lake), Pacific Coast Mountain and Valley, Hawaiian volcanic, Alaska.",
+          "Mt. Whitney is the highest point in the contiguous U.S. (14,494 ft); Denali is highest in North America; Death Valley is lowest (−282 ft)."
+        ],
+        "tapToHear": "Western states: Alaska, Arizona, California, Colorado, Hawaii, Idaho, Montana, Nevada, New Mexico, Oregon, Utah, Washington, Wyoming. Landform regions: Great Plains, Rocky Mountains (highest and longest in the contiguous U.S.), Intermountain Region (plateaus and basins; Grand Canyon more than 1 mile deep; Great Basin, where water is trapped and evaporates; Great Salt Lake), Pacific Coast Mountain and Valley, Hawaiian volcanic, Alaska. Mt. Whitney is the highest point in the contiguous U.S. (14,494 ft); Denali is highest in North America; Death Valley is lowest (−282 ft).",
+        "diagram": {
+          "type": "us_west_landforms_map",
+          "spec": "Redrawn outline of the western states with north–south bands: Rocky Mountains, Intermountain Region (label Great Basin, Great Salt Lake, Grand Canyon), Cascades/Sierra Nevada/Coast Range; inset Alaska (Denali) and Hawaii."
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Rivers, resources, and farming",
+        "body": [
+          "Rivers: Columbia (Washington; Grand Coulee Dam), Snake (Hells Canyon, deepest in North America), Willamette (Oregon), Sacramento (California; Gold Rush), Yukon (Alaska), Colorado (Grand Canyon).",
+          "Resources: timber (redwoods in California and Oregon are the tallest), minerals, fish (salmon, halibut, tuna).",
+          "Farming: Washington apples; Hawaii pineapple, sugarcane, coffee; California grapes and oranges; irrigation and dry farming."
+        ],
+        "tapToHear": "Rivers: Columbia (Washington; Grand Coulee Dam), Snake (Hells Canyon, deepest in North America), Willamette (Oregon), Sacramento (California; Gold Rush), Yukon (Alaska), Colorado (Grand Canyon). Resources: timber (redwoods in California and Oregon are the tallest), minerals, fish (salmon, halibut, tuna). Farming: Washington apples; Hawaii pineapple, sugarcane, coffee; California grapes and oranges; irrigation and dry farming."
+      },
+      {
+        "kind": "teach",
+        "title": "History of the West",
+        "body": [
+          "Spanish were the first Europeans in the Southwest (Coronado 1540, Cabrillo). Santa Fe 1609 is the oldest capital; San Diego mission 1769; 21 missions along El Camino Real.",
+          "Oregon treaty with England 1846; Mexican-American War 1846–48; gold discovered 1848.",
+          "Homestead Act 1862: 160 acres to anyone 21 or older or head of household who farmed it for 5 years. Transcontinental railroad finished 1869 at Promontory, Utah."
+        ],
+        "tapToHear": "Spanish were the first Europeans in the Southwest (Coronado 1540, Cabrillo). Santa Fe 1609 is the oldest capital; San Diego mission 1769; 21 missions along El Camino Real. Oregon treaty with England 1846; Mexican-American War 1846–48; gold discovered 1848. Homestead Act 1862: 160 acres to anyone 21 or older or head of household who farmed it for 5 years. Transcontinental railroad finished 1869 at Promontory, Utah."
+      },
+      {
+        "kind": "solo_flight",
+        "title": "Solo flight",
+        "prompt": "Which mountain range in the West is the highest and longest in the contiguous United States?",
+        "answer": "Rocky Mountains",
+        "hintsAllowed": false,
+        "note": "One no-hint check before Monarch.",
+        "tapToHear": "Which mountain range in the West is the highest and longest in the contiguous United States?"
+      }
+    ],
+    "screenCount": 4,
+    "endOfLessonCheckoff": {
+      "kind": "monarch_checkoff",
+      "label": "I watched/completed this in Monarch",
+      "monarchMedia": [
+        "Video 1:28 on Western rivers",
+        "Temperature chart to study",
+        "Long reading"
+      ],
+      "loggedTo": "Parent Page",
+      "proofQuestion": false
+    }
+  },
+  "dailyReviewBank": {
+    "facts": [
+      {
+        "format": "sorting",
+        "subject": "History & Geography",
+        "skill": "Western states",
+        "prompt": "Which of these are Western states?",
+        "items": [
+          "Nevada",
+          "Ohio",
+          "Utah",
+          "Iowa",
+          "Idaho",
+          "Indiana"
+        ],
+        "answer": [
+          "Nevada",
+          "Utah",
+          "Idaho"
+        ],
+        "tapToHear": "Which of these are Western states?"
+      },
+      {
+        "format": "matching",
+        "subject": "History & Geography",
+        "skill": "Western rivers",
+        "prompt": "Match each river to its fact.",
+        "pairs": [
+          [
+            "Columbia",
+            "Grand Coulee Dam"
+          ],
+          [
+            "Snake",
+            "Hells Canyon, deepest in North America"
+          ],
+          [
+            "Colorado",
+            "Grand Canyon"
+          ],
+          [
+            "Sacramento",
+            "Gold Rush"
+          ],
+          [
+            "Yukon",
+            "Alaska"
+          ]
+        ],
+        "tapToHear": "Match each river to its fact."
+      },
+      {
+        "format": "true_false_fix_it",
+        "subject": "History & Geography",
+        "skill": "high and low points",
+        "prompt": "True or false? Denali is the highest point in the contiguous United States.",
+        "answer": "False",
+        "fix": "Mt. Whitney is the highest point in the contiguous United States; Denali is the highest in North America.",
+        "tapToHear": "True or false? Denali is the highest point in the contiguous United States."
+      },
+      {
+        "format": "ordering",
+        "subject": "History & Geography",
+        "skill": "Western history timeline",
+        "prompt": "Put these events in order.",
+        "items": [
+          "gold discovered",
+          "Homestead Act",
+          "transcontinental railroad",
+          "Oregon treaty with England"
+        ],
+        "answer": [
+          "Oregon treaty with England (1846)",
+          "gold discovered (1848)",
+          "Homestead Act (1862)",
+          "transcontinental railroad (1869)"
+        ],
+        "tapToHear": "Put these events in order."
+      },
+      {
+        "format": "recall_before_choices",
+        "subject": "History & Geography",
+        "skill": "Homestead Act",
+        "prompt": "How many acres did the Homestead Act of 1862 offer, and for how many years of farming?",
+        "answer": "160 acres, farmed for 5 years",
+        "tapToHear": "How many acres did the Homestead Act of 1862 offer, and for how many years of farming?"
+      }
+    ],
+    "problemSolving": [
+      {
+        "format": "tap_choice",
+        "subject": "History & Geography",
+        "skill": "Great Basin",
+        "prompt": "Why does water in the Great Basin not reach the ocean?",
+        "answer": "The Great Basin is surrounded by higher land, so water is trapped and evaporates.",
+        "rubric": [
+          "answer",
+          "reason",
+          "unit detail"
+        ],
+        "tapToHear": "Why does water in the Great Basin not reach the ocean?",
+        "originalFormat": "explain_why",
+        "choices": [
+          "The Great Basin is surrounded by higher land, so water is trapped and evaporates.",
+          "The Great Basin slopes toward the Pacific, so its rivers flow quickly to the ocean.",
+          "The Great Basin is covered in ice, so its water stays frozen all year."
+        ],
+        "correctIndex": 0
+      },
+      {
+        "format": "tap_choice",
+        "subject": "History & Geography",
+        "skill": "railroad",
+        "prompt": "How did the transcontinental railroad change the West?",
+        "answer": "It connected the West to the rest of the country in 1869, making travel and settlement faster.",
+        "rubric": [
+          "answer",
+          "reason",
+          "unit detail"
+        ],
+        "tapToHear": "How did the transcontinental railroad change the West?",
+        "originalFormat": "explain_why",
+        "choices": [
+          "It connected the West to the rest of the country, but travel and settlement stayed slow.",
+          "It connected the West to the rest of the country in 1869, making travel and settlement faster.",
+          "It carried goods only within the West, so the West stayed cut off from the East."
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "sourceNotes": "method-notes/isaiah/the-west.md"
+}

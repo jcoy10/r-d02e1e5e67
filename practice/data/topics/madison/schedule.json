@@ -1,0 +1,3761 @@
+{
+  "student": "Madison",
+  "range": "2027-01-04 to 2027-01-15",
+  "builtOn": "2026-12-18 Friday Night Prep",
+  "organization": {
+    "todaysLessons": "organized by today's Monarch lessons/subjects (Learn)",
+    "dailyReview": "Facts + Problem solving, mixed across subjects",
+    "kidFacingLabels": [
+      "Today's Lessons",
+      "Daily Review",
+      "Bible & Catechism"
+    ]
+  },
+  "topicFiles": [
+    "topics/madison/estimate-answers-to-1000s.json",
+    "topics/madison/fractions-equal-to-whole-numbers.json",
+    "topics/madison/land-communities.json",
+    "topics/madison/missed-skills-review.json",
+    "topics/madison/more-about-poetry.json",
+    "topics/madison/multi-digit-addition-and-subtraction.json",
+    "topics/madison/northern-hemisphere-deserts.json",
+    "topics/madison/relation-symbols-review.json",
+    "topics/madison/rounding-and-estimating.json",
+    "topics/madison/southern-hemisphere-deserts.json",
+    "topics/madison/spelling-lesson-3-synonyms.json",
+    "topics/madison/spelling-lesson-4-antonyms.json",
+    "topics/madison/water-communities.json"
+  ],
+  "days": [
+    {
+      "date": "2027-01-04",
+      "weekday": "Monday",
+      "todaysLessons": {
+        "label": "Today's Lessons",
+        "organizedBy": "today's Monarch lessons/subjects",
+        "groups": [
+          {
+            "subject": "Language Arts",
+            "course": "Language Arts 4th Grade",
+            "monarchLesson": "Spelling Lesson 3: Synonyms",
+            "topicFile": "topics/madison/spelling-lesson-3-synonyms.json",
+            "screenCount": 3,
+            "monarchCheckoff": true
+          }
+        ]
+      },
+      "dailyReview": {
+        "label": "Daily Review",
+        "mixed": true,
+        "topicsIncluded": [
+          "missed-skills-review",
+          "spelling-lesson-3-synonyms"
+        ],
+        "facts": {
+          "label": "Facts",
+          "goal": "modest daily goal (set at launch)",
+          "items": [
+            {
+              "format": "matching",
+              "subject": "Science",
+              "skill": "resource jobs (missed Dec 15)",
+              "prompt": "Match each resource to its job.",
+              "pairs": [
+                [
+                  "water",
+                  "makes energy (dams)"
+                ],
+                [
+                  "air",
+                  "holds heat after sunset"
+                ],
+                [
+                  "sun",
+                  "source of light"
+                ]
+              ],
+              "source": "missed skill Dec 15: Resources",
+              "tapToHear": "Match each resource to its job.",
+              "topic": "missed-skills-review"
+            },
+            {
+              "format": "matching",
+              "subject": "Language Arts",
+              "skill": "synonym pairs",
+              "prompt": "Match each word to its synonym.",
+              "pairs": [
+                [
+                  "afraid",
+                  "scared"
+                ],
+                [
+                  "agreeable",
+                  "pleasant"
+                ],
+                [
+                  "angry",
+                  "furious"
+                ],
+                [
+                  "autumn",
+                  "fall"
+                ],
+                [
+                  "awkward",
+                  "clumsy"
+                ],
+                [
+                  "careful",
+                  "cautious"
+                ],
+                [
+                  "certain",
+                  "sure"
+                ],
+                [
+                  "costly",
+                  "expensive"
+                ],
+                [
+                  "entire",
+                  "whole"
+                ],
+                [
+                  "event",
+                  "happening"
+                ]
+              ],
+              "tapToHear": "Match each word to its synonym.",
+              "topic": "spelling-lesson-3-synonyms"
+            },
+            {
+              "format": "matching",
+              "subject": "History & Geography",
+              "skill": "land vs water words (missed Dec 14)",
+              "prompt": "Match each word to its meaning.",
+              "pairs": [
+                [
+                  "continent",
+                  "one of the great seven land masses"
+                ],
+                [
+                  "isthmus",
+                  "a narrow strip of land connecting two larger pieces of land"
+                ],
+                [
+                  "peninsula",
+                  "land surrounded by water on three sides"
+                ],
+                [
+                  "harbor",
+                  "a sheltered place where ships anchor"
+                ],
+                [
+                  "mouth",
+                  "where a river flows into a larger body of water"
+                ]
+              ],
+              "source": "missed skill Dec 14: Seaport Cities",
+              "tapToHear": "Match each word to its meaning.",
+              "topic": "missed-skills-review"
+            },
+            {
+              "format": "ordering",
+              "subject": "Language Arts",
+              "skill": "alphabetical order",
+              "prompt": "Put these spelling words in alphabetical order.",
+              "items": [
+                "awkward",
+                "afraid",
+                "autumn",
+                "agreeable",
+                "angry"
+              ],
+              "answer": [
+                "afraid",
+                "agreeable",
+                "angry",
+                "autumn",
+                "awkward"
+              ],
+              "tapToHear": "Put these spelling words in alphabetical order.",
+              "topic": "spelling-lesson-3-synonyms"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Science",
+              "skill": "food chain direction (missed Dec 15)",
+              "prompt": "True or false? A food chain starts with the animal that eats.",
+              "answer": "False",
+              "fix": "A food chain starts with the plant (or the sun); the arrow means \"gives energy to.\"",
+              "source": "missed skill Dec 15: Food Chains",
+              "tapToHear": "True or false? A food chain starts with the animal that eats.",
+              "topic": "missed-skills-review"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Language Arts",
+              "skill": "spelling meanings",
+              "prompt": "Before looking at choices, say what \"cautious\" means.",
+              "answer": "full of caution; careful to avoid danger",
+              "choices": [
+                "full of caution; careful to avoid danger",
+                "clumsy",
+                "expensive",
+                "complete, entire"
+              ],
+              "tapToHear": "Before looking at choices, say what \"cautious\" means.",
+              "topic": "spelling-lesson-3-synonyms"
+            }
+          ],
+          "itemCount": 6
+        },
+        "problemSolving": {
+          "label": "Problem solving",
+          "goal": "modest daily goal (set at launch)",
+          "stepRules": {
+            "layout": "Full worked layout stays on screen and fills in as the student goes; current step highlighted.",
+            "wrongStepBlocks": true,
+            "firstMiss": "hint + retry (same step)",
+            "secondMiss": "show that step's correct value with a one-line reason; student types it in before continuing",
+            "afterHelpedStep": "fresh look-alike problem afterward; skill returns in 1-2 days",
+            "correctedValueCarriesForward": true,
+            "basicFactSlip": "a basic-fact slip inside a procedure goes to the Facts drill, not against the procedure skill",
+            "freshNumbers": "every appearance, including retries and review",
+            "ramp": "easy -> medium -> tricky (IXL-inspired), no score point drops"
+          },
+          "items": [
+            {
+              "format": "ordering",
+              "subject": "Science",
+              "skill": "food chain order",
+              "prompt": "Put in food-chain order, starting with the producer: hawk, grass, grasshopper.",
+              "items": [
+                "hawk",
+                "grass",
+                "grasshopper"
+              ],
+              "answer": [
+                "grass",
+                "grasshopper",
+                "hawk"
+              ],
+              "source": "missed skill Dec 15: Food Chains",
+              "tapToHear": "Put in food-chain order, starting with the producer: hawk, grass, grasshopper.",
+              "topic": "missed-skills-review"
+            },
+            {
+              "format": "fill_in",
+              "subject": "Language Arts",
+              "skill": "spell the synonym",
+              "prompt": "Spell the synonym of \"expensive\".",
+              "answer": "costly",
+              "tapToHear": "Spell the synonym of \"expensive\".",
+              "topic": "spelling-lesson-3-synonyms"
+            },
+            {
+              "format": "fill_in",
+              "subject": "Language Arts",
+              "skill": "spell the synonym",
+              "prompt": "Spell the synonym of \"fall\" (the season).",
+              "answer": "autumn",
+              "tapToHear": "Spell the synonym of \"fall\" (the season).",
+              "topic": "spelling-lesson-3-synonyms"
+            }
+          ],
+          "itemCount": 3
+        }
+      },
+      "catechismAndScripture": {
+        "label": "Bible & Catechism",
+        "note": "separate section"
+      },
+      "sessionRules": {
+        "timer": false,
+        "softCapMinutes": 20,
+        "overtimeMinutes": 10,
+        "hardStopMinutes": 30,
+        "unfinishedCarryOver": "unfinished items go first next day"
+      }
+    },
+    {
+      "date": "2027-01-05",
+      "weekday": "Tuesday",
+      "todaysLessons": {
+        "label": "Today's Lessons",
+        "organizedBy": "today's Monarch lessons/subjects",
+        "groups": [
+          {
+            "subject": "Science",
+            "course": "Science 400",
+            "monarchLesson": "Water Communities",
+            "topicFile": "topics/madison/water-communities.json",
+            "screenCount": 4,
+            "monarchCheckoff": true
+          },
+          {
+            "subject": "Mathematics",
+            "course": "Mathematics 400",
+            "monarchLesson": "Multi-Digit Addition and Subtraction",
+            "topicFile": "topics/madison/multi-digit-addition-and-subtraction.json",
+            "screenCount": 3,
+            "monarchCheckoff": true
+          }
+        ]
+      },
+      "dailyReview": {
+        "label": "Daily Review",
+        "mixed": true,
+        "topicsIncluded": [
+          "missed-skills-review",
+          "spelling-lesson-3-synonyms",
+          "water-communities",
+          "multi-digit-addition-and-subtraction"
+        ],
+        "facts": {
+          "label": "Facts",
+          "goal": "modest daily goal (set at launch)",
+          "items": [
+            {
+              "format": "recall_before_choices",
+              "subject": "Mathematics",
+              "skill": "borrowing",
+              "prompt": "What is borrowing?",
+              "answer": "regrouping in subtraction; the opposite of carrying",
+              "tapToHear": "What is borrowing?",
+              "topic": "multi-digit-addition-and-subtraction"
+            },
+            {
+              "format": "matching",
+              "subject": "History & Geography",
+              "skill": "land vs water words (missed Dec 14)",
+              "prompt": "Match each word to its meaning.",
+              "pairs": [
+                [
+                  "continent",
+                  "one of the great seven land masses"
+                ],
+                [
+                  "isthmus",
+                  "a narrow strip of land connecting two larger pieces of land"
+                ],
+                [
+                  "peninsula",
+                  "land surrounded by water on three sides"
+                ],
+                [
+                  "harbor",
+                  "a sheltered place where ships anchor"
+                ],
+                [
+                  "mouth",
+                  "where a river flows into a larger body of water"
+                ]
+              ],
+              "source": "missed skill Dec 14: Seaport Cities",
+              "tapToHear": "Match each word to its meaning.",
+              "topic": "missed-skills-review"
+            },
+            {
+              "format": "ordering",
+              "subject": "Language Arts",
+              "skill": "alphabetical order",
+              "prompt": "Put these spelling words in alphabetical order.",
+              "items": [
+                "awkward",
+                "afraid",
+                "autumn",
+                "agreeable",
+                "angry"
+              ],
+              "answer": [
+                "afraid",
+                "agreeable",
+                "angry",
+                "autumn",
+                "awkward"
+              ],
+              "tapToHear": "Put these spelling words in alphabetical order.",
+              "topic": "spelling-lesson-3-synonyms"
+            },
+            {
+              "format": "sorting",
+              "subject": "Science",
+              "skill": "three ocean groups",
+              "prompt": "Sort each living thing into its ocean group.",
+              "groups": {
+                "Strong swimmers": [
+                  "fish",
+                  "squid",
+                  "dolphins"
+                ],
+                "Ocean floor life": [
+                  "seaweed",
+                  "crabs",
+                  "starfish"
+                ],
+                "Plankton": [
+                  "tiny algae",
+                  "tiny animals that eat algae"
+                ]
+              },
+              "tapToHear": "Sort each living thing into its ocean group.",
+              "topic": "water-communities"
+            },
+            {
+              "format": "build_it",
+              "subject": "Mathematics",
+              "skill": "addition with carrying steps",
+              "prompt": "Build the steps for adding multi-digit numbers.",
+              "stepsInOrder": [
+                "Line up place values",
+                "Add each column from right to left",
+                "When a column is 10 or more, write the ones digit and carry the tens"
+              ],
+              "tapToHear": "Build the steps for adding multi-digit numbers.",
+              "topic": "multi-digit-addition-and-subtraction"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Science",
+              "skill": "food chain direction (missed Dec 15)",
+              "prompt": "True or false? A food chain starts with the animal that eats.",
+              "answer": "False",
+              "fix": "A food chain starts with the plant (or the sun); the arrow means \"gives energy to.\"",
+              "source": "missed skill Dec 15: Food Chains",
+              "tapToHear": "True or false? A food chain starts with the animal that eats.",
+              "topic": "missed-skills-review"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Language Arts",
+              "skill": "spelling meanings",
+              "prompt": "Before looking at choices, say what \"cautious\" means.",
+              "answer": "full of caution; careful to avoid danger",
+              "choices": [
+                "full of caution; careful to avoid danger",
+                "clumsy",
+                "expensive",
+                "complete, entire"
+              ],
+              "tapToHear": "Before looking at choices, say what \"cautious\" means.",
+              "topic": "spelling-lesson-3-synonyms"
+            },
+            {
+              "format": "ordering",
+              "subject": "Science",
+              "skill": "ocean layers",
+              "prompt": "Put the ocean layers in order from top to bottom.",
+              "items": [
+                "bottom: completely dark",
+                "top: lots of sunlight",
+                "middle: twilight layer"
+              ],
+              "answer": [
+                "top: lots of sunlight",
+                "middle: twilight layer",
+                "bottom: completely dark"
+              ],
+              "tapToHear": "Put the ocean layers in order from top to bottom.",
+              "topic": "water-communities"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Mathematics",
+              "skill": "when to borrow",
+              "prompt": "True or false? You borrow when the top digit is bigger than the bottom digit.",
+              "answer": "False",
+              "fix": "You borrow when the top digit is smaller than the bottom digit.",
+              "tapToHear": "True or false? You borrow when the top digit is bigger than the bottom digit.",
+              "topic": "multi-digit-addition-and-subtraction"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Science",
+              "skill": "decomposers",
+              "prompt": "True or false? A crayfish is a producer in a river community.",
+              "answer": "False",
+              "fix": "A crayfish is a decomposer: it eats the remains of dead fish and animals and keeps the riverbank clean.",
+              "tapToHear": "True or false? A crayfish is a producer in a river community.",
+              "topic": "water-communities"
+            }
+          ],
+          "itemCount": 10
+        },
+        "problemSolving": {
+          "label": "Problem solving",
+          "goal": "modest daily goal (set at launch)",
+          "stepRules": {
+            "layout": "Full worked layout stays on screen and fills in as the student goes; current step highlighted.",
+            "wrongStepBlocks": true,
+            "firstMiss": "hint + retry (same step)",
+            "secondMiss": "show that step's correct value with a one-line reason; student types it in before continuing",
+            "afterHelpedStep": "fresh look-alike problem afterward; skill returns in 1-2 days",
+            "correctedValueCarriesForward": true,
+            "basicFactSlip": "a basic-fact slip inside a procedure goes to the Facts drill, not against the procedure skill",
+            "freshNumbers": "every appearance, including retries and review",
+            "ramp": "easy -> medium -> tricky (IXL-inspired), no score point drops"
+          },
+          "items": [
+            {
+              "subject": "Mathematics",
+              "skill": "addition with carrying",
+              "level": "easy",
+              "prompt": "Add 2,468 + 1,357.",
+              "steps": [
+                {
+                  "step": "Ones column",
+                  "answer": "5, carry 1",
+                  "hint": "8 + 7 = 15.",
+                  "reasonIfShown": "Write 5, carry 1 ten."
+                },
+                {
+                  "step": "Tens column",
+                  "answer": "2, carry 1",
+                  "hint": "6 + 5 + 1 = 12.",
+                  "reasonIfShown": "Write 2, carry 1 hundred."
+                },
+                {
+                  "step": "Hundreds column",
+                  "answer": "8",
+                  "hint": "4 + 3 + 1 = 8.",
+                  "reasonIfShown": "No carry."
+                },
+                {
+                  "step": "Thousands column",
+                  "answer": "3",
+                  "hint": "2 + 1 = 3.",
+                  "reasonIfShown": "Write 3."
+                }
+              ],
+              "answer": "3,825",
+              "mode": "step_by_step",
+              "topic": "multi-digit-addition-and-subtraction"
+            },
+            {
+              "format": "fill_in",
+              "subject": "Language Arts",
+              "skill": "spell the synonym",
+              "prompt": "Spell the synonym of \"fall\" (the season).",
+              "answer": "autumn",
+              "tapToHear": "Spell the synonym of \"fall\" (the season).",
+              "topic": "spelling-lesson-3-synonyms"
+            },
+            {
+              "format": "ordering",
+              "subject": "Science",
+              "skill": "food chain direction (missed skill Dec 15)",
+              "prompt": "Put this river food chain in order, starting with the producer. Remember: the arrow means \"gives energy to.\"",
+              "items": [
+                "small fish",
+                "algae",
+                "crayfish"
+              ],
+              "answer": [
+                "algae",
+                "small fish",
+                "crayfish"
+              ],
+              "source": "missed skill Dec 15: Food Chains",
+              "tapToHear": "Put this river food chain in order, starting with the producer. Remember: the arrow means \"gives energy to.\"",
+              "topic": "water-communities"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "subtraction with borrowing",
+              "level": "medium",
+              "prompt": "Subtract 6,342 − 2,875.",
+              "steps": [
+                {
+                  "step": "Ones",
+                  "answer": "7",
+                  "hint": "12 − 5 (borrow from tens).",
+                  "reasonIfShown": "Top 2 < 5, so borrow."
+                },
+                {
+                  "step": "Tens",
+                  "answer": "6",
+                  "hint": "13 − 7 (borrow from hundreds).",
+                  "reasonIfShown": "Tens became 3 after lending."
+                },
+                {
+                  "step": "Hundreds",
+                  "answer": "4",
+                  "hint": "12 − 8 (borrow from thousands).",
+                  "reasonIfShown": "Hundreds became 2 after lending."
+                },
+                {
+                  "step": "Thousands",
+                  "answer": "3",
+                  "hint": "5 − 2.",
+                  "reasonIfShown": "Thousands became 5 after lending."
+                }
+              ],
+              "answer": "3,467",
+              "mode": "step_by_step",
+              "topic": "multi-digit-addition-and-subtraction"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "subtraction across zeros",
+              "level": "tricky",
+              "prompt": "Subtract 810 − 349.",
+              "steps": [
+                {
+                  "step": "Borrow across the zero",
+                  "answer": "ones 10, tens 0 (then 10), hundreds 7",
+                  "hint": "The tens digit is 0, so borrow from the hundreds.",
+                  "reasonIfShown": "Regroup across zeros."
+                },
+                {
+                  "step": "Ones",
+                  "answer": "1",
+                  "hint": "10 − 9.",
+                  "reasonIfShown": "Ones were regrouped to 10."
+                },
+                {
+                  "step": "Tens",
+                  "answer": "6",
+                  "hint": "10 − 4.",
+                  "reasonIfShown": "Tens were regrouped to 10."
+                },
+                {
+                  "step": "Hundreds",
+                  "answer": "4",
+                  "hint": "7 − 3.",
+                  "reasonIfShown": "Hundreds became 7."
+                }
+              ],
+              "answer": "461",
+              "mode": "step_by_step",
+              "answerEntry": "digit entry",
+              "topic": "multi-digit-addition-and-subtraction"
+            },
+            {
+              "format": "ordering",
+              "subject": "Science",
+              "skill": "food chain order",
+              "prompt": "Put in food-chain order, starting with the producer: hawk, grass, grasshopper.",
+              "items": [
+                "hawk",
+                "grass",
+                "grasshopper"
+              ],
+              "answer": [
+                "grass",
+                "grasshopper",
+                "hawk"
+              ],
+              "source": "missed skill Dec 15: Food Chains",
+              "tapToHear": "Put in food-chain order, starting with the producer: hawk, grass, grasshopper.",
+              "topic": "missed-skills-review"
+            }
+          ],
+          "itemCount": 6
+        }
+      },
+      "catechismAndScripture": {
+        "label": "Bible & Catechism",
+        "note": "separate section"
+      },
+      "sessionRules": {
+        "timer": false,
+        "softCapMinutes": 20,
+        "overtimeMinutes": 10,
+        "hardStopMinutes": 30,
+        "unfinishedCarryOver": "unfinished items go first next day"
+      }
+    },
+    {
+      "date": "2027-01-06",
+      "weekday": "Wednesday",
+      "todaysLessons": {
+        "label": "Today's Lessons",
+        "organizedBy": "today's Monarch lessons/subjects",
+        "groups": [
+          {
+            "subject": "History & Geography",
+            "course": "History and Geography 4th Grade",
+            "monarchLesson": "Northern Hemisphere Deserts",
+            "topicFile": "topics/madison/northern-hemisphere-deserts.json",
+            "screenCount": 4,
+            "monarchCheckoff": true
+          },
+          {
+            "subject": "Science",
+            "course": "Science 400",
+            "monarchLesson": "Land Communities",
+            "topicFile": "topics/madison/land-communities.json",
+            "screenCount": 4,
+            "monarchCheckoff": true
+          },
+          {
+            "subject": "Mathematics",
+            "course": "Mathematics 400",
+            "monarchLesson": "Rounding and Estimating",
+            "topicFile": "topics/madison/rounding-and-estimating.json",
+            "screenCount": 3,
+            "monarchCheckoff": false
+          }
+        ]
+      },
+      "dailyReview": {
+        "label": "Daily Review",
+        "mixed": true,
+        "topicsIncluded": [
+          "missed-skills-review",
+          "spelling-lesson-3-synonyms",
+          "water-communities",
+          "multi-digit-addition-and-subtraction",
+          "northern-hemisphere-deserts",
+          "land-communities",
+          "rounding-and-estimating"
+        ],
+        "facts": {
+          "label": "Facts",
+          "goal": "modest daily goal (set at launch)",
+          "items": [
+            {
+              "format": "recall_before_choices",
+              "subject": "Mathematics",
+              "skill": "estimate meaning",
+              "prompt": "What is an estimate?",
+              "answer": "an answer close to the exact answer",
+              "tapToHear": "What is an estimate?",
+              "topic": "rounding-and-estimating"
+            },
+            {
+              "format": "matching",
+              "subject": "History & Geography",
+              "skill": "land vs water words (missed Dec 14)",
+              "prompt": "Match each word to its meaning.",
+              "pairs": [
+                [
+                  "continent",
+                  "one of the great seven land masses"
+                ],
+                [
+                  "isthmus",
+                  "a narrow strip of land connecting two larger pieces of land"
+                ],
+                [
+                  "peninsula",
+                  "land surrounded by water on three sides"
+                ],
+                [
+                  "harbor",
+                  "a sheltered place where ships anchor"
+                ],
+                [
+                  "mouth",
+                  "where a river flows into a larger body of water"
+                ]
+              ],
+              "source": "missed skill Dec 14: Seaport Cities",
+              "tapToHear": "Match each word to its meaning.",
+              "topic": "missed-skills-review"
+            },
+            {
+              "format": "ordering",
+              "subject": "Language Arts",
+              "skill": "alphabetical order",
+              "prompt": "Put these spelling words in alphabetical order.",
+              "items": [
+                "awkward",
+                "afraid",
+                "autumn",
+                "agreeable",
+                "angry"
+              ],
+              "answer": [
+                "afraid",
+                "agreeable",
+                "angry",
+                "autumn",
+                "awkward"
+              ],
+              "tapToHear": "Put these spelling words in alphabetical order.",
+              "topic": "spelling-lesson-3-synonyms"
+            },
+            {
+              "format": "sorting",
+              "subject": "Science",
+              "skill": "three ocean groups",
+              "prompt": "Sort each living thing into its ocean group.",
+              "groups": {
+                "Strong swimmers": [
+                  "fish",
+                  "squid",
+                  "dolphins"
+                ],
+                "Ocean floor life": [
+                  "seaweed",
+                  "crabs",
+                  "starfish"
+                ],
+                "Plankton": [
+                  "tiny algae",
+                  "tiny animals that eat algae"
+                ]
+              },
+              "tapToHear": "Sort each living thing into its ocean group.",
+              "topic": "water-communities"
+            },
+            {
+              "format": "build_it",
+              "subject": "Mathematics",
+              "skill": "addition with carrying steps",
+              "prompt": "Build the steps for adding multi-digit numbers.",
+              "stepsInOrder": [
+                "Line up place values",
+                "Add each column from right to left",
+                "When a column is 10 or more, write the ones digit and carry the tens"
+              ],
+              "tapToHear": "Build the steps for adding multi-digit numbers.",
+              "topic": "multi-digit-addition-and-subtraction"
+            },
+            {
+              "format": "matching",
+              "subject": "History & Geography",
+              "skill": "desert vocabulary",
+              "prompt": "Match each word to its meaning.",
+              "pairs": [
+                [
+                  "barren",
+                  "not able to produce much"
+                ],
+                [
+                  "gorge",
+                  "a deep, narrow valley, usually steep and rocky"
+                ],
+                [
+                  "altitude",
+                  "height above the level of the ocean"
+                ],
+                [
+                  "Sahel",
+                  "an area south of the Sahara that has periods without enough rain for crops and pastures"
+                ]
+              ],
+              "tapToHear": "Match each word to its meaning.",
+              "topic": "northern-hemisphere-deserts"
+            },
+            {
+              "format": "sorting",
+              "subject": "Science",
+              "skill": "field, desert, forest",
+              "prompt": "Sort each into Field, Desert, or Forest community.",
+              "groups": {
+                "Field": [
+                  "rabbits' fur-lined nests",
+                  "prairie dogs' underground homes"
+                ],
+                "Desert": [
+                  "mesquite with 100 ft roots",
+                  "elf owls in saguaro holes",
+                  "kangaroo rats"
+                ],
+                "Forest": [
+                  "three levels: top, middle, lower",
+                  "porcupines and raccoons"
+                ]
+              },
+              "tapToHear": "Sort each into Field, Desert, or Forest community.",
+              "topic": "land-communities"
+            },
+            {
+              "format": "build_it",
+              "subject": "Mathematics",
+              "skill": "estimating steps",
+              "prompt": "Build the steps for estimating a sum or difference.",
+              "stepsInOrder": [
+                "Round each number first",
+                "Add or subtract the rounded numbers"
+              ],
+              "tapToHear": "Build the steps for estimating a sum or difference.",
+              "topic": "rounding-and-estimating"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Science",
+              "skill": "food chain direction (missed Dec 15)",
+              "prompt": "True or false? A food chain starts with the animal that eats.",
+              "answer": "False",
+              "fix": "A food chain starts with the plant (or the sun); the arrow means \"gives energy to.\"",
+              "source": "missed skill Dec 15: Food Chains",
+              "tapToHear": "True or false? A food chain starts with the animal that eats.",
+              "topic": "missed-skills-review"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Language Arts",
+              "skill": "spelling meanings",
+              "prompt": "Before looking at choices, say what \"cautious\" means.",
+              "answer": "full of caution; careful to avoid danger",
+              "choices": [
+                "full of caution; careful to avoid danger",
+                "clumsy",
+                "expensive",
+                "complete, entire"
+              ],
+              "tapToHear": "Before looking at choices, say what \"cautious\" means.",
+              "topic": "spelling-lesson-3-synonyms"
+            }
+          ],
+          "itemCount": 10
+        },
+        "problemSolving": {
+          "label": "Problem solving",
+          "goal": "modest daily goal (set at launch)",
+          "stepRules": {
+            "layout": "Full worked layout stays on screen and fills in as the student goes; current step highlighted.",
+            "wrongStepBlocks": true,
+            "firstMiss": "hint + retry (same step)",
+            "secondMiss": "show that step's correct value with a one-line reason; student types it in before continuing",
+            "afterHelpedStep": "fresh look-alike problem afterward; skill returns in 1-2 days",
+            "correctedValueCarriesForward": true,
+            "basicFactSlip": "a basic-fact slip inside a procedure goes to the Facts drill, not against the procedure skill",
+            "freshNumbers": "every appearance, including retries and review",
+            "ramp": "easy -> medium -> tricky (IXL-inspired), no score point drops"
+          },
+          "items": [
+            {
+              "subject": "Mathematics",
+              "skill": "estimate a sum to the nearest hundred",
+              "level": "easy",
+              "prompt": "Estimate 382 + 149 by rounding to the nearest hundred.",
+              "steps": [
+                {
+                  "step": "Round 382",
+                  "answer": "400",
+                  "hint": "Hundreds: look at tens digit 8.",
+                  "reasonIfShown": "8 ≥ 5, round up."
+                },
+                {
+                  "step": "Round 149",
+                  "answer": "100",
+                  "hint": "Hundreds: look at tens digit 4.",
+                  "reasonIfShown": "4 < 5, keep."
+                },
+                {
+                  "step": "Add the rounded numbers",
+                  "answer": "500",
+                  "hint": "400 + 100.",
+                  "reasonIfShown": "Estimate = sum of rounded numbers."
+                }
+              ],
+              "answer": "about 500",
+              "mode": "step_by_step",
+              "topic": "rounding-and-estimating"
+            },
+            {
+              "format": "fill_in",
+              "subject": "Language Arts",
+              "skill": "spell the synonym",
+              "prompt": "Spell the synonym of \"fall\" (the season).",
+              "answer": "autumn",
+              "tapToHear": "Spell the synonym of \"fall\" (the season).",
+              "topic": "spelling-lesson-3-synonyms"
+            },
+            {
+              "format": "ordering",
+              "subject": "Science",
+              "skill": "food chain direction (missed skill Dec 15)",
+              "prompt": "Put this river food chain in order, starting with the producer. Remember: the arrow means \"gives energy to.\"",
+              "items": [
+                "small fish",
+                "algae",
+                "crayfish"
+              ],
+              "answer": [
+                "algae",
+                "small fish",
+                "crayfish"
+              ],
+              "source": "missed skill Dec 15: Food Chains",
+              "tapToHear": "Put this river food chain in order, starting with the producer. Remember: the arrow means \"gives energy to.\"",
+              "topic": "water-communities"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "subtraction with borrowing",
+              "level": "medium",
+              "prompt": "Subtract 6,342 − 2,875.",
+              "steps": [
+                {
+                  "step": "Ones",
+                  "answer": "7",
+                  "hint": "12 − 5 (borrow from tens).",
+                  "reasonIfShown": "Top 2 < 5, so borrow."
+                },
+                {
+                  "step": "Tens",
+                  "answer": "6",
+                  "hint": "13 − 7 (borrow from hundreds).",
+                  "reasonIfShown": "Tens became 3 after lending."
+                },
+                {
+                  "step": "Hundreds",
+                  "answer": "4",
+                  "hint": "12 − 8 (borrow from thousands).",
+                  "reasonIfShown": "Hundreds became 2 after lending."
+                },
+                {
+                  "step": "Thousands",
+                  "answer": "3",
+                  "hint": "5 − 2.",
+                  "reasonIfShown": "Thousands became 5 after lending."
+                }
+              ],
+              "answer": "3,467",
+              "mode": "step_by_step",
+              "topic": "multi-digit-addition-and-subtraction"
+            },
+            {
+              "format": "tap_choice",
+              "subject": "History & Geography",
+              "skill": "Sahara moisture",
+              "prompt": "Why does the Sahara get so little rain?",
+              "answer": "The Atlas Mountains block moisture from reaching the Sahara.",
+              "rubric": [
+                "answer",
+                "reason"
+              ],
+              "tapToHear": "Why does the Sahara get so little rain?",
+              "topic": "northern-hemisphere-deserts",
+              "originalFormat": "explain_why",
+              "choices": [
+                "The Sahara is next to the ocean, and ocean winds carry the rain away.",
+                "The Sahara is too hot for clouds to form anywhere near it.",
+                "The Atlas Mountains block moisture from reaching the Sahara."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "format": "tap_choice",
+              "subject": "Science",
+              "skill": "resource jobs (missed skill Dec 15)",
+              "prompt": "Which resource is the source of light for a community?",
+              "answer": "The sun is the source of light.",
+              "source": "missed skill Dec 15: Resources",
+              "tapToHear": "Which resource is the source of light for a community?",
+              "topic": "land-communities",
+              "originalFormat": "explain_why",
+              "choices": [
+                "The sun is the source of light.",
+                "The moon is the source of light.",
+                "Fire is the source of light."
+              ],
+              "correctIndex": 0
+            }
+          ],
+          "itemCount": 6
+        }
+      },
+      "catechismAndScripture": {
+        "label": "Bible & Catechism",
+        "note": "separate section"
+      },
+      "sessionRules": {
+        "timer": false,
+        "softCapMinutes": 20,
+        "overtimeMinutes": 10,
+        "hardStopMinutes": 30,
+        "unfinishedCarryOver": "unfinished items go first next day"
+      }
+    },
+    {
+      "date": "2027-01-07",
+      "weekday": "Thursday",
+      "todaysLessons": {
+        "label": "Today's Lessons",
+        "organizedBy": "today's Monarch lessons/subjects",
+        "groups": [
+          {
+            "subject": "Mathematics",
+            "course": "Mathematics 400",
+            "monarchLesson": "Fractions Equal to Whole Numbers",
+            "topicFile": "topics/madison/fractions-equal-to-whole-numbers.json",
+            "screenCount": 4,
+            "monarchCheckoff": false
+          },
+          {
+            "subject": "Language Arts",
+            "course": "Language Arts 4th Grade",
+            "monarchLesson": "More About Poetry",
+            "topicFile": "topics/madison/more-about-poetry.json",
+            "screenCount": 4,
+            "monarchCheckoff": true
+          }
+        ]
+      },
+      "dailyReview": {
+        "label": "Daily Review",
+        "mixed": true,
+        "topicsIncluded": [
+          "missed-skills-review",
+          "spelling-lesson-3-synonyms",
+          "water-communities",
+          "multi-digit-addition-and-subtraction",
+          "northern-hemisphere-deserts",
+          "land-communities",
+          "rounding-and-estimating",
+          "fractions-equal-to-whole-numbers",
+          "more-about-poetry"
+        ],
+        "facts": {
+          "label": "Facts",
+          "goal": "modest daily goal (set at launch)",
+          "items": [
+            {
+              "format": "matching",
+              "subject": "History & Geography",
+              "skill": "land vs water words (missed Dec 14)",
+              "prompt": "Match each word to its meaning.",
+              "pairs": [
+                [
+                  "continent",
+                  "one of the great seven land masses"
+                ],
+                [
+                  "isthmus",
+                  "a narrow strip of land connecting two larger pieces of land"
+                ],
+                [
+                  "peninsula",
+                  "land surrounded by water on three sides"
+                ],
+                [
+                  "harbor",
+                  "a sheltered place where ships anchor"
+                ],
+                [
+                  "mouth",
+                  "where a river flows into a larger body of water"
+                ]
+              ],
+              "source": "missed skill Dec 14: Seaport Cities",
+              "tapToHear": "Match each word to its meaning.",
+              "topic": "missed-skills-review"
+            },
+            {
+              "format": "ordering",
+              "subject": "Language Arts",
+              "skill": "alphabetical order",
+              "prompt": "Put these spelling words in alphabetical order.",
+              "items": [
+                "awkward",
+                "afraid",
+                "autumn",
+                "agreeable",
+                "angry"
+              ],
+              "answer": [
+                "afraid",
+                "agreeable",
+                "angry",
+                "autumn",
+                "awkward"
+              ],
+              "tapToHear": "Put these spelling words in alphabetical order.",
+              "topic": "spelling-lesson-3-synonyms"
+            },
+            {
+              "format": "sorting",
+              "subject": "Science",
+              "skill": "three ocean groups",
+              "prompt": "Sort each living thing into its ocean group.",
+              "groups": {
+                "Strong swimmers": [
+                  "fish",
+                  "squid",
+                  "dolphins"
+                ],
+                "Ocean floor life": [
+                  "seaweed",
+                  "crabs",
+                  "starfish"
+                ],
+                "Plankton": [
+                  "tiny algae",
+                  "tiny animals that eat algae"
+                ]
+              },
+              "tapToHear": "Sort each living thing into its ocean group.",
+              "topic": "water-communities"
+            },
+            {
+              "format": "build_it",
+              "subject": "Mathematics",
+              "skill": "addition with carrying steps",
+              "prompt": "Build the steps for adding multi-digit numbers.",
+              "stepsInOrder": [
+                "Line up place values",
+                "Add each column from right to left",
+                "When a column is 10 or more, write the ones digit and carry the tens"
+              ],
+              "tapToHear": "Build the steps for adding multi-digit numbers.",
+              "topic": "multi-digit-addition-and-subtraction"
+            },
+            {
+              "format": "matching",
+              "subject": "History & Geography",
+              "skill": "desert vocabulary",
+              "prompt": "Match each word to its meaning.",
+              "pairs": [
+                [
+                  "barren",
+                  "not able to produce much"
+                ],
+                [
+                  "gorge",
+                  "a deep, narrow valley, usually steep and rocky"
+                ],
+                [
+                  "altitude",
+                  "height above the level of the ocean"
+                ],
+                [
+                  "Sahel",
+                  "an area south of the Sahara that has periods without enough rain for crops and pastures"
+                ]
+              ],
+              "tapToHear": "Match each word to its meaning.",
+              "topic": "northern-hemisphere-deserts"
+            },
+            {
+              "format": "sorting",
+              "subject": "Science",
+              "skill": "field, desert, forest",
+              "prompt": "Sort each into Field, Desert, or Forest community.",
+              "groups": {
+                "Field": [
+                  "rabbits' fur-lined nests",
+                  "prairie dogs' underground homes"
+                ],
+                "Desert": [
+                  "mesquite with 100 ft roots",
+                  "elf owls in saguaro holes",
+                  "kangaroo rats"
+                ],
+                "Forest": [
+                  "three levels: top, middle, lower",
+                  "porcupines and raccoons"
+                ]
+              },
+              "tapToHear": "Sort each into Field, Desert, or Forest community.",
+              "topic": "land-communities"
+            },
+            {
+              "format": "build_it",
+              "subject": "Mathematics",
+              "skill": "estimating steps",
+              "prompt": "Build the steps for estimating a sum or difference.",
+              "stepsInOrder": [
+                "Round each number first",
+                "Add or subtract the rounded numbers"
+              ],
+              "tapToHear": "Build the steps for estimating a sum or difference.",
+              "topic": "rounding-and-estimating"
+            },
+            {
+              "format": "ordering",
+              "subject": "Mathematics",
+              "skill": "counting by unit fractions",
+              "prompt": "Fill in the missing fractions: 1/5, 2/5, ___, 4/5, ___, 6/5.",
+              "answer": [
+                "3/5",
+                "5/5"
+              ],
+              "tapToHear": "Fill in the missing fractions: 1/5, 2/5, ___, 4/5, ___, 6/5.",
+              "topic": "fractions-equal-to-whole-numbers"
+            },
+            {
+              "format": "matching",
+              "subject": "Language Arts",
+              "skill": "poetry words",
+              "prompt": "Match each word to its meaning.",
+              "pairs": [
+                [
+                  "stag",
+                  "a full-grown male deer"
+                ],
+                [
+                  "couplet",
+                  "a two-line poem"
+                ],
+                [
+                  "accented syllable",
+                  "a stressed syllable"
+                ]
+              ],
+              "tapToHear": "Match each word to its meaning.",
+              "topic": "more-about-poetry"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Science",
+              "skill": "food chain direction (missed Dec 15)",
+              "prompt": "True or false? A food chain starts with the animal that eats.",
+              "answer": "False",
+              "fix": "A food chain starts with the plant (or the sun); the arrow means \"gives energy to.\"",
+              "source": "missed skill Dec 15: Food Chains",
+              "tapToHear": "True or false? A food chain starts with the animal that eats.",
+              "topic": "missed-skills-review"
+            }
+          ],
+          "itemCount": 10
+        },
+        "problemSolving": {
+          "label": "Problem solving",
+          "goal": "modest daily goal (set at launch)",
+          "stepRules": {
+            "layout": "Full worked layout stays on screen and fills in as the student goes; current step highlighted.",
+            "wrongStepBlocks": true,
+            "firstMiss": "hint + retry (same step)",
+            "secondMiss": "show that step's correct value with a one-line reason; student types it in before continuing",
+            "afterHelpedStep": "fresh look-alike problem afterward; skill returns in 1-2 days",
+            "correctedValueCarriesForward": true,
+            "basicFactSlip": "a basic-fact slip inside a procedure goes to the Facts drill, not against the procedure skill",
+            "freshNumbers": "every appearance, including retries and review",
+            "ramp": "easy -> medium -> tricky (IXL-inspired), no score point drops"
+          },
+          "items": [
+            {
+              "format": "fill_in",
+              "subject": "Language Arts",
+              "skill": "spell the synonym",
+              "prompt": "Spell the synonym of \"fall\" (the season).",
+              "answer": "autumn",
+              "tapToHear": "Spell the synonym of \"fall\" (the season).",
+              "topic": "spelling-lesson-3-synonyms"
+            },
+            {
+              "format": "ordering",
+              "subject": "Science",
+              "skill": "food chain direction (missed skill Dec 15)",
+              "prompt": "Put this river food chain in order, starting with the producer. Remember: the arrow means \"gives energy to.\"",
+              "items": [
+                "small fish",
+                "algae",
+                "crayfish"
+              ],
+              "answer": [
+                "algae",
+                "small fish",
+                "crayfish"
+              ],
+              "source": "missed skill Dec 15: Food Chains",
+              "tapToHear": "Put this river food chain in order, starting with the producer. Remember: the arrow means \"gives energy to.\"",
+              "topic": "water-communities"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "subtraction with borrowing",
+              "level": "medium",
+              "prompt": "Subtract 6,342 − 2,875.",
+              "steps": [
+                {
+                  "step": "Ones",
+                  "answer": "7",
+                  "hint": "12 − 5 (borrow from tens).",
+                  "reasonIfShown": "Top 2 < 5, so borrow."
+                },
+                {
+                  "step": "Tens",
+                  "answer": "6",
+                  "hint": "13 − 7 (borrow from hundreds).",
+                  "reasonIfShown": "Tens became 3 after lending."
+                },
+                {
+                  "step": "Hundreds",
+                  "answer": "4",
+                  "hint": "12 − 8 (borrow from thousands).",
+                  "reasonIfShown": "Hundreds became 2 after lending."
+                },
+                {
+                  "step": "Thousands",
+                  "answer": "3",
+                  "hint": "5 − 2.",
+                  "reasonIfShown": "Thousands became 5 after lending."
+                }
+              ],
+              "answer": "3,467",
+              "mode": "step_by_step",
+              "topic": "multi-digit-addition-and-subtraction"
+            },
+            {
+              "format": "tap_choice",
+              "subject": "History & Geography",
+              "skill": "Sahara moisture",
+              "prompt": "Why does the Sahara get so little rain?",
+              "answer": "The Atlas Mountains block moisture from reaching the Sahara.",
+              "rubric": [
+                "answer",
+                "reason"
+              ],
+              "tapToHear": "Why does the Sahara get so little rain?",
+              "topic": "northern-hemisphere-deserts",
+              "originalFormat": "explain_why",
+              "choices": [
+                "The Sahara is next to the ocean, and ocean winds carry the rain away.",
+                "The Atlas Mountains block moisture from reaching the Sahara.",
+                "The Sahara is too hot for clouds to form anywhere near it."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "format": "tap_choice",
+              "subject": "Science",
+              "skill": "resource jobs (missed skill Dec 15)",
+              "prompt": "Which resource is the source of light for a community?",
+              "answer": "The sun is the source of light.",
+              "source": "missed skill Dec 15: Resources",
+              "tapToHear": "Which resource is the source of light for a community?",
+              "topic": "land-communities",
+              "originalFormat": "explain_why",
+              "choices": [
+                "The moon is the source of light.",
+                "Fire is the source of light.",
+                "The sun is the source of light."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "estimate a difference to the nearest ten",
+              "level": "medium",
+              "prompt": "Estimate 76 − 28 by rounding to the nearest ten.",
+              "steps": [
+                {
+                  "step": "Round 76",
+                  "answer": "80",
+                  "hint": "Ones digit 6.",
+                  "reasonIfShown": "6 ≥ 5, round up."
+                },
+                {
+                  "step": "Round 28",
+                  "answer": "30",
+                  "hint": "Ones digit 8.",
+                  "reasonIfShown": "8 ≥ 5, round up."
+                },
+                {
+                  "step": "Subtract the rounded numbers",
+                  "answer": "50",
+                  "hint": "80 − 30.",
+                  "reasonIfShown": "Estimate = difference of rounded numbers."
+                }
+              ],
+              "answer": "about 50",
+              "mode": "step_by_step",
+              "topic": "rounding-and-estimating"
+            }
+          ],
+          "itemCount": 6
+        }
+      },
+      "catechismAndScripture": {
+        "label": "Bible & Catechism",
+        "note": "separate section"
+      },
+      "sessionRules": {
+        "timer": false,
+        "softCapMinutes": 20,
+        "overtimeMinutes": 10,
+        "hardStopMinutes": 30,
+        "unfinishedCarryOver": "unfinished items go first next day"
+      }
+    },
+    {
+      "date": "2027-01-08",
+      "weekday": "Friday",
+      "todaysLessons": {
+        "label": "Today's Lessons",
+        "organizedBy": "today's Monarch lessons/subjects",
+        "groups": [
+          {
+            "subject": "History & Geography",
+            "course": "History and Geography 4th Grade",
+            "monarchLesson": "Southern Hemisphere Deserts",
+            "topicFile": "topics/madison/southern-hemisphere-deserts.json",
+            "screenCount": 4,
+            "monarchCheckoff": true
+          },
+          {
+            "subject": "Mathematics",
+            "course": "Mathematics 400",
+            "monarchLesson": "Estimate Answers to 1,000's",
+            "topicFile": "topics/madison/estimate-answers-to-1000s.json",
+            "screenCount": 3,
+            "monarchCheckoff": false
+          },
+          {
+            "subject": "Language Arts",
+            "course": "Language Arts 4th Grade",
+            "monarchLesson": "Spelling Lesson 4: Antonyms",
+            "topicFile": "topics/madison/spelling-lesson-4-antonyms.json",
+            "screenCount": 3,
+            "monarchCheckoff": false
+          }
+        ]
+      },
+      "dailyReview": {
+        "label": "Daily Review",
+        "mixed": true,
+        "topicsIncluded": [
+          "missed-skills-review",
+          "spelling-lesson-3-synonyms",
+          "water-communities",
+          "multi-digit-addition-and-subtraction",
+          "northern-hemisphere-deserts",
+          "land-communities",
+          "rounding-and-estimating",
+          "fractions-equal-to-whole-numbers",
+          "more-about-poetry",
+          "southern-hemisphere-deserts",
+          "estimate-answers-to-1000s",
+          "spelling-lesson-4-antonyms"
+        ],
+        "facts": {
+          "label": "Facts",
+          "goal": "modest daily goal (set at launch)",
+          "items": [
+            {
+              "format": "matching",
+              "subject": "History & Geography",
+              "skill": "land vs water words (missed Dec 14)",
+              "prompt": "Match each word to its meaning.",
+              "pairs": [
+                [
+                  "continent",
+                  "one of the great seven land masses"
+                ],
+                [
+                  "isthmus",
+                  "a narrow strip of land connecting two larger pieces of land"
+                ],
+                [
+                  "peninsula",
+                  "land surrounded by water on three sides"
+                ],
+                [
+                  "harbor",
+                  "a sheltered place where ships anchor"
+                ],
+                [
+                  "mouth",
+                  "where a river flows into a larger body of water"
+                ]
+              ],
+              "source": "missed skill Dec 14: Seaport Cities",
+              "tapToHear": "Match each word to its meaning.",
+              "topic": "missed-skills-review"
+            },
+            {
+              "format": "ordering",
+              "subject": "Language Arts",
+              "skill": "alphabetical order",
+              "prompt": "Put these spelling words in alphabetical order.",
+              "items": [
+                "awkward",
+                "afraid",
+                "autumn",
+                "agreeable",
+                "angry"
+              ],
+              "answer": [
+                "afraid",
+                "agreeable",
+                "angry",
+                "autumn",
+                "awkward"
+              ],
+              "tapToHear": "Put these spelling words in alphabetical order.",
+              "topic": "spelling-lesson-3-synonyms"
+            },
+            {
+              "format": "sorting",
+              "subject": "Science",
+              "skill": "three ocean groups",
+              "prompt": "Sort each living thing into its ocean group.",
+              "groups": {
+                "Strong swimmers": [
+                  "fish",
+                  "squid",
+                  "dolphins"
+                ],
+                "Ocean floor life": [
+                  "seaweed",
+                  "crabs",
+                  "starfish"
+                ],
+                "Plankton": [
+                  "tiny algae",
+                  "tiny animals that eat algae"
+                ]
+              },
+              "tapToHear": "Sort each living thing into its ocean group.",
+              "topic": "water-communities"
+            },
+            {
+              "format": "build_it",
+              "subject": "Mathematics",
+              "skill": "addition with carrying steps",
+              "prompt": "Build the steps for adding multi-digit numbers.",
+              "stepsInOrder": [
+                "Line up place values",
+                "Add each column from right to left",
+                "When a column is 10 or more, write the ones digit and carry the tens"
+              ],
+              "tapToHear": "Build the steps for adding multi-digit numbers.",
+              "topic": "multi-digit-addition-and-subtraction"
+            },
+            {
+              "format": "matching",
+              "subject": "History & Geography",
+              "skill": "desert vocabulary",
+              "prompt": "Match each word to its meaning.",
+              "pairs": [
+                [
+                  "barren",
+                  "not able to produce much"
+                ],
+                [
+                  "gorge",
+                  "a deep, narrow valley, usually steep and rocky"
+                ],
+                [
+                  "altitude",
+                  "height above the level of the ocean"
+                ],
+                [
+                  "Sahel",
+                  "an area south of the Sahara that has periods without enough rain for crops and pastures"
+                ]
+              ],
+              "tapToHear": "Match each word to its meaning.",
+              "topic": "northern-hemisphere-deserts"
+            },
+            {
+              "format": "sorting",
+              "subject": "Science",
+              "skill": "field, desert, forest",
+              "prompt": "Sort each into Field, Desert, or Forest community.",
+              "groups": {
+                "Field": [
+                  "rabbits' fur-lined nests",
+                  "prairie dogs' underground homes"
+                ],
+                "Desert": [
+                  "mesquite with 100 ft roots",
+                  "elf owls in saguaro holes",
+                  "kangaroo rats"
+                ],
+                "Forest": [
+                  "three levels: top, middle, lower",
+                  "porcupines and raccoons"
+                ]
+              },
+              "tapToHear": "Sort each into Field, Desert, or Forest community.",
+              "topic": "land-communities"
+            },
+            {
+              "format": "build_it",
+              "subject": "Mathematics",
+              "skill": "estimating steps",
+              "prompt": "Build the steps for estimating a sum or difference.",
+              "stepsInOrder": [
+                "Round each number first",
+                "Add or subtract the rounded numbers"
+              ],
+              "tapToHear": "Build the steps for estimating a sum or difference.",
+              "topic": "rounding-and-estimating"
+            },
+            {
+              "format": "ordering",
+              "subject": "Mathematics",
+              "skill": "counting by unit fractions",
+              "prompt": "Fill in the missing fractions: 1/5, 2/5, ___, 4/5, ___, 6/5.",
+              "answer": [
+                "3/5",
+                "5/5"
+              ],
+              "tapToHear": "Fill in the missing fractions: 1/5, 2/5, ___, 4/5, ___, 6/5.",
+              "topic": "fractions-equal-to-whole-numbers"
+            },
+            {
+              "format": "matching",
+              "subject": "Language Arts",
+              "skill": "poetry words",
+              "prompt": "Match each word to its meaning.",
+              "pairs": [
+                [
+                  "stag",
+                  "a full-grown male deer"
+                ],
+                [
+                  "couplet",
+                  "a two-line poem"
+                ],
+                [
+                  "accented syllable",
+                  "a stressed syllable"
+                ]
+              ],
+              "tapToHear": "Match each word to its meaning.",
+              "topic": "more-about-poetry"
+            },
+            {
+              "format": "matching",
+              "subject": "History & Geography",
+              "skill": "southern desert vocabulary",
+              "prompt": "Match each word to its meaning.",
+              "pairs": [
+                [
+                  "aquifer",
+                  "a large body of underground water"
+                ],
+                [
+                  "lava",
+                  "the hot, melted rock that flows out of a volcano"
+                ],
+                [
+                  "sparse",
+                  "thinly scattered; occurring here and there"
+                ],
+                [
+                  "mineral",
+                  "usually a valuable rock or liquid taken from the Earth"
+                ]
+              ],
+              "tapToHear": "Match each word to its meaning.",
+              "topic": "southern-hemisphere-deserts"
+            }
+          ],
+          "itemCount": 10
+        },
+        "problemSolving": {
+          "label": "Problem solving",
+          "goal": "modest daily goal (set at launch)",
+          "stepRules": {
+            "layout": "Full worked layout stays on screen and fills in as the student goes; current step highlighted.",
+            "wrongStepBlocks": true,
+            "firstMiss": "hint + retry (same step)",
+            "secondMiss": "show that step's correct value with a one-line reason; student types it in before continuing",
+            "afterHelpedStep": "fresh look-alike problem afterward; skill returns in 1-2 days",
+            "correctedValueCarriesForward": true,
+            "basicFactSlip": "a basic-fact slip inside a procedure goes to the Facts drill, not against the procedure skill",
+            "freshNumbers": "every appearance, including retries and review",
+            "ramp": "easy -> medium -> tricky (IXL-inspired), no score point drops"
+          },
+          "items": [
+            {
+              "format": "fill_in",
+              "subject": "Language Arts",
+              "skill": "spell the synonym",
+              "prompt": "Spell the synonym of \"fall\" (the season).",
+              "answer": "autumn",
+              "tapToHear": "Spell the synonym of \"fall\" (the season).",
+              "topic": "spelling-lesson-3-synonyms"
+            },
+            {
+              "format": "ordering",
+              "subject": "Science",
+              "skill": "food chain direction (missed skill Dec 15)",
+              "prompt": "Put this river food chain in order, starting with the producer. Remember: the arrow means \"gives energy to.\"",
+              "items": [
+                "small fish",
+                "algae",
+                "crayfish"
+              ],
+              "answer": [
+                "algae",
+                "small fish",
+                "crayfish"
+              ],
+              "source": "missed skill Dec 15: Food Chains",
+              "tapToHear": "Put this river food chain in order, starting with the producer. Remember: the arrow means \"gives energy to.\"",
+              "topic": "water-communities"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "subtraction with borrowing",
+              "level": "medium",
+              "prompt": "Subtract 6,342 − 2,875.",
+              "steps": [
+                {
+                  "step": "Ones",
+                  "answer": "7",
+                  "hint": "12 − 5 (borrow from tens).",
+                  "reasonIfShown": "Top 2 < 5, so borrow."
+                },
+                {
+                  "step": "Tens",
+                  "answer": "6",
+                  "hint": "13 − 7 (borrow from hundreds).",
+                  "reasonIfShown": "Tens became 3 after lending."
+                },
+                {
+                  "step": "Hundreds",
+                  "answer": "4",
+                  "hint": "12 − 8 (borrow from thousands).",
+                  "reasonIfShown": "Hundreds became 2 after lending."
+                },
+                {
+                  "step": "Thousands",
+                  "answer": "3",
+                  "hint": "5 − 2.",
+                  "reasonIfShown": "Thousands became 5 after lending."
+                }
+              ],
+              "answer": "3,467",
+              "mode": "step_by_step",
+              "topic": "multi-digit-addition-and-subtraction"
+            },
+            {
+              "format": "tap_choice",
+              "subject": "History & Geography",
+              "skill": "Sahara moisture",
+              "prompt": "Why does the Sahara get so little rain?",
+              "answer": "The Atlas Mountains block moisture from reaching the Sahara.",
+              "rubric": [
+                "answer",
+                "reason"
+              ],
+              "tapToHear": "Why does the Sahara get so little rain?",
+              "topic": "northern-hemisphere-deserts",
+              "originalFormat": "explain_why",
+              "choices": [
+                "The Atlas Mountains block moisture from reaching the Sahara.",
+                "The Sahara is next to the ocean, and ocean winds carry the rain away.",
+                "The Sahara is too hot for clouds to form anywhere near it."
+              ],
+              "correctIndex": 0
+            },
+            {
+              "format": "tap_choice",
+              "subject": "Science",
+              "skill": "resource jobs (missed skill Dec 15)",
+              "prompt": "Which resource is the source of light for a community?",
+              "answer": "The sun is the source of light.",
+              "source": "missed skill Dec 15: Resources",
+              "tapToHear": "Which resource is the source of light for a community?",
+              "topic": "land-communities",
+              "originalFormat": "explain_why",
+              "choices": [
+                "The moon is the source of light.",
+                "The sun is the source of light.",
+                "Fire is the source of light."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "estimate a difference to the nearest ten",
+              "level": "medium",
+              "prompt": "Estimate 76 − 28 by rounding to the nearest ten.",
+              "steps": [
+                {
+                  "step": "Round 76",
+                  "answer": "80",
+                  "hint": "Ones digit 6.",
+                  "reasonIfShown": "6 ≥ 5, round up."
+                },
+                {
+                  "step": "Round 28",
+                  "answer": "30",
+                  "hint": "Ones digit 8.",
+                  "reasonIfShown": "8 ≥ 5, round up."
+                },
+                {
+                  "step": "Subtract the rounded numbers",
+                  "answer": "50",
+                  "hint": "80 − 30.",
+                  "reasonIfShown": "Estimate = difference of rounded numbers."
+                }
+              ],
+              "answer": "about 50",
+              "mode": "step_by_step",
+              "topic": "rounding-and-estimating"
+            }
+          ],
+          "itemCount": 6
+        }
+      },
+      "catechismAndScripture": {
+        "label": "Bible & Catechism",
+        "note": "separate section"
+      },
+      "sessionRules": {
+        "timer": false,
+        "softCapMinutes": 20,
+        "overtimeMinutes": 10,
+        "hardStopMinutes": 30,
+        "unfinishedCarryOver": "unfinished items go first next day"
+      }
+    },
+    {
+      "date": "2027-01-11",
+      "weekday": "Monday",
+      "todaysLessons": {
+        "label": "Today's Lessons",
+        "organizedBy": "today's Monarch lessons/subjects",
+        "groups": []
+      },
+      "dailyReview": {
+        "label": "Daily Review",
+        "mixed": true,
+        "topicsIncluded": [
+          "missed-skills-review",
+          "spelling-lesson-3-synonyms",
+          "water-communities",
+          "multi-digit-addition-and-subtraction",
+          "northern-hemisphere-deserts",
+          "land-communities",
+          "rounding-and-estimating",
+          "fractions-equal-to-whole-numbers",
+          "more-about-poetry",
+          "southern-hemisphere-deserts",
+          "estimate-answers-to-1000s",
+          "spelling-lesson-4-antonyms",
+          "relation-symbols-review"
+        ],
+        "facts": {
+          "label": "Facts",
+          "goal": "modest daily goal (set at launch)",
+          "items": [
+            {
+              "format": "sorting",
+              "subject": "Science",
+              "skill": "three ocean groups",
+              "prompt": "Sort each living thing into its ocean group.",
+              "groups": {
+                "Strong swimmers": [
+                  "fish",
+                  "squid",
+                  "dolphins"
+                ],
+                "Ocean floor life": [
+                  "seaweed",
+                  "crabs",
+                  "starfish"
+                ],
+                "Plankton": [
+                  "tiny algae",
+                  "tiny animals that eat algae"
+                ]
+              },
+              "tapToHear": "Sort each living thing into its ocean group.",
+              "topic": "water-communities"
+            },
+            {
+              "format": "build_it",
+              "subject": "Mathematics",
+              "skill": "addition with carrying steps",
+              "prompt": "Build the steps for adding multi-digit numbers.",
+              "stepsInOrder": [
+                "Line up place values",
+                "Add each column from right to left",
+                "When a column is 10 or more, write the ones digit and carry the tens"
+              ],
+              "tapToHear": "Build the steps for adding multi-digit numbers.",
+              "topic": "multi-digit-addition-and-subtraction"
+            },
+            {
+              "format": "matching",
+              "subject": "History & Geography",
+              "skill": "desert vocabulary",
+              "prompt": "Match each word to its meaning.",
+              "pairs": [
+                [
+                  "barren",
+                  "not able to produce much"
+                ],
+                [
+                  "gorge",
+                  "a deep, narrow valley, usually steep and rocky"
+                ],
+                [
+                  "altitude",
+                  "height above the level of the ocean"
+                ],
+                [
+                  "Sahel",
+                  "an area south of the Sahara that has periods without enough rain for crops and pastures"
+                ]
+              ],
+              "tapToHear": "Match each word to its meaning.",
+              "topic": "northern-hemisphere-deserts"
+            },
+            {
+              "format": "sorting",
+              "subject": "Science",
+              "skill": "field, desert, forest",
+              "prompt": "Sort each into Field, Desert, or Forest community.",
+              "groups": {
+                "Field": [
+                  "rabbits' fur-lined nests",
+                  "prairie dogs' underground homes"
+                ],
+                "Desert": [
+                  "mesquite with 100 ft roots",
+                  "elf owls in saguaro holes",
+                  "kangaroo rats"
+                ],
+                "Forest": [
+                  "three levels: top, middle, lower",
+                  "porcupines and raccoons"
+                ]
+              },
+              "tapToHear": "Sort each into Field, Desert, or Forest community.",
+              "topic": "land-communities"
+            },
+            {
+              "format": "build_it",
+              "subject": "Mathematics",
+              "skill": "estimating steps",
+              "prompt": "Build the steps for estimating a sum or difference.",
+              "stepsInOrder": [
+                "Round each number first",
+                "Add or subtract the rounded numbers"
+              ],
+              "tapToHear": "Build the steps for estimating a sum or difference.",
+              "topic": "rounding-and-estimating"
+            },
+            {
+              "format": "ordering",
+              "subject": "Mathematics",
+              "skill": "counting by unit fractions",
+              "prompt": "Fill in the missing fractions: 1/5, 2/5, ___, 4/5, ___, 6/5.",
+              "answer": [
+                "3/5",
+                "5/5"
+              ],
+              "tapToHear": "Fill in the missing fractions: 1/5, 2/5, ___, 4/5, ___, 6/5.",
+              "topic": "fractions-equal-to-whole-numbers"
+            },
+            {
+              "format": "matching",
+              "subject": "Language Arts",
+              "skill": "poetry words",
+              "prompt": "Match each word to its meaning.",
+              "pairs": [
+                [
+                  "stag",
+                  "a full-grown male deer"
+                ],
+                [
+                  "couplet",
+                  "a two-line poem"
+                ],
+                [
+                  "accented syllable",
+                  "a stressed syllable"
+                ]
+              ],
+              "tapToHear": "Match each word to its meaning.",
+              "topic": "more-about-poetry"
+            },
+            {
+              "format": "matching",
+              "subject": "History & Geography",
+              "skill": "southern desert vocabulary",
+              "prompt": "Match each word to its meaning.",
+              "pairs": [
+                [
+                  "aquifer",
+                  "a large body of underground water"
+                ],
+                [
+                  "lava",
+                  "the hot, melted rock that flows out of a volcano"
+                ],
+                [
+                  "sparse",
+                  "thinly scattered; occurring here and there"
+                ],
+                [
+                  "mineral",
+                  "usually a valuable rock or liquid taken from the Earth"
+                ]
+              ],
+              "tapToHear": "Match each word to its meaning.",
+              "topic": "southern-hemisphere-deserts"
+            },
+            {
+              "format": "matching",
+              "subject": "Mathematics",
+              "skill": "subtraction words",
+              "prompt": "Match each word to its meaning.",
+              "pairs": [
+                [
+                  "minuend",
+                  "the top number in subtraction"
+                ],
+                [
+                  "difference",
+                  "the answer to a subtraction problem"
+                ]
+              ],
+              "tapToHear": "Match each word to its meaning.",
+              "topic": "estimate-answers-to-1000s"
+            },
+            {
+              "format": "ordering",
+              "subject": "Language Arts",
+              "skill": "alphabetical order with same first letters",
+              "prompt": "Put these spelling words in alphabetical order.",
+              "items": [
+                "after",
+                "accept",
+                "ahead",
+                "afraid",
+                "afloat"
+              ],
+              "answer": [
+                "accept",
+                "afloat",
+                "afraid",
+                "after",
+                "ahead"
+              ],
+              "tapToHear": "Put these spelling words in alphabetical order.",
+              "topic": "spelling-lesson-4-antonyms"
+            }
+          ],
+          "itemCount": 10
+        },
+        "problemSolving": {
+          "label": "Problem solving",
+          "goal": "modest daily goal (set at launch)",
+          "stepRules": {
+            "layout": "Full worked layout stays on screen and fills in as the student goes; current step highlighted.",
+            "wrongStepBlocks": true,
+            "firstMiss": "hint + retry (same step)",
+            "secondMiss": "show that step's correct value with a one-line reason; student types it in before continuing",
+            "afterHelpedStep": "fresh look-alike problem afterward; skill returns in 1-2 days",
+            "correctedValueCarriesForward": true,
+            "basicFactSlip": "a basic-fact slip inside a procedure goes to the Facts drill, not against the procedure skill",
+            "freshNumbers": "every appearance, including retries and review",
+            "ramp": "easy -> medium -> tricky (IXL-inspired), no score point drops"
+          },
+          "items": [
+            {
+              "subject": "Mathematics",
+              "skill": "subtraction with borrowing",
+              "level": "medium",
+              "prompt": "Subtract 6,342 − 2,875.",
+              "steps": [
+                {
+                  "step": "Ones",
+                  "answer": "7",
+                  "hint": "12 − 5 (borrow from tens).",
+                  "reasonIfShown": "Top 2 < 5, so borrow."
+                },
+                {
+                  "step": "Tens",
+                  "answer": "6",
+                  "hint": "13 − 7 (borrow from hundreds).",
+                  "reasonIfShown": "Tens became 3 after lending."
+                },
+                {
+                  "step": "Hundreds",
+                  "answer": "4",
+                  "hint": "12 − 8 (borrow from thousands).",
+                  "reasonIfShown": "Hundreds became 2 after lending."
+                },
+                {
+                  "step": "Thousands",
+                  "answer": "3",
+                  "hint": "5 − 2.",
+                  "reasonIfShown": "Thousands became 5 after lending."
+                }
+              ],
+              "answer": "3,467",
+              "mode": "step_by_step",
+              "topic": "multi-digit-addition-and-subtraction"
+            },
+            {
+              "format": "tap_choice",
+              "subject": "History & Geography",
+              "skill": "Sahara moisture",
+              "prompt": "Why does the Sahara get so little rain?",
+              "answer": "The Atlas Mountains block moisture from reaching the Sahara.",
+              "rubric": [
+                "answer",
+                "reason"
+              ],
+              "tapToHear": "Why does the Sahara get so little rain?",
+              "topic": "northern-hemisphere-deserts",
+              "originalFormat": "explain_why",
+              "choices": [
+                "The Sahara is next to the ocean, and ocean winds carry the rain away.",
+                "The Sahara is too hot for clouds to form anywhere near it.",
+                "The Atlas Mountains block moisture from reaching the Sahara."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "format": "tap_choice",
+              "subject": "Science",
+              "skill": "resource jobs (missed skill Dec 15)",
+              "prompt": "Which resource is the source of light for a community?",
+              "answer": "The sun is the source of light.",
+              "source": "missed skill Dec 15: Resources",
+              "tapToHear": "Which resource is the source of light for a community?",
+              "topic": "land-communities",
+              "originalFormat": "explain_why",
+              "choices": [
+                "The sun is the source of light.",
+                "The moon is the source of light.",
+                "Fire is the source of light."
+              ],
+              "correctIndex": 0
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "estimate a difference to the nearest ten",
+              "level": "medium",
+              "prompt": "Estimate 76 − 28 by rounding to the nearest ten.",
+              "steps": [
+                {
+                  "step": "Round 76",
+                  "answer": "80",
+                  "hint": "Ones digit 6.",
+                  "reasonIfShown": "6 ≥ 5, round up."
+                },
+                {
+                  "step": "Round 28",
+                  "answer": "30",
+                  "hint": "Ones digit 8.",
+                  "reasonIfShown": "8 ≥ 5, round up."
+                },
+                {
+                  "step": "Subtract the rounded numbers",
+                  "answer": "50",
+                  "hint": "80 − 30.",
+                  "reasonIfShown": "Estimate = difference of rounded numbers."
+                }
+              ],
+              "answer": "about 50",
+              "mode": "step_by_step",
+              "topic": "rounding-and-estimating"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "fractions equal to one whole",
+              "level": "medium",
+              "prompt": "What fraction with denominator 9 equals 1 whole? Then add 4/9 + 5/9.",
+              "steps": [
+                {
+                  "step": "Numerator = denominator",
+                  "answer": "9/9",
+                  "hint": "9 parts out of 9.",
+                  "reasonIfShown": "Equal numerator and denominator = 1."
+                },
+                {
+                  "step": "Add",
+                  "answer": "9/9 = 1",
+                  "hint": "4 + 5 = 9.",
+                  "reasonIfShown": "The sum is 1 whole."
+                }
+              ],
+              "answer": "9/9 = 1",
+              "mode": "step_by_step",
+              "topic": "fractions-equal-to-whole-numbers"
+            },
+            {
+              "format": "labeling",
+              "subject": "Language Arts",
+              "skill": "count accented syllables",
+              "prompt": "Mark and count the accented syllables: \"cre-A-tion\".",
+              "answer": "1 accented syllable (A)",
+              "tapToHear": "Mark and count the accented syllables: \"cre-A-tion\".",
+              "topic": "more-about-poetry"
+            }
+          ],
+          "itemCount": 6
+        }
+      },
+      "catechismAndScripture": {
+        "label": "Bible & Catechism",
+        "note": "separate section"
+      },
+      "sessionRules": {
+        "timer": false,
+        "softCapMinutes": 20,
+        "overtimeMinutes": 10,
+        "hardStopMinutes": 30,
+        "unfinishedCarryOver": "unfinished items go first next day"
+      },
+      "note": "Jan 11–15 Learn overlay not built in this pass (full Learn overlay scope is Jan 4–8); Daily Review continues spaced review."
+    },
+    {
+      "date": "2027-01-12",
+      "weekday": "Tuesday",
+      "todaysLessons": {
+        "label": "Today's Lessons",
+        "organizedBy": "today's Monarch lessons/subjects",
+        "groups": []
+      },
+      "dailyReview": {
+        "label": "Daily Review",
+        "mixed": true,
+        "topicsIncluded": [
+          "missed-skills-review",
+          "spelling-lesson-3-synonyms",
+          "water-communities",
+          "multi-digit-addition-and-subtraction",
+          "northern-hemisphere-deserts",
+          "land-communities",
+          "rounding-and-estimating",
+          "fractions-equal-to-whole-numbers",
+          "more-about-poetry",
+          "southern-hemisphere-deserts",
+          "estimate-answers-to-1000s",
+          "spelling-lesson-4-antonyms",
+          "relation-symbols-review"
+        ],
+        "facts": {
+          "label": "Facts",
+          "goal": "modest daily goal (set at launch)",
+          "items": [
+            {
+              "format": "sorting",
+              "subject": "Science",
+              "skill": "field, desert, forest",
+              "prompt": "Sort each into Field, Desert, or Forest community.",
+              "groups": {
+                "Field": [
+                  "rabbits' fur-lined nests",
+                  "prairie dogs' underground homes"
+                ],
+                "Desert": [
+                  "mesquite with 100 ft roots",
+                  "elf owls in saguaro holes",
+                  "kangaroo rats"
+                ],
+                "Forest": [
+                  "three levels: top, middle, lower",
+                  "porcupines and raccoons"
+                ]
+              },
+              "tapToHear": "Sort each into Field, Desert, or Forest community.",
+              "topic": "land-communities"
+            },
+            {
+              "format": "build_it",
+              "subject": "Mathematics",
+              "skill": "estimating steps",
+              "prompt": "Build the steps for estimating a sum or difference.",
+              "stepsInOrder": [
+                "Round each number first",
+                "Add or subtract the rounded numbers"
+              ],
+              "tapToHear": "Build the steps for estimating a sum or difference.",
+              "topic": "rounding-and-estimating"
+            },
+            {
+              "format": "ordering",
+              "subject": "Mathematics",
+              "skill": "counting by unit fractions",
+              "prompt": "Fill in the missing fractions: 1/5, 2/5, ___, 4/5, ___, 6/5.",
+              "answer": [
+                "3/5",
+                "5/5"
+              ],
+              "tapToHear": "Fill in the missing fractions: 1/5, 2/5, ___, 4/5, ___, 6/5.",
+              "topic": "fractions-equal-to-whole-numbers"
+            },
+            {
+              "format": "matching",
+              "subject": "Language Arts",
+              "skill": "poetry words",
+              "prompt": "Match each word to its meaning.",
+              "pairs": [
+                [
+                  "stag",
+                  "a full-grown male deer"
+                ],
+                [
+                  "couplet",
+                  "a two-line poem"
+                ],
+                [
+                  "accented syllable",
+                  "a stressed syllable"
+                ]
+              ],
+              "tapToHear": "Match each word to its meaning.",
+              "topic": "more-about-poetry"
+            },
+            {
+              "format": "matching",
+              "subject": "History & Geography",
+              "skill": "southern desert vocabulary",
+              "prompt": "Match each word to its meaning.",
+              "pairs": [
+                [
+                  "aquifer",
+                  "a large body of underground water"
+                ],
+                [
+                  "lava",
+                  "the hot, melted rock that flows out of a volcano"
+                ],
+                [
+                  "sparse",
+                  "thinly scattered; occurring here and there"
+                ],
+                [
+                  "mineral",
+                  "usually a valuable rock or liquid taken from the Earth"
+                ]
+              ],
+              "tapToHear": "Match each word to its meaning.",
+              "topic": "southern-hemisphere-deserts"
+            },
+            {
+              "format": "matching",
+              "subject": "Mathematics",
+              "skill": "subtraction words",
+              "prompt": "Match each word to its meaning.",
+              "pairs": [
+                [
+                  "minuend",
+                  "the top number in subtraction"
+                ],
+                [
+                  "difference",
+                  "the answer to a subtraction problem"
+                ]
+              ],
+              "tapToHear": "Match each word to its meaning.",
+              "topic": "estimate-answers-to-1000s"
+            },
+            {
+              "format": "ordering",
+              "subject": "Language Arts",
+              "skill": "alphabetical order with same first letters",
+              "prompt": "Put these spelling words in alphabetical order.",
+              "items": [
+                "after",
+                "accept",
+                "ahead",
+                "afraid",
+                "afloat"
+              ],
+              "answer": [
+                "accept",
+                "afloat",
+                "afraid",
+                "after",
+                "ahead"
+              ],
+              "tapToHear": "Put these spelling words in alphabetical order.",
+              "topic": "spelling-lesson-4-antonyms"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Mathematics",
+              "skill": "four relation signs",
+              "prompt": "Name the four relation signs.",
+              "answer": "<, >, =, ≠",
+              "tapToHear": "Name the four relation signs.",
+              "topic": "relation-symbols-review"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Science",
+              "skill": "food chain direction (missed Dec 15)",
+              "prompt": "True or false? A food chain starts with the animal that eats.",
+              "answer": "False",
+              "fix": "A food chain starts with the plant (or the sun); the arrow means \"gives energy to.\"",
+              "source": "missed skill Dec 15: Food Chains",
+              "tapToHear": "True or false? A food chain starts with the animal that eats.",
+              "topic": "missed-skills-review"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Language Arts",
+              "skill": "spelling meanings",
+              "prompt": "Before looking at choices, say what \"cautious\" means.",
+              "answer": "full of caution; careful to avoid danger",
+              "choices": [
+                "full of caution; careful to avoid danger",
+                "clumsy",
+                "expensive",
+                "complete, entire"
+              ],
+              "tapToHear": "Before looking at choices, say what \"cautious\" means.",
+              "topic": "spelling-lesson-3-synonyms"
+            }
+          ],
+          "itemCount": 10
+        },
+        "problemSolving": {
+          "label": "Problem solving",
+          "goal": "modest daily goal (set at launch)",
+          "stepRules": {
+            "layout": "Full worked layout stays on screen and fills in as the student goes; current step highlighted.",
+            "wrongStepBlocks": true,
+            "firstMiss": "hint + retry (same step)",
+            "secondMiss": "show that step's correct value with a one-line reason; student types it in before continuing",
+            "afterHelpedStep": "fresh look-alike problem afterward; skill returns in 1-2 days",
+            "correctedValueCarriesForward": true,
+            "basicFactSlip": "a basic-fact slip inside a procedure goes to the Facts drill, not against the procedure skill",
+            "freshNumbers": "every appearance, including retries and review",
+            "ramp": "easy -> medium -> tricky (IXL-inspired), no score point drops"
+          },
+          "items": [
+            {
+              "subject": "Mathematics",
+              "skill": "estimate a difference to the nearest ten",
+              "level": "medium",
+              "prompt": "Estimate 76 − 28 by rounding to the nearest ten.",
+              "steps": [
+                {
+                  "step": "Round 76",
+                  "answer": "80",
+                  "hint": "Ones digit 6.",
+                  "reasonIfShown": "6 ≥ 5, round up."
+                },
+                {
+                  "step": "Round 28",
+                  "answer": "30",
+                  "hint": "Ones digit 8.",
+                  "reasonIfShown": "8 ≥ 5, round up."
+                },
+                {
+                  "step": "Subtract the rounded numbers",
+                  "answer": "50",
+                  "hint": "80 − 30.",
+                  "reasonIfShown": "Estimate = difference of rounded numbers."
+                }
+              ],
+              "answer": "about 50",
+              "mode": "step_by_step",
+              "topic": "rounding-and-estimating"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "fractions equal to one whole",
+              "level": "medium",
+              "prompt": "What fraction with denominator 9 equals 1 whole? Then add 4/9 + 5/9.",
+              "steps": [
+                {
+                  "step": "Numerator = denominator",
+                  "answer": "9/9",
+                  "hint": "9 parts out of 9.",
+                  "reasonIfShown": "Equal numerator and denominator = 1."
+                },
+                {
+                  "step": "Add",
+                  "answer": "9/9 = 1",
+                  "hint": "4 + 5 = 9.",
+                  "reasonIfShown": "The sum is 1 whole."
+                }
+              ],
+              "answer": "9/9 = 1",
+              "mode": "step_by_step",
+              "topic": "fractions-equal-to-whole-numbers"
+            },
+            {
+              "format": "labeling",
+              "subject": "Language Arts",
+              "skill": "count accented syllables",
+              "prompt": "Mark and count the accented syllables: \"cre-A-tion\".",
+              "answer": "1 accented syllable (A)",
+              "tapToHear": "Mark and count the accented syllables: \"cre-A-tion\".",
+              "topic": "more-about-poetry"
+            },
+            {
+              "format": "tap_choice",
+              "subject": "History & Geography",
+              "skill": "Kalahari water",
+              "prompt": "Where does water collect in the Kalahari?",
+              "answer": "There is very little surface water, so water collects in pans.",
+              "rubric": [
+                "answer",
+                "unit detail"
+              ],
+              "tapToHear": "Where does water collect in the Kalahari?",
+              "topic": "southern-hemisphere-deserts",
+              "originalFormat": "explain_why",
+              "choices": [
+                "There are many rivers, so water collects in wide river valleys.",
+                "There is very little surface water, so water collects in pans.",
+                "Water collects in deep lakes formed by melting glaciers."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "estimate a difference to thousands",
+              "level": "medium",
+              "prompt": "Estimate 4,812 − 2,193 by rounding to the nearest thousand.",
+              "steps": [
+                {
+                  "step": "Round 4,812",
+                  "answer": "5,000",
+                  "hint": "Hundreds digit 8.",
+                  "reasonIfShown": "8 ≥ 5, round up."
+                },
+                {
+                  "step": "Round 2,193",
+                  "answer": "2,000",
+                  "hint": "Hundreds digit 1.",
+                  "reasonIfShown": "1 < 5, keep."
+                },
+                {
+                  "step": "Subtract",
+                  "answer": "3,000",
+                  "hint": "5,000 − 2,000.",
+                  "reasonIfShown": "Estimate = difference of rounded numbers."
+                }
+              ],
+              "answer": "about 3,000",
+              "mode": "step_by_step",
+              "topic": "estimate-answers-to-1000s"
+            },
+            {
+              "format": "fill_in",
+              "subject": "Language Arts",
+              "skill": "sentence completion with antonyms",
+              "prompt": "Fill in the antonym: \"The library is ___, but the playground is noisy.\"",
+              "answer": "quiet",
+              "tapToHear": "Fill in the antonym: \"The library is ___, but the playground is noisy.\"",
+              "topic": "spelling-lesson-4-antonyms"
+            }
+          ],
+          "itemCount": 6
+        }
+      },
+      "catechismAndScripture": {
+        "label": "Bible & Catechism",
+        "note": "separate section"
+      },
+      "sessionRules": {
+        "timer": false,
+        "softCapMinutes": 20,
+        "overtimeMinutes": 10,
+        "hardStopMinutes": 30,
+        "unfinishedCarryOver": "unfinished items go first next day"
+      },
+      "note": "Jan 11–15 Learn overlay not built in this pass (full Learn overlay scope is Jan 4–8); Daily Review continues spaced review."
+    },
+    {
+      "date": "2027-01-13",
+      "weekday": "Wednesday",
+      "todaysLessons": {
+        "label": "Today's Lessons",
+        "organizedBy": "today's Monarch lessons/subjects",
+        "groups": []
+      },
+      "dailyReview": {
+        "label": "Daily Review",
+        "mixed": true,
+        "topicsIncluded": [
+          "missed-skills-review",
+          "spelling-lesson-3-synonyms",
+          "water-communities",
+          "multi-digit-addition-and-subtraction",
+          "northern-hemisphere-deserts",
+          "land-communities",
+          "rounding-and-estimating",
+          "fractions-equal-to-whole-numbers",
+          "more-about-poetry",
+          "southern-hemisphere-deserts",
+          "estimate-answers-to-1000s",
+          "spelling-lesson-4-antonyms",
+          "relation-symbols-review"
+        ],
+        "facts": {
+          "label": "Facts",
+          "goal": "modest daily goal (set at launch)",
+          "items": [
+            {
+              "format": "matching",
+              "subject": "Language Arts",
+              "skill": "poetry words",
+              "prompt": "Match each word to its meaning.",
+              "pairs": [
+                [
+                  "stag",
+                  "a full-grown male deer"
+                ],
+                [
+                  "couplet",
+                  "a two-line poem"
+                ],
+                [
+                  "accented syllable",
+                  "a stressed syllable"
+                ]
+              ],
+              "tapToHear": "Match each word to its meaning.",
+              "topic": "more-about-poetry"
+            },
+            {
+              "format": "matching",
+              "subject": "History & Geography",
+              "skill": "southern desert vocabulary",
+              "prompt": "Match each word to its meaning.",
+              "pairs": [
+                [
+                  "aquifer",
+                  "a large body of underground water"
+                ],
+                [
+                  "lava",
+                  "the hot, melted rock that flows out of a volcano"
+                ],
+                [
+                  "sparse",
+                  "thinly scattered; occurring here and there"
+                ],
+                [
+                  "mineral",
+                  "usually a valuable rock or liquid taken from the Earth"
+                ]
+              ],
+              "tapToHear": "Match each word to its meaning.",
+              "topic": "southern-hemisphere-deserts"
+            },
+            {
+              "format": "matching",
+              "subject": "Mathematics",
+              "skill": "subtraction words",
+              "prompt": "Match each word to its meaning.",
+              "pairs": [
+                [
+                  "minuend",
+                  "the top number in subtraction"
+                ],
+                [
+                  "difference",
+                  "the answer to a subtraction problem"
+                ]
+              ],
+              "tapToHear": "Match each word to its meaning.",
+              "topic": "estimate-answers-to-1000s"
+            },
+            {
+              "format": "ordering",
+              "subject": "Language Arts",
+              "skill": "alphabetical order with same first letters",
+              "prompt": "Put these spelling words in alphabetical order.",
+              "items": [
+                "after",
+                "accept",
+                "ahead",
+                "afraid",
+                "afloat"
+              ],
+              "answer": [
+                "accept",
+                "afloat",
+                "afraid",
+                "after",
+                "ahead"
+              ],
+              "tapToHear": "Put these spelling words in alphabetical order.",
+              "topic": "spelling-lesson-4-antonyms"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Mathematics",
+              "skill": "four relation signs",
+              "prompt": "Name the four relation signs.",
+              "answer": "<, >, =, ≠",
+              "tapToHear": "Name the four relation signs.",
+              "topic": "relation-symbols-review"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Science",
+              "skill": "food chain direction (missed Dec 15)",
+              "prompt": "True or false? A food chain starts with the animal that eats.",
+              "answer": "False",
+              "fix": "A food chain starts with the plant (or the sun); the arrow means \"gives energy to.\"",
+              "source": "missed skill Dec 15: Food Chains",
+              "tapToHear": "True or false? A food chain starts with the animal that eats.",
+              "topic": "missed-skills-review"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Language Arts",
+              "skill": "spelling meanings",
+              "prompt": "Before looking at choices, say what \"cautious\" means.",
+              "answer": "full of caution; careful to avoid danger",
+              "choices": [
+                "full of caution; careful to avoid danger",
+                "clumsy",
+                "expensive",
+                "complete, entire"
+              ],
+              "tapToHear": "Before looking at choices, say what \"cautious\" means.",
+              "topic": "spelling-lesson-3-synonyms"
+            },
+            {
+              "format": "ordering",
+              "subject": "Science",
+              "skill": "ocean layers",
+              "prompt": "Put the ocean layers in order from top to bottom.",
+              "items": [
+                "bottom: completely dark",
+                "top: lots of sunlight",
+                "middle: twilight layer"
+              ],
+              "answer": [
+                "top: lots of sunlight",
+                "middle: twilight layer",
+                "bottom: completely dark"
+              ],
+              "tapToHear": "Put the ocean layers in order from top to bottom.",
+              "topic": "water-communities"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Mathematics",
+              "skill": "when to borrow",
+              "prompt": "True or false? You borrow when the top digit is bigger than the bottom digit.",
+              "answer": "False",
+              "fix": "You borrow when the top digit is smaller than the bottom digit.",
+              "tapToHear": "True or false? You borrow when the top digit is bigger than the bottom digit.",
+              "topic": "multi-digit-addition-and-subtraction"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "History & Geography",
+              "skill": "Gobi climate",
+              "prompt": "True or false? The Gobi is the hottest desert in the world.",
+              "answer": "False",
+              "fix": "The Gobi is the coldest and furthest north desert; winters can reach −40°F.",
+              "tapToHear": "True or false? The Gobi is the hottest desert in the world.",
+              "topic": "northern-hemisphere-deserts"
+            }
+          ],
+          "itemCount": 10
+        },
+        "problemSolving": {
+          "label": "Problem solving",
+          "goal": "modest daily goal (set at launch)",
+          "stepRules": {
+            "layout": "Full worked layout stays on screen and fills in as the student goes; current step highlighted.",
+            "wrongStepBlocks": true,
+            "firstMiss": "hint + retry (same step)",
+            "secondMiss": "show that step's correct value with a one-line reason; student types it in before continuing",
+            "afterHelpedStep": "fresh look-alike problem afterward; skill returns in 1-2 days",
+            "correctedValueCarriesForward": true,
+            "basicFactSlip": "a basic-fact slip inside a procedure goes to the Facts drill, not against the procedure skill",
+            "freshNumbers": "every appearance, including retries and review",
+            "ramp": "easy -> medium -> tricky (IXL-inspired), no score point drops"
+          },
+          "items": [
+            {
+              "format": "tap_choice",
+              "subject": "History & Geography",
+              "skill": "Kalahari water",
+              "prompt": "Where does water collect in the Kalahari?",
+              "answer": "There is very little surface water, so water collects in pans.",
+              "rubric": [
+                "answer",
+                "unit detail"
+              ],
+              "tapToHear": "Where does water collect in the Kalahari?",
+              "topic": "southern-hemisphere-deserts",
+              "originalFormat": "explain_why",
+              "choices": [
+                "There are many rivers, so water collects in wide river valleys.",
+                "Water collects in deep lakes formed by melting glaciers.",
+                "There is very little surface water, so water collects in pans."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "estimate a difference to thousands",
+              "level": "medium",
+              "prompt": "Estimate 4,812 − 2,193 by rounding to the nearest thousand.",
+              "steps": [
+                {
+                  "step": "Round 4,812",
+                  "answer": "5,000",
+                  "hint": "Hundreds digit 8.",
+                  "reasonIfShown": "8 ≥ 5, round up."
+                },
+                {
+                  "step": "Round 2,193",
+                  "answer": "2,000",
+                  "hint": "Hundreds digit 1.",
+                  "reasonIfShown": "1 < 5, keep."
+                },
+                {
+                  "step": "Subtract",
+                  "answer": "3,000",
+                  "hint": "5,000 − 2,000.",
+                  "reasonIfShown": "Estimate = difference of rounded numbers."
+                }
+              ],
+              "answer": "about 3,000",
+              "mode": "step_by_step",
+              "topic": "estimate-answers-to-1000s"
+            },
+            {
+              "format": "fill_in",
+              "subject": "Language Arts",
+              "skill": "sentence completion with antonyms",
+              "prompt": "Fill in the antonym: \"The library is ___, but the playground is noisy.\"",
+              "answer": "quiet",
+              "tapToHear": "Fill in the antonym: \"The library is ___, but the playground is noisy.\"",
+              "topic": "spelling-lesson-4-antonyms"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "choose = or ≠",
+              "level": "medium",
+              "prompt": "Write = or ≠ : 45,010 ___ 45,100.",
+              "steps": [
+                {
+                  "step": "Compare place by place",
+                  "answer": "hundreds: 0 vs 1",
+                  "hint": "Look from the left.",
+                  "reasonIfShown": "Hundreds differ."
+                },
+                {
+                  "step": "Choose the sign",
+                  "answer": "≠",
+                  "hint": "The numbers are not equal.",
+                  "reasonIfShown": "≠ means not equal."
+                }
+              ],
+              "answer": "≠",
+              "mode": "step_by_step",
+              "topic": "relation-symbols-review"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "subtraction across zeros",
+              "level": "tricky",
+              "prompt": "Subtract 810 − 349.",
+              "steps": [
+                {
+                  "step": "Borrow across the zero",
+                  "answer": "ones 10, tens 0 (then 10), hundreds 7",
+                  "hint": "The tens digit is 0, so borrow from the hundreds.",
+                  "reasonIfShown": "Regroup across zeros."
+                },
+                {
+                  "step": "Ones",
+                  "answer": "1",
+                  "hint": "10 − 9.",
+                  "reasonIfShown": "Ones were regrouped to 10."
+                },
+                {
+                  "step": "Tens",
+                  "answer": "6",
+                  "hint": "10 − 4.",
+                  "reasonIfShown": "Tens were regrouped to 10."
+                },
+                {
+                  "step": "Hundreds",
+                  "answer": "4",
+                  "hint": "7 − 3.",
+                  "reasonIfShown": "Hundreds became 7."
+                }
+              ],
+              "answer": "461",
+              "mode": "step_by_step",
+              "answerEntry": "digit entry",
+              "topic": "multi-digit-addition-and-subtraction"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "actual and estimated answers",
+              "level": "tricky",
+              "prompt": "For 2,463 + 1,728: find the actual sum, then estimate by rounding to the nearest thousand.",
+              "steps": [
+                {
+                  "step": "Actual sum",
+                  "answer": "4,191",
+                  "hint": "Add with carrying.",
+                  "reasonIfShown": "Exact answer."
+                },
+                {
+                  "step": "Round 2,463",
+                  "answer": "2,000",
+                  "hint": "Hundreds digit 4.",
+                  "reasonIfShown": "4 < 5, keep."
+                },
+                {
+                  "step": "Round 1,728",
+                  "answer": "2,000",
+                  "hint": "Hundreds digit 7.",
+                  "reasonIfShown": "7 ≥ 5, round up."
+                },
+                {
+                  "step": "Estimated sum",
+                  "answer": "4,000",
+                  "hint": "2,000 + 2,000.",
+                  "reasonIfShown": "Close to the actual 4,191."
+                }
+              ],
+              "answer": "actual 4,191; estimate about 4,000",
+              "mode": "step_by_step",
+              "topic": "rounding-and-estimating"
+            }
+          ],
+          "itemCount": 6
+        }
+      },
+      "catechismAndScripture": {
+        "label": "Bible & Catechism",
+        "note": "separate section"
+      },
+      "sessionRules": {
+        "timer": false,
+        "softCapMinutes": 20,
+        "overtimeMinutes": 10,
+        "hardStopMinutes": 30,
+        "unfinishedCarryOver": "unfinished items go first next day"
+      },
+      "note": "Jan 11–15 Learn overlay not built in this pass (full Learn overlay scope is Jan 4–8); Daily Review continues spaced review."
+    },
+    {
+      "date": "2027-01-14",
+      "weekday": "Thursday",
+      "todaysLessons": {
+        "label": "Today's Lessons",
+        "organizedBy": "today's Monarch lessons/subjects",
+        "groups": []
+      },
+      "dailyReview": {
+        "label": "Daily Review",
+        "mixed": true,
+        "topicsIncluded": [
+          "missed-skills-review",
+          "spelling-lesson-3-synonyms",
+          "water-communities",
+          "multi-digit-addition-and-subtraction",
+          "northern-hemisphere-deserts",
+          "land-communities",
+          "rounding-and-estimating",
+          "fractions-equal-to-whole-numbers",
+          "more-about-poetry",
+          "southern-hemisphere-deserts",
+          "estimate-answers-to-1000s",
+          "spelling-lesson-4-antonyms",
+          "relation-symbols-review"
+        ],
+        "facts": {
+          "label": "Facts",
+          "goal": "modest daily goal (set at launch)",
+          "items": [
+            {
+              "format": "ordering",
+              "subject": "Language Arts",
+              "skill": "alphabetical order with same first letters",
+              "prompt": "Put these spelling words in alphabetical order.",
+              "items": [
+                "after",
+                "accept",
+                "ahead",
+                "afraid",
+                "afloat"
+              ],
+              "answer": [
+                "accept",
+                "afloat",
+                "afraid",
+                "after",
+                "ahead"
+              ],
+              "tapToHear": "Put these spelling words in alphabetical order.",
+              "topic": "spelling-lesson-4-antonyms"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Mathematics",
+              "skill": "four relation signs",
+              "prompt": "Name the four relation signs.",
+              "answer": "<, >, =, ≠",
+              "tapToHear": "Name the four relation signs.",
+              "topic": "relation-symbols-review"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Science",
+              "skill": "food chain direction (missed Dec 15)",
+              "prompt": "True or false? A food chain starts with the animal that eats.",
+              "answer": "False",
+              "fix": "A food chain starts with the plant (or the sun); the arrow means \"gives energy to.\"",
+              "source": "missed skill Dec 15: Food Chains",
+              "tapToHear": "True or false? A food chain starts with the animal that eats.",
+              "topic": "missed-skills-review"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "Language Arts",
+              "skill": "spelling meanings",
+              "prompt": "Before looking at choices, say what \"cautious\" means.",
+              "answer": "full of caution; careful to avoid danger",
+              "choices": [
+                "full of caution; careful to avoid danger",
+                "clumsy",
+                "expensive",
+                "complete, entire"
+              ],
+              "tapToHear": "Before looking at choices, say what \"cautious\" means.",
+              "topic": "spelling-lesson-3-synonyms"
+            },
+            {
+              "format": "ordering",
+              "subject": "Science",
+              "skill": "ocean layers",
+              "prompt": "Put the ocean layers in order from top to bottom.",
+              "items": [
+                "bottom: completely dark",
+                "top: lots of sunlight",
+                "middle: twilight layer"
+              ],
+              "answer": [
+                "top: lots of sunlight",
+                "middle: twilight layer",
+                "bottom: completely dark"
+              ],
+              "tapToHear": "Put the ocean layers in order from top to bottom.",
+              "topic": "water-communities"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Mathematics",
+              "skill": "when to borrow",
+              "prompt": "True or false? You borrow when the top digit is bigger than the bottom digit.",
+              "answer": "False",
+              "fix": "You borrow when the top digit is smaller than the bottom digit.",
+              "tapToHear": "True or false? You borrow when the top digit is bigger than the bottom digit.",
+              "topic": "multi-digit-addition-and-subtraction"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "History & Geography",
+              "skill": "Gobi climate",
+              "prompt": "True or false? The Gobi is the hottest desert in the world.",
+              "answer": "False",
+              "fix": "The Gobi is the coldest and furthest north desert; winters can reach −40°F.",
+              "tapToHear": "True or false? The Gobi is the hottest desert in the world.",
+              "topic": "northern-hemisphere-deserts"
+            },
+            {
+              "format": "ordering",
+              "subject": "Science",
+              "skill": "forest levels",
+              "prompt": "Put the forest levels in order from top to bottom.",
+              "items": [
+                "lower: ferns and berries",
+                "top: upper branches",
+                "middle: young trees and bushes"
+              ],
+              "answer": [
+                "top: upper branches",
+                "middle: young trees and bushes",
+                "lower: ferns and berries"
+              ],
+              "tapToHear": "Put the forest levels in order from top to bottom.",
+              "topic": "land-communities"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Mathematics",
+              "skill": "estimated vs rounded actual",
+              "prompt": "True or false? The estimated sum is found by adding first and then rounding the answer.",
+              "answer": "False",
+              "fix": "Round each number first, then add the rounded numbers.",
+              "tapToHear": "True or false? The estimated sum is found by adding first and then rounding the answer.",
+              "topic": "rounding-and-estimating"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Mathematics",
+              "skill": "adding same denominators",
+              "prompt": "True or false? 1/4 + 2/4 = 3/8.",
+              "answer": "False",
+              "fix": "Add the numerators and keep the denominator: 1/4 + 2/4 = 3/4.",
+              "tapToHear": "True or false? 1/4 + 2/4 = 3/8.",
+              "topic": "fractions-equal-to-whole-numbers"
+            }
+          ],
+          "itemCount": 10
+        },
+        "problemSolving": {
+          "label": "Problem solving",
+          "goal": "modest daily goal (set at launch)",
+          "stepRules": {
+            "layout": "Full worked layout stays on screen and fills in as the student goes; current step highlighted.",
+            "wrongStepBlocks": true,
+            "firstMiss": "hint + retry (same step)",
+            "secondMiss": "show that step's correct value with a one-line reason; student types it in before continuing",
+            "afterHelpedStep": "fresh look-alike problem afterward; skill returns in 1-2 days",
+            "correctedValueCarriesForward": true,
+            "basicFactSlip": "a basic-fact slip inside a procedure goes to the Facts drill, not against the procedure skill",
+            "freshNumbers": "every appearance, including retries and review",
+            "ramp": "easy -> medium -> tricky (IXL-inspired), no score point drops"
+          },
+          "items": [
+            {
+              "subject": "Mathematics",
+              "skill": "choose = or ≠",
+              "level": "medium",
+              "prompt": "Write = or ≠ : 45,010 ___ 45,100.",
+              "steps": [
+                {
+                  "step": "Compare place by place",
+                  "answer": "hundreds: 0 vs 1",
+                  "hint": "Look from the left.",
+                  "reasonIfShown": "Hundreds differ."
+                },
+                {
+                  "step": "Choose the sign",
+                  "answer": "≠",
+                  "hint": "The numbers are not equal.",
+                  "reasonIfShown": "≠ means not equal."
+                }
+              ],
+              "answer": "≠",
+              "mode": "step_by_step",
+              "topic": "relation-symbols-review"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "subtraction across zeros",
+              "level": "tricky",
+              "prompt": "Subtract 810 − 349.",
+              "steps": [
+                {
+                  "step": "Borrow across the zero",
+                  "answer": "ones 10, tens 0 (then 10), hundreds 7",
+                  "hint": "The tens digit is 0, so borrow from the hundreds.",
+                  "reasonIfShown": "Regroup across zeros."
+                },
+                {
+                  "step": "Ones",
+                  "answer": "1",
+                  "hint": "10 − 9.",
+                  "reasonIfShown": "Ones were regrouped to 10."
+                },
+                {
+                  "step": "Tens",
+                  "answer": "6",
+                  "hint": "10 − 4.",
+                  "reasonIfShown": "Tens were regrouped to 10."
+                },
+                {
+                  "step": "Hundreds",
+                  "answer": "4",
+                  "hint": "7 − 3.",
+                  "reasonIfShown": "Hundreds became 7."
+                }
+              ],
+              "answer": "461",
+              "mode": "step_by_step",
+              "answerEntry": "digit entry",
+              "topic": "multi-digit-addition-and-subtraction"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "actual and estimated answers",
+              "level": "tricky",
+              "prompt": "For 2,463 + 1,728: find the actual sum, then estimate by rounding to the nearest thousand.",
+              "steps": [
+                {
+                  "step": "Actual sum",
+                  "answer": "4,191",
+                  "hint": "Add with carrying.",
+                  "reasonIfShown": "Exact answer."
+                },
+                {
+                  "step": "Round 2,463",
+                  "answer": "2,000",
+                  "hint": "Hundreds digit 4.",
+                  "reasonIfShown": "4 < 5, keep."
+                },
+                {
+                  "step": "Round 1,728",
+                  "answer": "2,000",
+                  "hint": "Hundreds digit 7.",
+                  "reasonIfShown": "7 ≥ 5, round up."
+                },
+                {
+                  "step": "Estimated sum",
+                  "answer": "4,000",
+                  "hint": "2,000 + 2,000.",
+                  "reasonIfShown": "Close to the actual 4,191."
+                }
+              ],
+              "answer": "actual 4,191; estimate about 4,000",
+              "mode": "step_by_step",
+              "topic": "rounding-and-estimating"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "improper fractions on a number line",
+              "level": "tricky",
+              "prompt": "Count by eighths from 5/8 three more eighths. Where do you land, and is it more than 1 whole?",
+              "steps": [
+                {
+                  "step": "Count three eighths",
+                  "answer": "6/8, 7/8, 8/8",
+                  "hint": "Start at 5/8.",
+                  "reasonIfShown": "Add one eighth each count."
+                },
+                {
+                  "step": "Three counts later",
+                  "answer": "8/8 = 1",
+                  "hint": "5/8 → 6/8 → 7/8 → 8/8.",
+                  "reasonIfShown": "8/8 equals 1 whole."
+                }
+              ],
+              "answer": "8/8 = 1",
+              "mode": "step_by_step",
+              "topic": "fractions-equal-to-whole-numbers"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "estimate a sum to thousands",
+              "level": "tricky",
+              "prompt": "Estimate 3,560 + 2,480 by rounding to the nearest thousand, then find the actual sum.",
+              "steps": [
+                {
+                  "step": "Round 3,560",
+                  "answer": "4,000",
+                  "hint": "Hundreds digit 5.",
+                  "reasonIfShown": "5 ≥ 5, round up."
+                },
+                {
+                  "step": "Round 2,480",
+                  "answer": "2,000",
+                  "hint": "Hundreds digit 4.",
+                  "reasonIfShown": "4 < 5, keep."
+                },
+                {
+                  "step": "Estimated sum",
+                  "answer": "6,000",
+                  "hint": "4,000 + 2,000.",
+                  "reasonIfShown": "Sum of rounded numbers."
+                },
+                {
+                  "step": "Actual sum",
+                  "answer": "6,040",
+                  "hint": "3,560 + 2,480.",
+                  "reasonIfShown": "Compare with the estimate."
+                }
+              ],
+              "answer": "estimate about 6,000; actual 6,040",
+              "mode": "step_by_step",
+              "topic": "estimate-answers-to-1000s"
+            },
+            {
+              "format": "ordering",
+              "subject": "Science",
+              "skill": "food chain order",
+              "prompt": "Put in food-chain order, starting with the producer: hawk, grass, grasshopper.",
+              "items": [
+                "hawk",
+                "grass",
+                "grasshopper"
+              ],
+              "answer": [
+                "grass",
+                "grasshopper",
+                "hawk"
+              ],
+              "source": "missed skill Dec 15: Food Chains",
+              "tapToHear": "Put in food-chain order, starting with the producer: hawk, grass, grasshopper.",
+              "topic": "missed-skills-review"
+            }
+          ],
+          "itemCount": 6
+        }
+      },
+      "catechismAndScripture": {
+        "label": "Bible & Catechism",
+        "note": "separate section"
+      },
+      "sessionRules": {
+        "timer": false,
+        "softCapMinutes": 20,
+        "overtimeMinutes": 10,
+        "hardStopMinutes": 30,
+        "unfinishedCarryOver": "unfinished items go first next day"
+      },
+      "note": "Jan 11–15 Learn overlay not built in this pass (full Learn overlay scope is Jan 4–8); Daily Review continues spaced review."
+    },
+    {
+      "date": "2027-01-15",
+      "weekday": "Friday",
+      "todaysLessons": {
+        "label": "Today's Lessons",
+        "organizedBy": "today's Monarch lessons/subjects",
+        "groups": []
+      },
+      "dailyReview": {
+        "label": "Daily Review",
+        "mixed": true,
+        "topicsIncluded": [
+          "missed-skills-review",
+          "spelling-lesson-3-synonyms",
+          "water-communities",
+          "multi-digit-addition-and-subtraction",
+          "northern-hemisphere-deserts",
+          "land-communities",
+          "rounding-and-estimating",
+          "fractions-equal-to-whole-numbers",
+          "more-about-poetry",
+          "southern-hemisphere-deserts",
+          "estimate-answers-to-1000s",
+          "spelling-lesson-4-antonyms",
+          "relation-symbols-review"
+        ],
+        "facts": {
+          "label": "Facts",
+          "goal": "modest daily goal (set at launch)",
+          "items": [
+            {
+              "format": "recall_before_choices",
+              "subject": "Language Arts",
+              "skill": "spelling meanings",
+              "prompt": "Before looking at choices, say what \"cautious\" means.",
+              "answer": "full of caution; careful to avoid danger",
+              "choices": [
+                "full of caution; careful to avoid danger",
+                "clumsy",
+                "expensive",
+                "complete, entire"
+              ],
+              "tapToHear": "Before looking at choices, say what \"cautious\" means.",
+              "topic": "spelling-lesson-3-synonyms"
+            },
+            {
+              "format": "ordering",
+              "subject": "Science",
+              "skill": "ocean layers",
+              "prompt": "Put the ocean layers in order from top to bottom.",
+              "items": [
+                "bottom: completely dark",
+                "top: lots of sunlight",
+                "middle: twilight layer"
+              ],
+              "answer": [
+                "top: lots of sunlight",
+                "middle: twilight layer",
+                "bottom: completely dark"
+              ],
+              "tapToHear": "Put the ocean layers in order from top to bottom.",
+              "topic": "water-communities"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Mathematics",
+              "skill": "when to borrow",
+              "prompt": "True or false? You borrow when the top digit is bigger than the bottom digit.",
+              "answer": "False",
+              "fix": "You borrow when the top digit is smaller than the bottom digit.",
+              "tapToHear": "True or false? You borrow when the top digit is bigger than the bottom digit.",
+              "topic": "multi-digit-addition-and-subtraction"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "History & Geography",
+              "skill": "Gobi climate",
+              "prompt": "True or false? The Gobi is the hottest desert in the world.",
+              "answer": "False",
+              "fix": "The Gobi is the coldest and furthest north desert; winters can reach −40°F.",
+              "tapToHear": "True or false? The Gobi is the hottest desert in the world.",
+              "topic": "northern-hemisphere-deserts"
+            },
+            {
+              "format": "ordering",
+              "subject": "Science",
+              "skill": "forest levels",
+              "prompt": "Put the forest levels in order from top to bottom.",
+              "items": [
+                "lower: ferns and berries",
+                "top: upper branches",
+                "middle: young trees and bushes"
+              ],
+              "answer": [
+                "top: upper branches",
+                "middle: young trees and bushes",
+                "lower: ferns and berries"
+              ],
+              "tapToHear": "Put the forest levels in order from top to bottom.",
+              "topic": "land-communities"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Mathematics",
+              "skill": "estimated vs rounded actual",
+              "prompt": "True or false? The estimated sum is found by adding first and then rounding the answer.",
+              "answer": "False",
+              "fix": "Round each number first, then add the rounded numbers.",
+              "tapToHear": "True or false? The estimated sum is found by adding first and then rounding the answer.",
+              "topic": "rounding-and-estimating"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Mathematics",
+              "skill": "adding same denominators",
+              "prompt": "True or false? 1/4 + 2/4 = 3/8.",
+              "answer": "False",
+              "fix": "Add the numerators and keep the denominator: 1/4 + 2/4 = 3/4.",
+              "tapToHear": "True or false? 1/4 + 2/4 = 3/8.",
+              "topic": "fractions-equal-to-whole-numbers"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Language Arts",
+              "skill": "poem writing rules",
+              "prompt": "True or false? The title of a poem goes under the last line.",
+              "answer": "False",
+              "fix": "The title is centered above the first line, and the first word of each line is capitalized.",
+              "tapToHear": "True or false? The title of a poem goes under the last line.",
+              "topic": "more-about-poetry"
+            },
+            {
+              "format": "recall_before_choices",
+              "subject": "History & Geography",
+              "skill": "largest desert in the Americas",
+              "prompt": "What is the largest desert in the Americas?",
+              "answer": "the Patagonian Desert",
+              "tapToHear": "What is the largest desert in the Americas?",
+              "topic": "southern-hemisphere-deserts"
+            },
+            {
+              "format": "true_false_fix_it",
+              "subject": "Mathematics",
+              "skill": "rounding digit",
+              "prompt": "True or false? To round to the nearest thousand, look at the tens digit.",
+              "answer": "False",
+              "fix": "Look at the hundreds digit, the place just to the right of thousands.",
+              "tapToHear": "True or false? To round to the nearest thousand, look at the tens digit.",
+              "topic": "estimate-answers-to-1000s"
+            }
+          ],
+          "itemCount": 10
+        },
+        "problemSolving": {
+          "label": "Problem solving",
+          "goal": "modest daily goal (set at launch)",
+          "stepRules": {
+            "layout": "Full worked layout stays on screen and fills in as the student goes; current step highlighted.",
+            "wrongStepBlocks": true,
+            "firstMiss": "hint + retry (same step)",
+            "secondMiss": "show that step's correct value with a one-line reason; student types it in before continuing",
+            "afterHelpedStep": "fresh look-alike problem afterward; skill returns in 1-2 days",
+            "correctedValueCarriesForward": true,
+            "basicFactSlip": "a basic-fact slip inside a procedure goes to the Facts drill, not against the procedure skill",
+            "freshNumbers": "every appearance, including retries and review",
+            "ramp": "easy -> medium -> tricky (IXL-inspired), no score point drops"
+          },
+          "items": [
+            {
+              "subject": "Mathematics",
+              "skill": "improper fractions on a number line",
+              "level": "tricky",
+              "prompt": "Count by eighths from 5/8 three more eighths. Where do you land, and is it more than 1 whole?",
+              "steps": [
+                {
+                  "step": "Count three eighths",
+                  "answer": "6/8, 7/8, 8/8",
+                  "hint": "Start at 5/8.",
+                  "reasonIfShown": "Add one eighth each count."
+                },
+                {
+                  "step": "Three counts later",
+                  "answer": "8/8 = 1",
+                  "hint": "5/8 → 6/8 → 7/8 → 8/8.",
+                  "reasonIfShown": "8/8 equals 1 whole."
+                }
+              ],
+              "answer": "8/8 = 1",
+              "mode": "step_by_step",
+              "topic": "fractions-equal-to-whole-numbers"
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "estimate a sum to thousands",
+              "level": "tricky",
+              "prompt": "Estimate 3,560 + 2,480 by rounding to the nearest thousand, then find the actual sum.",
+              "steps": [
+                {
+                  "step": "Round 3,560",
+                  "answer": "4,000",
+                  "hint": "Hundreds digit 5.",
+                  "reasonIfShown": "5 ≥ 5, round up."
+                },
+                {
+                  "step": "Round 2,480",
+                  "answer": "2,000",
+                  "hint": "Hundreds digit 4.",
+                  "reasonIfShown": "4 < 5, keep."
+                },
+                {
+                  "step": "Estimated sum",
+                  "answer": "6,000",
+                  "hint": "4,000 + 2,000.",
+                  "reasonIfShown": "Sum of rounded numbers."
+                },
+                {
+                  "step": "Actual sum",
+                  "answer": "6,040",
+                  "hint": "3,560 + 2,480.",
+                  "reasonIfShown": "Compare with the estimate."
+                }
+              ],
+              "answer": "estimate about 6,000; actual 6,040",
+              "mode": "step_by_step",
+              "topic": "estimate-answers-to-1000s"
+            },
+            {
+              "format": "ordering",
+              "subject": "Science",
+              "skill": "food chain order",
+              "prompt": "Put in food-chain order, starting with the producer: hawk, grass, grasshopper.",
+              "items": [
+                "hawk",
+                "grass",
+                "grasshopper"
+              ],
+              "answer": [
+                "grass",
+                "grasshopper",
+                "hawk"
+              ],
+              "source": "missed skill Dec 15: Food Chains",
+              "tapToHear": "Put in food-chain order, starting with the producer: hawk, grass, grasshopper.",
+              "topic": "missed-skills-review"
+            },
+            {
+              "format": "fill_in",
+              "subject": "Language Arts",
+              "skill": "spell the synonym",
+              "prompt": "Spell the synonym of \"expensive\".",
+              "answer": "costly",
+              "tapToHear": "Spell the synonym of \"expensive\".",
+              "topic": "spelling-lesson-3-synonyms"
+            },
+            {
+              "format": "tap_choice",
+              "subject": "Science",
+              "skill": "plankton food chain",
+              "prompt": "How does plankton feed the ocean community?",
+              "answer": "Algae in the plankton use sunlight to make food, plankton animals eat the algae, and other animals eat the plankton.",
+              "rubric": [
+                "answer",
+                "reason"
+              ],
+              "tapToHear": "How does plankton feed the ocean community?",
+              "topic": "water-communities",
+              "originalFormat": "explain_why",
+              "choices": [
+                "Algae in the plankton use sunlight to make food, plankton animals eat the algae, and other animals eat the plankton.",
+                "Plankton animals make their own food from sunlight, and the algae eat the plankton animals.",
+                "Plankton get their food from the ocean floor, and sunlight is not needed."
+              ],
+              "correctIndex": 0
+            },
+            {
+              "subject": "Mathematics",
+              "skill": "addition with carrying",
+              "level": "easy",
+              "prompt": "Add 2,468 + 1,357.",
+              "steps": [
+                {
+                  "step": "Ones column",
+                  "answer": "5, carry 1",
+                  "hint": "8 + 7 = 15.",
+                  "reasonIfShown": "Write 5, carry 1 ten."
+                },
+                {
+                  "step": "Tens column",
+                  "answer": "2, carry 1",
+                  "hint": "6 + 5 + 1 = 12.",
+                  "reasonIfShown": "Write 2, carry 1 hundred."
+                },
+                {
+                  "step": "Hundreds column",
+                  "answer": "8",
+                  "hint": "4 + 3 + 1 = 8.",
+                  "reasonIfShown": "No carry."
+                },
+                {
+                  "step": "Thousands column",
+                  "answer": "3",
+                  "hint": "2 + 1 = 3.",
+                  "reasonIfShown": "Write 3."
+                }
+              ],
+              "answer": "3,825",
+              "mode": "step_by_step",
+              "topic": "multi-digit-addition-and-subtraction"
+            }
+          ],
+          "itemCount": 6
+        }
+      },
+      "catechismAndScripture": {
+        "label": "Bible & Catechism",
+        "note": "separate section"
+      },
+      "sessionRules": {
+        "timer": false,
+        "softCapMinutes": 20,
+        "overtimeMinutes": 10,
+        "hardStopMinutes": 30,
+        "unfinishedCarryOver": "unfinished items go first next day"
+      },
+      "note": "Jan 11–15 Learn overlay not built in this pass (full Learn overlay scope is Jan 4–8); Daily Review continues spaced review."
+    }
+  ],
+  "parentOnly": {
+    "assessmentsByDay": {
+      "2027-01-04": [
+        "Science 400 — Quiz 1: Man and His Environment (already completed 64%)",
+        "Mathematics 400 — Quiz 1: Place Value and Multiplication",
+        "History and Geography 4th Grade — Project: Desert Animals (due)"
+      ],
+      "2027-01-05": [
+        "History and Geography 4th Grade — Quiz 1: Desert Landscape, Plants, and Animals",
+        "Language Arts 4th Grade — Quiz 3: \"Come, Little Leaves\"; Synonyms and Antonyms"
+      ],
+      "2027-01-06": [
+        "Language Arts 4th Grade — Spelling Quiz Three"
+      ],
+      "2027-01-07": [
+        "Mathematics 400 — Quiz 2: Addition and Subtraction, Rounding, and Fractions",
+        "Science 400 — Project: Human Communities (due)"
+      ],
+      "2027-01-08": [
+        "Language Arts 4th Grade — Quiz 4: Poetry"
+      ],
+      "2027-01-11": [
+        "History and Geography 4th Grade — Quiz 2: Deserts of the World",
+        "Science 400 — Quiz 2: Man and His Environment",
+        "Language Arts 4th Grade — Spelling Quiz Four"
+      ],
+      "2027-01-13": [
+        "Language Arts 4th Grade — Test: Word Play"
+      ],
+      "2027-01-14": [
+        "History and Geography 4th Grade — Project: Desert Inventions (due)"
+      ],
+      "2027-01-15": [
+        "History and Geography 4th Grade — Quiz 3: Desert Living",
+        "Science 400 — Quiz 3: Man and His Environment",
+        "Mathematics 400 — Quiz 3: Estimation, Relations, and Fractions"
+      ]
+    },
+    "note": "Quiz/test names are parent-only; kid-facing content never names a quiz or test."
+  }
+}

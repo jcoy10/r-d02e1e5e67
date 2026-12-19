@@ -1,0 +1,96 @@
+{
+  "student": "Silas",
+  "parentOnly": true,
+  "builtOn": "2026-12-18",
+  "topics": [
+    {
+      "topic": "animal-classification",
+      "feeds": [
+        "Quiz 1: Animals: Life Cycles (Jan 14)"
+      ],
+      "note": "completed early 75% (Dec 17), untouched"
+    },
+    {
+      "topic": "vertebrates",
+      "feeds": [
+        "Quiz 1: Animals: Life Cycles (Jan 14)"
+      ],
+      "note": "completed early 75% (Dec 18), untouched"
+    },
+    {
+      "topic": "mammals",
+      "feeds": [
+        "Quiz 1: Animals: Life Cycles (Jan 14)"
+      ]
+    },
+    {
+      "topic": "reptiles-and-birds",
+      "feeds": [
+        "Quiz 1: Animals: Life Cycles (Jan 14)"
+      ]
+    },
+    {
+      "topic": "dividing-by-powers-of-ten",
+      "feeds": [
+        "Quiz : Decimal Division (Jan 8)",
+        "Test: Dividing Whole Numbers and Decimals (Jan 12)"
+      ]
+    },
+    {
+      "topic": "dividing-decimals-by-whole-numbers",
+      "feeds": [
+        "Quiz : Decimal Division (Jan 8)",
+        "Test: Dividing Whole Numbers and Decimals (Jan 12)"
+      ]
+    },
+    {
+      "topic": "dividing-with-money",
+      "feeds": [
+        "Quiz : Decimal Division (Jan 8)",
+        "Test: Dividing Whole Numbers and Decimals (Jan 12)"
+      ]
+    },
+    {
+      "topic": "dividing-review-and-missed",
+      "feeds": [
+        "Test: Dividing Whole Numbers and Decimals (Jan 12)",
+        "post-test review of Plants: Life Cycles misses (Dec 16)"
+      ]
+    },
+    {
+      "topic": "victory-declared",
+      "feeds": [
+        "Quiz 3: The Birth of a Nation (Jan 13)",
+        "Test: Thirteen Colonies Become a New Nation (Jan 15)"
+      ]
+    },
+    {
+      "topic": "a-new-nation",
+      "feeds": [
+        "Quiz 3: The Birth of a Nation (Jan 13)",
+        "Test: Thirteen Colonies Become a New Nation (Jan 15)"
+      ]
+    },
+    {
+      "topic": "democracy",
+      "feeds": [
+        "Quiz 3: The Birth of a Nation (Jan 13)",
+        "Test: Thirteen Colonies Become a New Nation (Jan 15)",
+        "Project: Pledge of Allegiance (due Jan 11)"
+      ]
+    },
+    {
+      "topic": "main-idea-and-supporting-details",
+      "feeds": [
+        "Quiz 1: Main Ideas and Appropriate Words (Jan 13)",
+        "Essay: Pollution (due Jan 15)"
+      ]
+    }
+  ],
+  "gaps": [
+    "Jan 4–5 quizzes (Two-Digit Divisors, Language Confusion-Homonyms, Reaching Independence, Spelling Quiz 3: Antonyms) and Test: The Story of Our Language (Jan 7) draw on earlier units; no method notes for those lessons.",
+    "Jan 11–15 lessons (Amphibians, Sentence Patterns and Speaking Courteously, Fish, Spelling Lesson 1: Difficult Silent Letters, Addition and Subtraction Expressions, Invertebrates, Multiplication and Division Expressions, Sensible Sentences): no method notes yet.",
+    "Review games (Jan 6, Jan 14) question banks are inside the games and not readable.",
+    "Learn overlay for Jan 11–15 not in scope of this pass."
+  ]
+}

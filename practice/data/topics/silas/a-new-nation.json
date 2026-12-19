@@ -1,0 +1,192 @@
+{
+  "student": "Silas",
+  "slug": "a-new-nation",
+  "subject": "History & Geography",
+  "course": "History and Geography 5th Grade",
+  "unit": "Thirteen Colonies Become a New Nation",
+  "monarchLesson": "A New Nation",
+  "scheduledDate": "2027-01-07",
+  "kidFacingSection": "Today's Lessons",
+  "learn": {
+    "curiosityHook": "Why did the first plan for governing the new United States fail — and what replaced it?",
+    "screens": [
+      {
+        "kind": "vocab",
+        "title": "Government words",
+        "body": [
+          "Tap each word to hear its meaning."
+        ],
+        "tapToHear": "Tap each word to hear its meaning.",
+        "vocab": [
+          {
+            "term": "confederation",
+            "definition": "the joining together of a group"
+          },
+          {
+            "term": "document",
+            "definition": "a written paper furnishing information"
+          },
+          {
+            "term": "executive",
+            "definition": "a person who manages affairs (the country)"
+          },
+          {
+            "term": "historian",
+            "definition": "a person who knows and writes about history"
+          }
+        ]
+      },
+      {
+        "kind": "teach",
+        "title": "Weaknesses of the Articles of Confederation",
+        "body": [
+          "The Articles of Confederation were the written \"law of the land\" to unite the states.",
+          "Weaknesses: no executive; Congress couldn't tax; couldn't pass or enforce laws; the army had no commander-in-chief.",
+          "Federalists (including Washington) wanted a stronger central \"federal\" government, so a convention was called.",
+          "In week 5 Benjamin Franklin urged prayer; progress began after they prayed."
+        ],
+        "tapToHear": "The Articles of Confederation were the written \"law of the land\" to unite the states. Weaknesses: no executive; Congress couldn't tax; couldn't pass or enforce laws; the army had no commander-in-chief. Federalists (including Washington) wanted a stronger central \"federal\" government, so a convention was called. In week 5 Benjamin Franklin urged prayer; progress began after they prayed.",
+        "diagram": {
+          "type": "articles_vs_constitution",
+          "spec": "Two columns: Articles of Confederation (no executive, Congress can't tax, can't enforce laws, no commander-in-chief) vs U.S. Constitution (federal system, president as chief executive, citizens of state and U.S., democratic republic)."
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "The United States Constitution",
+        "body": [
+          "The U.S. Constitution set up a federal system; people are citizens of their state and of the United States; a president (chief executive) is elected; a democratic republic.",
+          "James Madison (Virginia) is called the \"Father of the Constitution.\"",
+          "It has lasted more than 200 years; it has been amended but never replaced."
+        ],
+        "tapToHear": "The U.S. Constitution set up a federal system; people are citizens of their state and of the United States; a president (chief executive) is elected; a democratic republic. James Madison (Virginia) is called the \"Father of the Constitution.\" It has lasted more than 200 years; it has been amended but never replaced."
+      },
+      {
+        "kind": "solo_flight",
+        "title": "Solo flight",
+        "prompt": "Who is called the \"Father of the Constitution\"?",
+        "answer": "James Madison",
+        "hintsAllowed": false,
+        "note": "One no-hint check before Monarch.",
+        "tapToHear": "Who is called the \"Father of the Constitution\"?"
+      }
+    ],
+    "screenCount": 4,
+    "endOfLessonCheckoff": {
+      "kind": "monarch_checkoff",
+      "label": "I watched/completed this in Monarch",
+      "monarchMedia": [
+        "Video 0:50 with transcript"
+      ],
+      "loggedTo": "Parent Page",
+      "proofQuestion": false
+    }
+  },
+  "dailyReviewBank": {
+    "facts": [
+      {
+        "format": "matching",
+        "subject": "History & Geography",
+        "skill": "government vocabulary",
+        "prompt": "Match each word to its meaning.",
+        "pairs": [
+          [
+            "confederation",
+            "the joining together of a group"
+          ],
+          [
+            "document",
+            "a written paper furnishing information"
+          ],
+          [
+            "executive",
+            "a person who manages affairs (the country)"
+          ],
+          [
+            "historian",
+            "a person who knows and writes about history"
+          ]
+        ],
+        "tapToHear": "Match each word to its meaning."
+      },
+      {
+        "format": "sorting",
+        "subject": "History & Geography",
+        "skill": "Articles weaknesses",
+        "prompt": "Which of these were weaknesses of the Articles of Confederation?",
+        "items": [
+          "no executive",
+          "Congress couldn't tax",
+          "a strong president",
+          "army had no commander-in-chief",
+          "couldn't enforce laws"
+        ],
+        "answer": [
+          "no executive",
+          "Congress couldn't tax",
+          "army had no commander-in-chief",
+          "couldn't enforce laws"
+        ],
+        "tapToHear": "Which of these were weaknesses of the Articles of Confederation?"
+      },
+      {
+        "format": "recall_before_choices",
+        "subject": "History & Geography",
+        "skill": "Federalists",
+        "prompt": "What did the Federalists want?",
+        "answer": "a stronger central (federal) government",
+        "tapToHear": "What did the Federalists want?"
+      },
+      {
+        "format": "true_false_fix_it",
+        "subject": "History & Geography",
+        "skill": "Constitution replaced?",
+        "prompt": "True or false? The U.S. Constitution has been replaced several times.",
+        "answer": "False",
+        "fix": "It has been amended, but never replaced, in more than 200 years.",
+        "tapToHear": "True or false? The U.S. Constitution has been replaced several times."
+      }
+    ],
+    "problemSolving": [
+      {
+        "format": "tap_choice",
+        "subject": "History & Geography",
+        "skill": "why convention",
+        "prompt": "Why did the Federalists call a convention?",
+        "answer": "The Articles of Confederation were too weak, so they wanted a stronger central government.",
+        "rubric": [
+          "answer",
+          "reason"
+        ],
+        "tapToHear": "Why did the Federalists call a convention?",
+        "originalFormat": "explain_why",
+        "choices": [
+          "The Articles of Confederation were too strong, so they wanted weaker states.",
+          "The Articles of Confederation were too weak, so they wanted a stronger central government.",
+          "They wanted to write the Declaration of Independence."
+        ],
+        "correctIndex": 1
+      },
+      {
+        "format": "tap_choice",
+        "subject": "History & Geography",
+        "skill": "Franklin and prayer",
+        "prompt": "What did Benjamin Franklin urge at the convention?",
+        "answer": "He urged the delegates to pray, and progress began after they prayed.",
+        "rubric": [
+          "answer",
+          "unit detail"
+        ],
+        "tapToHear": "What did Benjamin Franklin urge at the convention?",
+        "originalFormat": "explain_why",
+        "choices": [
+          "He urged the delegates to vote right away without any debate.",
+          "He urged the delegates to go home until tempers cooled.",
+          "He urged the delegates to pray, and progress began after they prayed."
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "sourceNotes": "method-notes/silas/a-new-nation.md"
+}

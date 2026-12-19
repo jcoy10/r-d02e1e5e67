@@ -1,0 +1,133 @@
+{
+  "student": "Jordyn",
+  "parentOnly": true,
+  "builtOn": "2026-12-18",
+  "topics": [
+    {
+      "topic": "radioactivity",
+      "feeds": [
+        "Quiz 3: Nuclear Changes (Jan 8)",
+        "Review: Matter and Change (Jan 11)",
+        "Test: Matter and Change (Jan 12)"
+      ],
+      "skills": [
+        "alpha/beta/gamma",
+        "isotopes and neutrons",
+        "detection and measurement"
+      ]
+    },
+    {
+      "topic": "nuclear-reactions",
+      "feeds": [
+        "Experiment: Half-Life (due Jan 6)",
+        "Quiz 3: Nuclear Changes (Jan 8)",
+        "Test: Matter and Change (Jan 12)"
+      ],
+      "skills": [
+        "balancing decay equations",
+        "daughter elements",
+        "half-life calculations"
+      ]
+    },
+    {
+      "topic": "nuclear-energy",
+      "feeds": [
+        "Quiz 3: Nuclear Changes (Jan 8)",
+        "Test: Matter and Change (Jan 12)"
+      ],
+      "skills": [
+        "fusion vs fission",
+        "reactor components",
+        "uses and drawbacks"
+      ]
+    },
+    {
+      "topic": "slope",
+      "feeds": [
+        "Quiz 3: Graphing Linear Functions (Jan 11)"
+      ],
+      "skills": [
+        "slope types",
+        "slope from graph",
+        "slope from two points",
+        "grade/pitch"
+      ]
+    },
+    {
+      "topic": "linear-equations",
+      "feeds": [
+        "Quiz 3: Graphing Linear Functions (Jan 11)",
+        "Quiz 4: Writing Linear Equations (Jan 15)"
+      ],
+      "skills": [
+        "general form",
+        "solutions",
+        "intercepts"
+      ]
+    },
+    {
+      "topic": "slope-intercept-form",
+      "feeds": [
+        "Quiz 3: Graphing Linear Functions (Jan 11)",
+        "Quiz 4: Writing Linear Equations (Jan 15)"
+      ],
+      "skills": [
+        "m and b",
+        "convert to y = mx + b",
+        "graphing"
+      ]
+    },
+    {
+      "topic": "absolute-value-functions",
+      "feeds": [
+        "Quiz 3: Graphing Linear Functions (Jan 11)"
+      ],
+      "skills": [
+        "translations of |x|"
+      ]
+    },
+    {
+      "topic": "environment-and-society",
+      "feeds": [
+        "Quiz 3: Uses of Geography (Jan 11)",
+        "World Geography Review (Jan 12)",
+        "World Geography Test (Jan 13)",
+        "Project: Analyze It! (due Jan 8)"
+      ],
+      "skills": [
+        "conservation",
+        "programs and agencies",
+        "personal actions"
+      ]
+    },
+    {
+      "topic": "historical-perspectives",
+      "feeds": [
+        "Quiz 3: Uses of Geography (Jan 11)",
+        "World Geography Review (Jan 12)",
+        "World Geography Test (Jan 13)"
+      ],
+      "skills": [
+        "history of Greenland, Canada, US, Mexico"
+      ]
+    },
+    {
+      "topic": "effective-transitions",
+      "feeds": [
+        "Quiz 3: Paragraph Structure and Transitions (Jan 6)",
+        "Test: Words and Writing Paragraphs (Jan 7)",
+        "Essay: Short Essay (due Jan 5)"
+      ],
+      "skills": [
+        "transition categories",
+        "transitions between paragraphs"
+      ]
+    }
+  ],
+  "gaps": [
+    "World Geography Quiz 2: Human Geography (Jan 4) and Algebra I Quiz 2: Patterns (Jan 5): no method notes for their feeding lessons; no content built.",
+    "Jan 12–15 lessons (The Five-Paragraph Structure, Writing Linear Equations (1)-(3), Types of Essays, Properties of Solids, Writing: Preparation, Central America, Researching and the Library): no method notes yet.",
+    "Jordyn's Dec 18 Arithmetic Sequences misses are not yet in missed-skills.md.",
+    "Learn overlay for Jan 11–15 not in scope of this pass."
+  ]
+}

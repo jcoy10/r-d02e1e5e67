@@ -1,0 +1,229 @@
+{
+  "student": "Isaiah",
+  "slug": "patterns-s-v-s-v-do-s-v-do-io",
+  "subject": "Language Arts",
+  "course": "Language Arts 7th Grade",
+  "unit": "Sentence Structure",
+  "monarchLesson": "Patterns: S/V, S/V/DO, S/V/DO/IO",
+  "scheduledDate": "2027-01-06",
+  "kidFacingSection": "Today's Lessons",
+  "learn": {
+    "curiosityHook": "When someone says \"Give me the ball,\" which word is receiving the ball, and which one is receiving the giving?",
+    "screens": [
+      {
+        "kind": "vocab",
+        "title": "Pattern words",
+        "body": [
+          "Tap each word to hear its meaning."
+        ],
+        "tapToHear": "Pattern words.",
+        "vocab": [
+          {
+            "term": "direct object",
+            "definition": "the noun or pronoun that follows an action verb and tells who or what received the action"
+          },
+          {
+            "term": "indirect object",
+            "definition": "the noun or pronoun that indicates to or for whom or what the subject performs the verb action"
+          },
+          {
+            "term": "transitive",
+            "definition": "an action verb that is followed by a direct object; has a receiver of the subject's action"
+          },
+          {
+            "term": "intransitive",
+            "definition": "an action verb that is not followed by a direct object; has no receiver of the subject's action"
+          },
+          {
+            "term": "compound subject",
+            "definition": "two or more subjects in a sentence"
+          },
+          {
+            "term": "compound verb",
+            "definition": "two or more verbs joined by a conjunction"
+          },
+          {
+            "term": "inverted",
+            "definition": "changed order"
+          }
+        ]
+      },
+      {
+        "kind": "teach",
+        "title": "S-V and S-V-DO",
+        "body": [
+          "S-V: the verb is intransitive (no receiver). Inverted order often begins with a prepositional phrase: \"Under the tree sat my yellow cat.\"",
+          "Compound subjects and compound verbs are joined by conjunctions (and, or).",
+          "Direct object: after subject + verb, ask \"whom or what?\" The verb is transitive. For questions, restate in normal order."
+        ],
+        "tapToHear": "S-V: the verb is intransitive (no receiver). Inverted order often begins with a prepositional phrase: \"Under the tree sat my yellow cat.\" Compound subjects and compound verbs are joined by conjunctions (and, or). Direct object: after subject + verb, ask \"whom or what?\" The verb is transitive. For questions, restate in normal order.",
+        "workedExample": {
+          "problem": "The coach threw the ball.",
+          "steps": [
+            "Subject: coach; verb: threw",
+            "threw whom or what? → ball",
+            "Pattern: S-V-DO"
+          ]
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "S-V-IO-DO",
+        "body": [
+          "The indirect object comes between the verb and the direct object.",
+          "An indirect object only exists with a direct object.",
+          "Test it by placing \"to\" or \"for\" in front. Common with give, show, offer, make. It can be compound."
+        ],
+        "tapToHear": "The indirect object comes between the verb and the direct object. An indirect object only exists with a direct object. Test it by placing \"to\" or \"for\" in front. Common with give, show, offer, make. It can be compound.",
+        "diagram": {
+          "type": "pattern_strip",
+          "spec": "Sentence 'Mom read us a story.' with tags under each word: Mom = S, read = V, us = IO, story = DO; small note 'to us' test."
+        },
+        "workedExample": {
+          "problem": "Mom read us a story.",
+          "steps": [
+            "read what? → story (DO)",
+            "read to whom? → us (IO)",
+            "Pattern: S-V-IO-DO"
+          ]
+        }
+      },
+      {
+        "kind": "solo_flight",
+        "title": "Solo flight",
+        "prompt": "In \"Dad built the dog a house,\" which word is the indirect object?",
+        "answer": "dog",
+        "hintsAllowed": false,
+        "note": "One no-hint check before Monarch.",
+        "tapToHear": "In \"Dad built the dog a house,\" which word is the indirect object?"
+      }
+    ],
+    "screenCount": 4,
+    "endOfLessonCheckoff": {
+      "kind": "monarch_checkoff",
+      "label": "I watched/completed this in Monarch",
+      "monarchMedia": [
+        "Short video with transcript (Section 1)"
+      ],
+      "loggedTo": "Parent Page",
+      "proofQuestion": false
+    }
+  },
+  "dailyReviewBank": {
+    "facts": [
+      {
+        "format": "matching",
+        "subject": "Language Arts",
+        "skill": "object vocabulary",
+        "prompt": "Match each word to its definition.",
+        "pairs": [
+          [
+            "direct object",
+            "the noun or pronoun that follows an action verb and tells who or what received the action"
+          ],
+          [
+            "indirect object",
+            "the noun or pronoun that indicates to or for whom or what the subject performs the verb action"
+          ],
+          [
+            "transitive",
+            "an action verb that is followed by a direct object; has a receiver of the subject's action"
+          ],
+          [
+            "intransitive",
+            "an action verb that is not followed by a direct object; has no receiver of the subject's action"
+          ],
+          [
+            "inverted",
+            "changed order"
+          ]
+        ],
+        "tapToHear": "Match each word to its definition."
+      },
+      {
+        "format": "sorting",
+        "subject": "Language Arts",
+        "skill": "sentence patterns",
+        "prompt": "Sort each sentence by pattern: S-V, S-V-DO, or S-V-IO-DO.",
+        "groups": {
+          "S-V": [
+            "The baby slept.",
+            "Behind the barn stood a red tractor."
+          ],
+          "S-V-DO": [
+            "Lena painted a mural."
+          ],
+          "S-V-IO-DO": [
+            "Grandpa told us a story.",
+            "I made my brother a sandwich."
+          ]
+        },
+        "tapToHear": "Sort each sentence by pattern: S-V, S-V-DO, or S-V-IO-DO."
+      },
+      {
+        "format": "true_false_fix_it",
+        "subject": "Language Arts",
+        "skill": "indirect object needs a direct object",
+        "prompt": "True or false? A sentence can have an indirect object without a direct object.",
+        "answer": "False",
+        "fix": "An indirect object only exists with a direct object.",
+        "tapToHear": "True or false? A sentence can have an indirect object without a direct object."
+      },
+      {
+        "format": "recall_before_choices",
+        "subject": "Language Arts",
+        "skill": "test for indirect object",
+        "prompt": "What two words can you place in front of a word to test whether it is an indirect object?",
+        "answer": "to or for",
+        "tapToHear": "What two words can you place in front of a word to test whether it is an indirect object?"
+      }
+    ],
+    "problemSolving": [
+      {
+        "format": "labeling",
+        "subject": "Language Arts",
+        "skill": "label S, V, IO, DO",
+        "prompt": "Label each part: \"The teacher gave the class a quiz.\"",
+        "labels": [
+          {
+            "part": "teacher",
+            "label": "S"
+          },
+          {
+            "part": "gave",
+            "label": "V"
+          },
+          {
+            "part": "class",
+            "label": "IO"
+          },
+          {
+            "part": "quiz",
+            "label": "DO"
+          }
+        ],
+        "tapToHear": "Label each part: \"The teacher gave the class a quiz.\""
+      },
+      {
+        "format": "tap_choice",
+        "subject": "Language Arts",
+        "skill": "inverted order",
+        "prompt": "How can you find the subject in \"Over the fence jumped the goat\"?",
+        "answer": "Restate it in normal order: \"The goat jumped over the fence,\" so the subject is goat.",
+        "rubric": [
+          "answer",
+          "reason"
+        ],
+        "tapToHear": "How can you find the subject in \"Over the fence jumped the goat\"?",
+        "originalFormat": "explain_why",
+        "choices": [
+          "Restate it in normal order: \"The goat jumped over the fence,\" so the subject is goat.",
+          "Find the first noun in the sentence, so the subject is fence.",
+          "Find the noun that receives the action, so the subject is fence."
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  "sourceNotes": "method-notes/isaiah/patterns-s-v-s-v-do-s-v-do-io.md"
+}

@@ -1,0 +1,188 @@
+{
+  "student": "Isaiah",
+  "slug": "structure-subject-and-predicate",
+  "subject": "Language Arts",
+  "course": "Language Arts 7th Grade",
+  "unit": "Sentence Structure (Grammar)",
+  "monarchLesson": "Structure: Subject and Predicate",
+  "scheduledDate": "2027-01-05",
+  "kidFacingSection": "Today's Lessons",
+  "learn": {
+    "curiosityHook": "Every sentence you have ever read is built from just two main parts — can you split one in half?",
+    "screens": [
+      {
+        "kind": "vocab",
+        "title": "Sentence words",
+        "body": [
+          "Tap each word to hear its meaning."
+        ],
+        "tapToHear": "Sentence words.",
+        "vocab": [
+          {
+            "term": "sentence",
+            "definition": "a group of words that expresses a complete thought"
+          },
+          {
+            "term": "subject",
+            "definition": "who or what does the action or being in a sentence"
+          },
+          {
+            "term": "predicate",
+            "definition": "the verb and the words that follow it"
+          },
+          {
+            "term": "noun",
+            "definition": "a word that names a person, place, thing, or idea"
+          },
+          {
+            "term": "verb",
+            "definition": "a word that expresses action or links the subject to a word in the predicate"
+          }
+        ]
+      },
+      {
+        "kind": "teach",
+        "title": "Split the sentence: subject | predicate",
+        "body": [
+          "A sentence splits into subject | predicate.",
+          "Simple subject = the noun or pronoun doing the action. Complete subject = simple subject + describing words.",
+          "Simple predicate = the verb. Complete predicate = the verb + the words that modify or follow it.",
+          "\"Subject\" alone means the simple subject."
+        ],
+        "tapToHear": "A sentence splits into subject | predicate. Simple subject = the noun or pronoun doing the action. Complete subject = simple subject + describing words. Simple predicate = the verb. Complete predicate = the verb + the words that modify or follow it. \"Subject\" alone means the simple subject.",
+        "diagram": {
+          "type": "sentence_split",
+          "spec": "'The wounded puppy | limped into the house.' Vertical bar between puppy and limped; left bracket 'complete subject', underline 'puppy' = simple subject; right bracket 'complete predicate', underline 'limped' = simple predicate (verb)."
+        },
+        "workedExample": {
+          "problem": "The wounded puppy limped into the house.",
+          "steps": [
+            "Complete subject: The wounded puppy",
+            "Simple subject: puppy",
+            "Complete predicate: limped into the house",
+            "Simple predicate: limped"
+          ]
+        }
+      },
+      {
+        "kind": "solo_flight",
+        "title": "Solo flight",
+        "prompt": "In \"The tall pine tree swayed in the wind,\" what is the simple subject?",
+        "answer": "tree",
+        "hintsAllowed": false,
+        "note": "One no-hint check before Monarch.",
+        "accept": [
+          "tree"
+        ],
+        "tapToHear": "In \"The tall pine tree swayed in the wind,\" what is the simple subject?"
+      }
+    ],
+    "screenCount": 3,
+    "endOfLessonCheckoff": {
+      "kind": "monarch_checkoff",
+      "label": "I watched/completed this in Monarch",
+      "monarchMedia": [
+        "Short video with transcript on subject/predicate",
+        "Teacher Only lesson: written work is completed in Monarch"
+      ],
+      "loggedTo": "Parent Page",
+      "proofQuestion": false
+    }
+  },
+  "dailyReviewBank": {
+    "facts": [
+      {
+        "format": "matching",
+        "subject": "Language Arts",
+        "skill": "subject/predicate vocabulary",
+        "prompt": "Match each word to its definition.",
+        "pairs": [
+          [
+            "sentence",
+            "a group of words that expresses a complete thought"
+          ],
+          [
+            "subject",
+            "who or what does the action or being in a sentence"
+          ],
+          [
+            "predicate",
+            "the verb and the words that follow it"
+          ],
+          [
+            "noun",
+            "a word that names a person, place, thing, or idea"
+          ],
+          [
+            "verb",
+            "a word that expresses action or links the subject to a word in the predicate"
+          ]
+        ],
+        "tapToHear": "Match each word to its definition."
+      },
+      {
+        "format": "sorting",
+        "subject": "Language Arts",
+        "skill": "complete subject vs complete predicate",
+        "prompt": "Sort each part of \"Three hungry goats climbed the rocky hill\" into Complete subject or Complete predicate.",
+        "groups": {
+          "Complete subject": [
+            "Three hungry goats"
+          ],
+          "Complete predicate": [
+            "climbed the rocky hill"
+          ]
+        },
+        "tapToHear": "Sort each part of \"Three hungry goats climbed the rocky hill\" into Complete subject or Complete predicate."
+      },
+      {
+        "format": "true_false_fix_it",
+        "subject": "Language Arts",
+        "skill": "simple vs complete subject",
+        "prompt": "True or false? In \"The small boy kicked the red ball,\" the simple subject is \"The small boy.\"",
+        "answer": "False",
+        "fix": "\"The small boy\" is the complete subject; the simple subject is \"boy.\"",
+        "tapToHear": "True or false? In \"The small boy kicked the red ball,\" the simple subject is \"The small boy.\""
+      }
+    ],
+    "problemSolving": [
+      {
+        "format": "labeling",
+        "subject": "Language Arts",
+        "skill": "identify simple subject and verb",
+        "prompt": "Label the simple subject and the simple predicate (verb) in: \"My older sister baked fresh bread.\"",
+        "labels": [
+          {
+            "part": "sister",
+            "label": "simple subject"
+          },
+          {
+            "part": "baked",
+            "label": "simple predicate (verb)"
+          }
+        ],
+        "tapToHear": "Label the simple subject and the simple predicate (verb) in: \"My older sister baked fresh bread.\""
+      },
+      {
+        "format": "tap_choice",
+        "subject": "Language Arts",
+        "skill": "complete thought",
+        "prompt": "Why is \"Under the old bridge\" not a sentence?",
+        "answer": "It does not express a complete thought; it has no subject and predicate.",
+        "rubric": [
+          "answer",
+          "reason"
+        ],
+        "tapToHear": "Why is \"Under the old bridge\" not a sentence?",
+        "originalFormat": "explain_why",
+        "choices": [
+          "It does not express a complete thought; it has no subject and predicate.",
+          "It has a subject and a predicate, but it does not end with a period.",
+          "It is a question, and questions are not complete sentences."
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  "sourceNotes": "method-notes/isaiah/structure-subject-and-predicate.md"
+}

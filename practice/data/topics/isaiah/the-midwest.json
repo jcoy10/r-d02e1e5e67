@@ -1,0 +1,233 @@
+{
+  "student": "Isaiah",
+  "slug": "the-midwest",
+  "subject": "History & Geography",
+  "course": "History and Geography 7th Grade",
+  "unit": "Regions of the U.S. (Midwest & West)",
+  "monarchLesson": "The Midwest",
+  "scheduledDate": "2027-01-04",
+  "kidFacingSection": "Today's Lessons",
+  "learn": {
+    "curiosityHook": "Why is a stretch of flat farmland in the middle of the country called America's bread basket?",
+    "screens": [
+      {
+        "kind": "vocab",
+        "title": "Midwest words",
+        "body": [
+          "Four words to know: blizzard, levee, rain shadow, tornado. Tap each to hear its meaning."
+        ],
+        "tapToHear": "Four words to know: blizzard, levee, rain shadow, tornado.",
+        "vocab": [
+          {
+            "term": "blizzard",
+            "definition": "a severe snowstorm with high winds"
+          },
+          {
+            "term": "levee",
+            "definition": "a bank built next to a river to prevent it from flooding"
+          },
+          {
+            "term": "rain shadow",
+            "definition": "the area on the leeward side of a mountain that is very dry because it is sheltered from rain"
+          },
+          {
+            "term": "tornado",
+            "definition": "a severe wind storm with a funnel-shaped cloud"
+          }
+        ]
+      },
+      {
+        "kind": "teach",
+        "title": "Two main sections",
+        "body": [
+          "Central Lowland (Interior Lowland): humid, with trees — Illinois, Indiana, Iowa, Michigan, Minnesota, Missouri, Ohio, Wisconsin.",
+          "Great Plains: drier grassland at higher elevation — western North Dakota, South Dakota, Nebraska, Kansas, Oklahoma.",
+          "The two sections differ in rainfall and elevation.",
+          "Other landforms: Appalachian Plateau (Ohio), Ozark Highlands (Missouri, Oklahoma), Superior Upland (Michigan, Minnesota, Wisconsin)."
+        ],
+        "tapToHear": "Central Lowland (Interior Lowland): humid, with trees — Illinois, Indiana, Iowa, Michigan, Minnesota, Missouri, Ohio, Wisconsin. Great Plains: drier grassland at higher elevation — western North Dakota, South Dakota, Nebraska, Kansas, Oklahoma. The two sections differ in rainfall and elevation. Other landforms: Appalachian Plateau (Ohio), Ozark Highlands (Missouri, Oklahoma), Superior Upland (Michigan, Minnesota, Wisconsin).",
+        "diagram": {
+          "type": "us_midwest_regions_map",
+          "spec": "Redrawn outline map of the 12 Midwest states; shade Central Lowland green (east/central) and Great Plains tan (west); mark Great Lakes, Mississippi, Missouri, Ohio rivers; star Lake Michigan splitting Michigan into Upper and Lower Peninsula."
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Climate, resources, and farming",
+        "body": [
+          "Continental climate: warm summers and cold winters, because the region is far from the ocean and has no mountains to block winds. The Plains are dry because of the rain shadow of the Rockies.",
+          "Fertile soil is the most valuable resource; also timber, iron ore, coal, oil and natural gas.",
+          "Belts: corn belt, wheat belt, hay and dairy belt. Steel industry in Cleveland, Gary, Chicago, Detroit; food processing and meat packing."
+        ],
+        "tapToHear": "Continental climate: warm summers and cold winters, because the region is far from the ocean and has no mountains to block winds. The Plains are dry because of the rain shadow of the Rockies. Fertile soil is the most valuable resource; also timber, iron ore, coal, oil and natural gas. Belts: corn belt, wheat belt, hay and dairy belt. Steel industry in Cleveland, Gary, Chicago, Detroit; food processing and meat packing.",
+        "faithConnection": {
+          "text": "The harvest depends on soil and seasons God orders. \"While the earth remains, seedtime and harvest, cold and heat, summer and winter, day and night, shall not cease.\" (Genesis 8:22, ESV)"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "History that shaped the Midwest",
+        "body": [
+          "Daniel Boone and the Cumberland Gap, 1775. Northwest Ordinance, 1785 and 1787. Louisiana Purchase, 1803, followed by Lewis and Clark.",
+          "Indian Territory (Oklahoma): the Five tribes moved there 1820–1846.",
+          "McCormick reaper, 1831, helped make the Midwest the \"bread basket.\" Railroads led to cattle drives to Abilene (Chisholm Trail), Dodge City, and Kansas City."
+        ],
+        "tapToHear": "Daniel Boone and the Cumberland Gap, 1775. Northwest Ordinance, 1785 and 1787. Louisiana Purchase, 1803, followed by Lewis and Clark. Indian Territory (Oklahoma): the Five tribes moved there 1820–1846. McCormick reaper, 1831, helped make the Midwest the \"bread basket.\" Railroads led to cattle drives to Abilene (Chisholm Trail), Dodge City, and Kansas City."
+      },
+      {
+        "kind": "solo_flight",
+        "title": "Solo flight",
+        "prompt": "Which part of the Midwest is the drier grassland at higher elevation: the Central Lowland or the Great Plains?",
+        "answer": "Great Plains",
+        "hintsAllowed": false,
+        "note": "One no-hint check before Monarch.",
+        "tapToHear": "Which part of the Midwest is the drier grassland at higher elevation: the Central Lowland or the Great Plains?"
+      }
+    ],
+    "screenCount": 5,
+    "endOfLessonCheckoff": {
+      "kind": "monarch_checkoff",
+      "label": "I watched/completed this in Monarch",
+      "monarchMedia": [
+        "Video 1:29 summary (\"America's Heartland\")",
+        "Maps/images in the long reading"
+      ],
+      "loggedTo": "Parent Page",
+      "proofQuestion": false
+    }
+  },
+  "dailyReviewBank": {
+    "facts": [
+      {
+        "format": "matching",
+        "subject": "History & Geography",
+        "skill": "Midwest vocabulary",
+        "prompt": "Match each word to its meaning.",
+        "pairs": [
+          [
+            "blizzard",
+            "a severe snowstorm with high winds"
+          ],
+          [
+            "levee",
+            "a bank built next to a river to prevent it from flooding"
+          ],
+          [
+            "rain shadow",
+            "the area on the leeward side of a mountain that is very dry because it is sheltered from rain"
+          ],
+          [
+            "tornado",
+            "a severe wind storm with a funnel-shaped cloud"
+          ]
+        ],
+        "tapToHear": "Match each word to its meaning."
+      },
+      {
+        "format": "sorting",
+        "subject": "History & Geography",
+        "skill": "Central Lowland vs Great Plains",
+        "prompt": "Sort each state into Central Lowland or Great Plains.",
+        "groups": {
+          "Central Lowland": [
+            "Illinois",
+            "Indiana",
+            "Iowa",
+            "Michigan",
+            "Minnesota",
+            "Missouri",
+            "Ohio",
+            "Wisconsin"
+          ],
+          "Great Plains": [
+            "western North Dakota",
+            "South Dakota",
+            "Nebraska",
+            "Kansas",
+            "Oklahoma"
+          ]
+        },
+        "tapToHear": "Sort each state into Central Lowland or Great Plains."
+      },
+      {
+        "format": "true_false_fix_it",
+        "subject": "History & Geography",
+        "skill": "Great Lakes",
+        "prompt": "True or false? Lake Superior is the only Great Lake entirely in the United States.",
+        "answer": "False",
+        "fix": "Lake Michigan is the only Great Lake entirely in the United States; Lake Superior is the farthest north and largest.",
+        "tapToHear": "True or false? Lake Superior is the only Great Lake entirely in the United States."
+      },
+      {
+        "format": "ordering",
+        "subject": "History & Geography",
+        "skill": "Midwest history timeline",
+        "prompt": "Put these events in order.",
+        "items": [
+          "Louisiana Purchase",
+          "McCormick reaper",
+          "Daniel Boone and the Cumberland Gap",
+          "Northwest Ordinance"
+        ],
+        "answer": [
+          "Daniel Boone and the Cumberland Gap (1775)",
+          "Northwest Ordinance (1785 & 1787)",
+          "Louisiana Purchase (1803)",
+          "McCormick reaper (1831)"
+        ],
+        "tapToHear": "Put these events in order."
+      },
+      {
+        "format": "recall_before_choices",
+        "subject": "History & Geography",
+        "skill": "resources",
+        "prompt": "What is the Midwest's most valuable natural resource?",
+        "answer": "fertile soil",
+        "tapToHear": "What is the Midwest's most valuable natural resource?"
+      }
+    ],
+    "problemSolving": [
+      {
+        "format": "tap_choice",
+        "subject": "History & Geography",
+        "skill": "continental climate",
+        "prompt": "Why does the Midwest have warm summers and cold winters?",
+        "answer": "It is far from the ocean and has no mountains to block the winds.",
+        "rubric": [
+          "answer",
+          "reason",
+          "unit detail"
+        ],
+        "tapToHear": "Why does the Midwest have warm summers and cold winters?",
+        "originalFormat": "explain_why",
+        "choices": [
+          "It is close to the ocean, which keeps the air mild all year.",
+          "It is far from the ocean and has no mountains to block the winds.",
+          "High mountains surround it and trap warm air in the summer."
+        ],
+        "correctIndex": 1
+      },
+      {
+        "format": "tap_choice",
+        "subject": "History & Geography",
+        "skill": "rain shadow",
+        "prompt": "Why are the Great Plains dry?",
+        "answer": "They lie in the rain shadow of the Rocky Mountains.",
+        "rubric": [
+          "answer",
+          "reason",
+          "unit detail"
+        ],
+        "tapToHear": "Why are the Great Plains dry?",
+        "originalFormat": "explain_why",
+        "choices": [
+          "They lie on the coast, where ocean winds blow the rain away.",
+          "They are too far north for moist air to reach them.",
+          "They lie in the rain shadow of the Rocky Mountains."
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  "sourceNotes": "method-notes/isaiah/the-midwest.md"
+}

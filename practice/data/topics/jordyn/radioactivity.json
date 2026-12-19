@@ -1,0 +1,210 @@
+{
+  "student": "Jordyn",
+  "slug": "radioactivity",
+  "subject": "Science",
+  "course": "Integrated Physics and Chemistry",
+  "unit": "Nuclear Changes (Matter and Change)",
+  "monarchLesson": "Radioactivity",
+  "scheduledDate": "2027-01-04",
+  "kidFacingSection": "Today's Lessons",
+  "learn": {
+    "curiosityHook": "How can scientists tell three kinds of invisible radiation apart just by how they bend between two charged plates?",
+    "screens": [
+      {
+        "kind": "vocab",
+        "title": "Radiation words",
+        "body": [
+          "Tap each word to hear its meaning."
+        ],
+        "tapToHear": "Radiation words.",
+        "vocab": [
+          {
+            "term": "alpha particle",
+            "definition": "particle radiating from the nucleus of some atoms; identical to a helium nucleus"
+          },
+          {
+            "term": "beta particle",
+            "definition": "negative particle identical to an electron but radiating from a decaying nucleus"
+          },
+          {
+            "term": "gamma ray",
+            "definition": "high-intensity electromagnetic wave of energy radiating from some decaying nuclei"
+          },
+          {
+            "term": "isotope",
+            "definition": "one of two or more atoms of the same element with different masses due to different numbers of neutrons"
+          }
+        ]
+      },
+      {
+        "kind": "teach",
+        "title": "The nucleus and isotopes",
+        "body": [
+          "The strong force holds the nucleus together against electric repulsion; in larger nuclei repulsion grows, so they become unstable. All nuclei with more than 83 protons are radioactive.",
+          "Stability depends on the neutron:proton ratio and the number of protons + neutrons. An element is identified by its proton count (atomic number).",
+          "Neutrons = atomic mass − atomic number. Isotope symbol: mass number as superscript, atomic number as subscript."
+        ],
+        "tapToHear": "The strong force holds the nucleus together against electric repulsion; in larger nuclei repulsion grows, so they become unstable. All nuclei with more than 83 protons are radioactive. Stability depends on the neutron:proton ratio and the number of protons + neutrons. An element is identified by its proton count (atomic number). Neutrons = atomic mass − atomic number. Isotope symbol: mass number as superscript, atomic number as subscript.",
+        "workedExample": {
+          "problem": "Neutrons in O-18",
+          "steps": [
+            "Atomic number of oxygen = 8",
+            "Neutrons = 18 − 8 = 10"
+          ]
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Alpha, beta, gamma, and how they are detected",
+        "body": [
+          "Charged-plate experiment: alpha is slightly deflected toward the negative plate; beta is sharply deflected toward the positive plate; gamma is unaffected.",
+          "Alpha: 2 protons + 2 neutrons = helium nucleus (⁴₂He); stopped by paper or skin. Beta: a neutron becomes a proton + electron (⁰₋₁e); stopped by thin metal (aluminum). Gamma: electromagnetic wave, no charge or mass (⁰₀γ); needs feet of concrete or lead.",
+          "Measuring: the Wilson cloud chamber shows tracks (direction, speed, distance of charged particles); a Geiger counter measures intensity in counts per minute."
+        ],
+        "tapToHear": "Charged-plate experiment: alpha is slightly deflected toward the negative plate; beta is sharply deflected toward the positive plate; gamma is unaffected. Alpha: 2 protons + 2 neutrons = helium nucleus (⁴₂He); stopped by paper or skin. Beta: a neutron becomes a proton + electron (⁰₋₁e); stopped by thin metal (aluminum). Gamma: electromagnetic wave, no charge or mass (⁰₀γ); needs feet of concrete or lead. Measuring: the Wilson cloud chamber shows tracks (direction, speed, distance of charged particles); a Geiger counter measures intensity in counts per minute.",
+        "diagram": {
+          "type": "charged_plate_deflection",
+          "spec": "Source on the left emitting a beam between a positive plate (top) and negative plate (bottom). Alpha path curves slightly down toward negative; beta path curves sharply up toward positive; gamma goes straight. Labels on each path."
+        }
+      },
+      {
+        "kind": "solo_flight",
+        "title": "Solo flight",
+        "prompt": "How many neutrons are in an atom of potassium-40 (atomic number 19)?",
+        "answer": "21",
+        "hintsAllowed": false,
+        "note": "One no-hint check before Monarch.",
+        "tapToHear": "How many neutrons are in an atom of potassium-40 (atomic number 19)?"
+      }
+    ],
+    "screenCount": 4,
+    "endOfLessonCheckoff": {
+      "kind": "monarch_checkoff",
+      "label": "I watched/completed this in Monarch",
+      "monarchMedia": [
+        "Animation 0:29 (radiation experiment)",
+        "Video 1:15 \"Nuclear Radiation\"",
+        "Isotope slideshow"
+      ],
+      "loggedTo": "Parent Page",
+      "proofQuestion": false
+    }
+  },
+  "dailyReviewBank": {
+    "facts": [
+      {
+        "format": "matching",
+        "subject": "Science",
+        "skill": "radiation vocabulary",
+        "prompt": "Match each word to its definition.",
+        "pairs": [
+          [
+            "alpha particle",
+            "particle radiating from the nucleus of some atoms; identical to a helium nucleus"
+          ],
+          [
+            "beta particle",
+            "negative particle identical to an electron but radiating from a decaying nucleus"
+          ],
+          [
+            "gamma ray",
+            "high-intensity electromagnetic wave of energy radiating from some decaying nuclei"
+          ],
+          [
+            "isotope",
+            "one of two or more atoms of the same element with different masses due to different numbers of neutrons"
+          ]
+        ],
+        "tapToHear": "Match each word to its definition."
+      },
+      {
+        "format": "sorting",
+        "subject": "Science",
+        "skill": "stopping materials",
+        "prompt": "Sort each by what stops it: Paper or skin / Thin metal / Feet of concrete or lead.",
+        "groups": {
+          "Paper or skin": [
+            "alpha particle"
+          ],
+          "Thin metal": [
+            "beta particle"
+          ],
+          "Feet of concrete or lead": [
+            "gamma ray"
+          ]
+        },
+        "tapToHear": "Sort each by what stops it: Paper or skin / Thin metal / Feet of concrete or lead."
+      },
+      {
+        "format": "matching",
+        "subject": "Science",
+        "skill": "measuring devices",
+        "prompt": "Match each device to what it shows.",
+        "pairs": [
+          [
+            "Wilson cloud chamber",
+            "tracks showing direction, speed, and distance of charged particles"
+          ],
+          [
+            "Geiger counter",
+            "intensity of radiation in counts per minute"
+          ]
+        ],
+        "tapToHear": "Match each device to what it shows."
+      },
+      {
+        "format": "true_false_fix_it",
+        "subject": "Science",
+        "skill": "what identifies an element",
+        "prompt": "True or false? Isotopes of the same element have different numbers of protons.",
+        "answer": "False",
+        "fix": "Isotopes have the same number of protons but different numbers of neutrons.",
+        "tapToHear": "True or false? Isotopes of the same element have different numbers of protons."
+      }
+    ],
+    "problemSolving": [
+      {
+        "format": "tap_choice",
+        "subject": "Science",
+        "skill": "why nuclei are unstable",
+        "prompt": "Why do larger nuclei tend to be unstable?",
+        "answer": "Electric repulsion between protons grows in larger nuclei until it overcomes the strong force.",
+        "rubric": [
+          "answer",
+          "reason"
+        ],
+        "tapToHear": "Why do larger nuclei tend to be unstable?",
+        "originalFormat": "explain_why",
+        "choices": [
+          "The strong force grows faster than electric repulsion as nuclei get larger.",
+          "Larger nuclei have fewer protons, so there is nothing to hold them together.",
+          "Electric repulsion between protons grows in larger nuclei until it overcomes the strong force."
+        ],
+        "correctIndex": 2
+      },
+      {
+        "subject": "Science",
+        "skill": "count neutrons",
+        "level": "easy",
+        "prompt": "How many neutrons are in carbon-14 (atomic number 6)?",
+        "steps": [
+          {
+            "step": "Neutrons = atomic mass − atomic number",
+            "answer": "14 − 6",
+            "hint": "Subtract.",
+            "reasonIfShown": "Mass number counts protons + neutrons."
+          },
+          {
+            "step": "Answer",
+            "answer": "8",
+            "hint": "14 − 6 = 8.",
+            "reasonIfShown": "Carbon-14 has 8 neutrons."
+          }
+        ],
+        "answer": "8",
+        "mode": "step_by_step"
+      }
+    ]
+  },
+  "sourceNotes": "method-notes/jordyn/radioactivity.md"
+}

@@ -1,0 +1,177 @@
+{
+  "student": "Silas",
+  "slug": "mammals",
+  "subject": "Science",
+  "course": "Science_500",
+  "unit": "Animals: Life Cycles",
+  "monarchLesson": "Mammals",
+  "scheduledDate": "2027-01-06",
+  "kidFacingSection": "Today's Lessons",
+  "learn": {
+    "curiosityHook": "How can a cheetah sprint up to 70 miles per hour — and what does its backbone have to do with it?",
+    "screens": [
+      {
+        "kind": "vocab",
+        "title": "Mammal words",
+        "body": [
+          "Tap each word to hear its meaning."
+        ],
+        "tapToHear": "Tap each word to hear its meaning.",
+        "vocab": [
+          {
+            "term": "endothermic",
+            "definition": "able to create body heat internally and independent of environment"
+          },
+          {
+            "term": "mammal",
+            "definition": "a vertebrate animal that bears its young alive and can produce milk with which to feed them"
+          }
+        ]
+      },
+      {
+        "kind": "teach",
+        "title": "What makes a mammal",
+        "body": [
+          "Defining features: live birth (most), lactation, hair or fur, warm-blooded, larger more developed brains, parental care.",
+          "Reproduction: live young (dogs and cats have multiple; whales and humans usually one); young are not fully developed at birth. Dependency varies: whales stay on mother's milk about 2 years; giraffes are independent by about 15 months.",
+          "The backbone gives support, flexibility, and movement: cheetah (flexible spine for sprinting), monkeys (swinging), horses (carrying loads)."
+        ],
+        "tapToHear": "Defining features: live birth (most), lactation, hair or fur, warm-blooded, larger more developed brains, parental care. Reproduction: live young (dogs and cats have multiple; whales and humans usually one); young are not fully developed at birth. Dependency varies: whales stay on mother's milk about 2 years; giraffes are independent by about 15 months. The backbone gives support, flexibility, and movement: cheetah (flexible spine for sprinting), monkeys (swinging), horses (carrying loads).",
+        "diagram": {
+          "type": "mammal_features",
+          "spec": "Outline of a mammal with callouts: hair/fur, mammary glands (milk), warm-blooded, backbone; small icons for live birth and parental care."
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Defense and adaptations",
+        "body": [
+          "Defense: speed — the cheetah is the fastest land animal, up to 70 mph (flexible spine, specialized muscles, non-retractable claws); gazelles use agility.",
+          "Antlers vs horns: antlers are bone covered in velvet-like skin, shed yearly, usually only on males (deer, moose, elk). Horns are bone covered in keratin, not shed, on males and females (goats, rhinos, antelope).",
+          "Structural adaptations: camouflage fur (leopard), claws and teeth (lions, wolves), enhanced senses.",
+          "Endothermic adaptations: polar bear thick fur and fat; camel hump fat; thicker winter coat."
+        ],
+        "tapToHear": "Defense: speed — the cheetah is the fastest land animal, up to 70 mph (flexible spine, specialized muscles, non-retractable claws); gazelles use agility. Antlers vs horns: antlers are bone covered in velvet-like skin, shed yearly, usually only on males (deer, moose, elk). Horns are bone covered in keratin, not shed, on males and females (goats, rhinos, antelope). Structural adaptations: camouflage fur (leopard), claws and teeth (lions, wolves), enhanced senses. Endothermic adaptations: polar bear thick fur and fat; camel hump fat; thicker winter coat."
+      },
+      {
+        "kind": "solo_flight",
+        "title": "Solo flight",
+        "prompt": "Which are shed every year: antlers or horns?",
+        "answer": "antlers",
+        "hintsAllowed": false,
+        "note": "One no-hint check before Monarch.",
+        "tapToHear": "Which are shed every year: antlers or horns?"
+      }
+    ],
+    "screenCount": 4,
+    "endOfLessonCheckoff": {
+      "kind": "monarch_checkoff",
+      "label": "I watched/completed this in Monarch",
+      "monarchMedia": [
+        "Audio with transcript"
+      ],
+      "loggedTo": "Parent Page",
+      "proofQuestion": false
+    }
+  },
+  "dailyReviewBank": {
+    "facts": [
+      {
+        "format": "matching",
+        "subject": "Science",
+        "skill": "mammal vocabulary",
+        "prompt": "Match each word to its meaning.",
+        "pairs": [
+          [
+            "endothermic",
+            "able to create body heat internally and independent of environment"
+          ],
+          [
+            "mammal",
+            "a vertebrate animal that bears its young alive and can produce milk with which to feed them"
+          ]
+        ],
+        "tapToHear": "Match each word to its meaning."
+      },
+      {
+        "format": "sorting",
+        "subject": "Science",
+        "skill": "antlers vs horns",
+        "prompt": "Sort each clue into Antlers or Horns.",
+        "groups": {
+          "Antlers": [
+            "bone covered in velvet-like skin",
+            "shed yearly",
+            "usually only males",
+            "deer, moose, elk"
+          ],
+          "Horns": [
+            "bone covered in keratin",
+            "not shed",
+            "males and females",
+            "goats, rhinos, antelope"
+          ]
+        },
+        "tapToHear": "Sort each clue into Antlers or Horns."
+      },
+      {
+        "format": "recall_before_choices",
+        "subject": "Science",
+        "skill": "fastest land animal",
+        "prompt": "Which is the fastest land animal, and how fast can it run?",
+        "answer": "the cheetah, up to 70 mph",
+        "tapToHear": "Which is the fastest land animal, and how fast can it run?"
+      },
+      {
+        "format": "true_false_fix_it",
+        "subject": "Science",
+        "skill": "mammal young",
+        "prompt": "True or false? Mammal young are fully developed at birth.",
+        "answer": "False",
+        "fix": "Mammal young are not fully developed at birth; they depend on parental care.",
+        "tapToHear": "True or false? Mammal young are fully developed at birth."
+      }
+    ],
+    "problemSolving": [
+      {
+        "format": "tap_choice",
+        "subject": "Science",
+        "skill": "backbone uses",
+        "prompt": "How does a cheetah's backbone help it run?",
+        "answer": "Its flexible spine helps it sprint at high speed.",
+        "rubric": [
+          "answer",
+          "reason"
+        ],
+        "tapToHear": "How does a cheetah's backbone help it run?",
+        "originalFormat": "explain_why",
+        "choices": [
+          "Its flexible spine helps it sprint at high speed.",
+          "Its stiff spine keeps its body straight so it can jump high.",
+          "Its backbone stores water so it can run for a long time."
+        ],
+        "correctIndex": 0
+      },
+      {
+        "format": "tap_choice",
+        "subject": "Science",
+        "skill": "endothermic adaptations",
+        "prompt": "How does a polar bear stay warm?",
+        "answer": "It has thick fur and a layer of fat that keep in its body heat.",
+        "rubric": [
+          "answer",
+          "reason"
+        ],
+        "tapToHear": "How does a polar bear stay warm?",
+        "originalFormat": "explain_why",
+        "choices": [
+          "It has thin fur so the sun can warm its skin directly.",
+          "It has thick fur and a layer of fat that keep in its body heat.",
+          "It stays warm by swimming in warm ocean currents."
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "sourceNotes": "method-notes/silas/mammals.md"
+}

@@ -1,0 +1,189 @@
+{
+  "student": "Silas",
+  "slug": "victory-declared",
+  "subject": "History & Geography",
+  "course": "History and Geography 5th Grade",
+  "unit": "Thirteen Colonies Become a New Nation",
+  "monarchLesson": "Victory Declared",
+  "scheduledDate": "2027-01-06",
+  "kidFacingSection": "Today's Lessons",
+  "learn": {
+    "curiosityHook": "How did French ships help end a war between Britain and its American colonies?",
+    "screens": [
+      {
+        "kind": "vocab",
+        "title": "New nation words",
+        "body": [
+          "Tap each word to hear its meaning."
+        ],
+        "tapToHear": "Tap each word to hear its meaning.",
+        "vocab": [
+          {
+            "term": "claim",
+            "definition": "a piece of land that someone claims as his own"
+          },
+          {
+            "term": "republic",
+            "definition": "nation where the people elect representatives to manage the government"
+          },
+          {
+            "term": "territory",
+            "definition": "land or region"
+          },
+          {
+            "term": "treaty",
+            "definition": "an agreement between two countries"
+          }
+        ]
+      },
+      {
+        "kind": "teach",
+        "title": "The Battle of Yorktown",
+        "body": [
+          "After the patriot victory at King's Mountain (South Carolina), patriot wins in the South hurt General Cornwallis (British). In 1779 he went south, retreated to the coast, and in fall 1781 went to Yorktown to await British supplies.",
+          "French ships blocked the British Navy; Washington marched south; Cornwallis was surrounded and surrendered on October 19, 1781. The war continued for months longer."
+        ],
+        "tapToHear": "After the patriot victory at King's Mountain (South Carolina), patriot wins in the South hurt General Cornwallis (British). In 1779 he went south, retreated to the coast, and in fall 1781 went to Yorktown to await British supplies. French ships blocked the British Navy; Washington marched south; Cornwallis was surrounded and surrendered on October 19, 1781. The war continued for months longer.",
+        "diagram": {
+          "type": "yorktown_map",
+          "spec": "Simple map of the Virginia coast: Yorktown marked; British army inside the town; American and French forces on land around it; French ships in the Chesapeake Bay blocking escape; arrows show Washington marching south."
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Treaty of Paris and early government",
+        "body": [
+          "The Treaty of Paris was signed in 1783 after negotiations of more than a year: the king acknowledged the 13 states free and independent; territory west to the Mississippi, north to Canada, south to Florida; 8 years of war.",
+          "The Continental Congress had little power (no taxes, no army). The Articles of Confederation, written in 1781, were ineffective and did not give enough power."
+        ],
+        "tapToHear": "The Treaty of Paris was signed in 1783 after negotiations of more than a year: the king acknowledged the 13 states free and independent; territory west to the Mississippi, north to Canada, south to Florida; 8 years of war. The Continental Congress had little power (no taxes, no army). The Articles of Confederation, written in 1781, were ineffective and did not give enough power."
+      },
+      {
+        "kind": "solo_flight",
+        "title": "Solo flight",
+        "prompt": "In what year did Cornwallis surrender at Yorktown?",
+        "answer": "1781",
+        "hintsAllowed": false,
+        "note": "One no-hint check before Monarch.",
+        "tapToHear": "In what year did Cornwallis surrender at Yorktown?"
+      }
+    ],
+    "screenCount": 4,
+    "endOfLessonCheckoff": {
+      "kind": "monarch_checkoff",
+      "label": "I watched/completed this in Monarch",
+      "monarchMedia": [
+        "Audio with transcript",
+        "Surrender image"
+      ],
+      "loggedTo": "Parent Page",
+      "proofQuestion": false
+    }
+  },
+  "dailyReviewBank": {
+    "facts": [
+      {
+        "format": "matching",
+        "subject": "History & Geography",
+        "skill": "new nation vocabulary",
+        "prompt": "Match each word to its meaning.",
+        "pairs": [
+          [
+            "claim",
+            "a piece of land that someone claims as his own"
+          ],
+          [
+            "republic",
+            "nation where the people elect representatives to manage the government"
+          ],
+          [
+            "territory",
+            "land or region"
+          ],
+          [
+            "treaty",
+            "an agreement between two countries"
+          ]
+        ],
+        "tapToHear": "Match each word to its meaning."
+      },
+      {
+        "format": "ordering",
+        "subject": "History & Geography",
+        "skill": "end of the war timeline",
+        "prompt": "Put these events in order.",
+        "items": [
+          "Treaty of Paris signed",
+          "Cornwallis surrenders at Yorktown",
+          "Articles of Confederation written",
+          "King's Mountain victory"
+        ],
+        "answer": [
+          "King's Mountain victory",
+          "Articles of Confederation written (1781)",
+          "Cornwallis surrenders at Yorktown (Oct 19, 1781)",
+          "Treaty of Paris signed (1783)"
+        ],
+        "tapToHear": "Put these events in order."
+      },
+      {
+        "format": "recall_before_choices",
+        "subject": "History & Geography",
+        "skill": "Treaty of Paris terms",
+        "prompt": "What western border did the Treaty of Paris give the new nation?",
+        "answer": "the Mississippi River",
+        "tapToHear": "What western border did the Treaty of Paris give the new nation?"
+      },
+      {
+        "format": "true_false_fix_it",
+        "subject": "History & Geography",
+        "skill": "Articles of Confederation",
+        "prompt": "True or false? The Articles of Confederation gave the national government strong power.",
+        "answer": "False",
+        "fix": "The Articles of Confederation were ineffective and did not give enough power.",
+        "tapToHear": "True or false? The Articles of Confederation gave the national government strong power."
+      }
+    ],
+    "problemSolving": [
+      {
+        "format": "tap_choice",
+        "subject": "History & Geography",
+        "skill": "French help at Yorktown",
+        "prompt": "How did the French help at Yorktown?",
+        "answer": "French ships blocked the British Navy so Cornwallis could not escape or get supplies.",
+        "rubric": [
+          "answer",
+          "reason"
+        ],
+        "tapToHear": "How did the French help at Yorktown?",
+        "originalFormat": "explain_why",
+        "choices": [
+          "French ships blocked the British Navy so Cornwallis could not escape or get supplies.",
+          "French ships carried Cornwallis safely back to England.",
+          "French soldiers built forts to protect the British army at Yorktown."
+        ],
+        "correctIndex": 0
+      },
+      {
+        "format": "tap_choice",
+        "subject": "History & Geography",
+        "skill": "weak Congress",
+        "prompt": "Why was the Continental Congress weak?",
+        "answer": "It had little power: it could not collect taxes or keep an army.",
+        "rubric": [
+          "answer",
+          "unit detail"
+        ],
+        "tapToHear": "Why was the Continental Congress weak?",
+        "originalFormat": "explain_why",
+        "choices": [
+          "It had too much power over the states, so the states refused to join.",
+          "It had little power: it could not collect taxes or keep an army.",
+          "It could collect taxes but chose not to pay for an army."
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "sourceNotes": "method-notes/silas/victory-declared.md"
+}

@@ -1,0 +1,210 @@
+{
+  "student": "Jordyn",
+  "slug": "environment-and-society",
+  "subject": "History & Geography",
+  "course": "World Geography",
+  "unit": "Uses of Geography (Human–Environment)",
+  "monarchLesson": "Environment and Society",
+  "scheduledDate": "2027-01-06",
+  "kidFacingSection": "Today's Lessons",
+  "learn": {
+    "curiosityHook": "Can people use the land, water, and forests they need without using them up?",
+    "screens": [
+      {
+        "kind": "vocab",
+        "title": "Environment words",
+        "body": [
+          "Tap each word to hear its meaning."
+        ],
+        "tapToHear": "Environment words.",
+        "vocab": [
+          {
+            "term": "aquaculture",
+            "definition": "the growing of plants or animals in freshwater or marine ecosystems"
+          },
+          {
+            "term": "aquifers",
+            "definition": "underground water sources"
+          },
+          {
+            "term": "conservation",
+            "definition": "the responsible use and management of natural resources"
+          },
+          {
+            "term": "overfishing",
+            "definition": "the removal of fish from an area at a rate faster than they can reproduce"
+          }
+        ]
+      },
+      {
+        "kind": "teach",
+        "title": "Agriculture and forests",
+        "body": [
+          "Agriculture: the Dust Bowl (1930s); soil conservation through grazing methods and crop rotation; pesticide and fertilizer runoff; organic farming; the USDA National Organic Program (2002) sets organic standards.",
+          "Forests: national parks, replanting; the International Model Forest Program (Canada 1992) as a living laboratory for sustainable forest development.",
+          "Biodiversity threats: habitat destruction and non-native species. Teddy Roosevelt created the U.S. Forest Service and national parks."
+        ],
+        "tapToHear": "Agriculture: the Dust Bowl (1930s); soil conservation through grazing methods and crop rotation; pesticide and fertilizer runoff; organic farming; the USDA National Organic Program (2002) sets organic standards. Forests: national parks, replanting; the International Model Forest Program (Canada 1992) as a living laboratory for sustainable forest development. Biodiversity threats: habitat destruction and non-native species. Teddy Roosevelt created the U.S. Forest Service and national parks.",
+        "diagram": {
+          "type": "north_america_outline_notes",
+          "spec": "Blank outline map of North America (like Monarch's printable map) with callouts: Dust Bowl — Great Plains; Model Forest sites — Canada/US; Gulf of Mexico — 2010 BP spill."
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Water, oceans, and personal actions",
+        "body": [
+          "Freshwater: dams, aquifers; conserve by fixing leaks, watering early or late, turning off taps, collecting rainwater; pollution from waste.",
+          "Marine: overfishing (salmon), the 2010 BP Gulf spill; the EPA (1970) enforces environmental regulations including air quality.",
+          "Personal actions: plant a tree, recycle, pick up trash, reuse, don't be wasteful. Balance environmental protection with economic development."
+        ],
+        "tapToHear": "Freshwater: dams, aquifers; conserve by fixing leaks, watering early or late, turning off taps, collecting rainwater; pollution from waste. Marine: overfishing (salmon), the 2010 BP Gulf spill; the EPA (1970) enforces environmental regulations including air quality. Personal actions: plant a tree, recycle, pick up trash, reuse, don't be wasteful. Balance environmental protection with economic development.",
+        "faithConnection": {
+          "text": "Caring for creation is part of what God gave people to do. \"The LORD God took the man and put him in the garden of Eden to work it and keep it.\" (Genesis 2:15, ESV)"
+        }
+      },
+      {
+        "kind": "solo_flight",
+        "title": "Solo flight",
+        "prompt": "What is the term for underground water sources?",
+        "answer": "aquifers",
+        "hintsAllowed": false,
+        "note": "One no-hint check before Monarch.",
+        "tapToHear": "What is the term for underground water sources?"
+      }
+    ],
+    "screenCount": 4,
+    "endOfLessonCheckoff": {
+      "kind": "monarch_checkoff",
+      "label": "I watched/completed this in Monarch",
+      "monarchMedia": [
+        "Printable outline map of North America (record notes on it)",
+        "Long reading"
+      ],
+      "loggedTo": "Parent Page",
+      "proofQuestion": false
+    }
+  },
+  "dailyReviewBank": {
+    "facts": [
+      {
+        "format": "matching",
+        "subject": "History & Geography",
+        "skill": "environment vocabulary",
+        "prompt": "Match each word to its definition.",
+        "pairs": [
+          [
+            "aquaculture",
+            "the growing of plants or animals in freshwater or marine ecosystems"
+          ],
+          [
+            "aquifers",
+            "underground water sources"
+          ],
+          [
+            "conservation",
+            "the responsible use and management of natural resources"
+          ],
+          [
+            "overfishing",
+            "the removal of fish from an area at a rate faster than they can reproduce"
+          ]
+        ],
+        "tapToHear": "Match each word to its definition."
+      },
+      {
+        "format": "matching",
+        "subject": "History & Geography",
+        "skill": "programs and agencies",
+        "prompt": "Match each program or agency to its role.",
+        "pairs": [
+          [
+            "National Organic Program (2002)",
+            "sets standards for organic farming"
+          ],
+          [
+            "International Model Forest Program",
+            "living laboratory for sustainable forest development"
+          ],
+          [
+            "EPA (1970)",
+            "enforces environmental regulations"
+          ],
+          [
+            "U.S. Forest Service",
+            "created under Teddy Roosevelt"
+          ]
+        ],
+        "tapToHear": "Match each program or agency to its role."
+      },
+      {
+        "format": "sorting",
+        "subject": "History & Geography",
+        "skill": "ways to conserve",
+        "prompt": "Which actions help conserve freshwater?",
+        "items": [
+          "fix leaks",
+          "leave taps running",
+          "water early or late",
+          "collect rainwater",
+          "dump waste in rivers"
+        ],
+        "answer": [
+          "fix leaks",
+          "water early or late",
+          "collect rainwater"
+        ],
+        "tapToHear": "Which actions help conserve freshwater?"
+      },
+      {
+        "format": "recall_before_choices",
+        "subject": "History & Geography",
+        "skill": "biodiversity threats",
+        "prompt": "Name two threats to biodiversity.",
+        "answer": "habitat destruction and non-native species",
+        "tapToHear": "Name two threats to biodiversity."
+      }
+    ],
+    "problemSolving": [
+      {
+        "format": "tap_choice",
+        "subject": "History & Geography",
+        "skill": "balance",
+        "prompt": "Why must environmental protection be balanced with economic development?",
+        "answer": "People need resources and jobs, but resources must be used responsibly so they last.",
+        "rubric": [
+          "answer",
+          "reason"
+        ],
+        "tapToHear": "Why must environmental protection be balanced with economic development?",
+        "originalFormat": "explain_why",
+        "choices": [
+          "People need resources and jobs, but resources must be used responsibly so they last.",
+          "Economic development always helps the environment, so no balance is needed.",
+          "People do not need natural resources, so development can simply stop."
+        ],
+        "correctIndex": 0
+      },
+      {
+        "format": "tap_choice",
+        "subject": "History & Geography",
+        "skill": "Dust Bowl",
+        "prompt": "Which is one way farmers conserve soil?",
+        "answer": "By using crop rotation and careful grazing methods.",
+        "rubric": [
+          "answer",
+          "unit detail"
+        ],
+        "tapToHear": "Which is one way farmers conserve soil?",
+        "originalFormat": "explain_why",
+        "choices": [
+          "By planting the same crop in the same field every year.",
+          "By using crop rotation and careful grazing methods.",
+          "By letting animals graze one field until all the grass is gone."
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  "sourceNotes": "method-notes/jordyn/environment-and-society.md"
+}

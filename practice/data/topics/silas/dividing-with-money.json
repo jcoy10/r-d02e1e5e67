@@ -1,0 +1,178 @@
+{
+  "student": "Silas",
+  "slug": "dividing-with-money",
+  "subject": "Mathematics",
+  "course": "Mathematics 500",
+  "unit": "Dividing Whole Numbers and Decimals",
+  "monarchLesson": "Dividing with Money",
+  "scheduledDate": "2027-01-07",
+  "kidFacingSection": "Today's Lessons",
+  "learn": {
+    "curiosityHook": "How can you tell which box of cereal is the better buy when the boxes are different sizes?",
+    "screens": [
+      {
+        "kind": "teach",
+        "title": "Monarch's 5 steps for real-life problems",
+        "body": [
+          "1. Read the problem carefully (more than once).",
+          "2. Identify what you're trying to find.",
+          "3. Make a plan (which operations, what order).",
+          "4. Solve the problem.",
+          "5. Check that your answer makes sense (estimate, or multiply quotient × divisor = dividend)."
+        ],
+        "tapToHear": "1. Read the problem carefully (more than once). 2. Identify what you're trying to find. 3. Make a plan (which operations, what order). 4. Solve the problem. 5. Check that your answer makes sense (estimate, or multiply quotient × divisor = dividend)."
+      },
+      {
+        "kind": "teach",
+        "title": "Splitting money and unit price",
+        "body": [
+          "Money division: bring the decimal point up into the quotient; write 0 before the decimal if needed ($14.88 ÷ 4 = $3.72).",
+          "Unit price / better buy: divide cost by quantity (ounces, items) and compare the per-unit costs.",
+          "Multi-step problems: for example, split a cost, then add another cost; or subtract a gift card, then split."
+        ],
+        "tapToHear": "Money division: bring the decimal point up into the quotient; write 0 before the decimal if needed ($14.88 ÷ 4 = $3.72). Unit price / better buy: divide cost by quantity (ounces, items) and compare the per-unit costs. Multi-step problems: for example, split a cost, then add another cost; or subtract a gift card, then split.",
+        "workedExample": {
+          "problem": "A 12 oz box costs $3.60. A 20 oz box costs $5.40. Which is the better buy?",
+          "steps": [
+            "$3.60 ÷ 12 = $0.30 per oz",
+            "$5.40 ÷ 20 = $0.27 per oz",
+            "$0.27 < $0.30 → the 20 oz box is the better buy"
+          ]
+        }
+      },
+      {
+        "kind": "solo_flight",
+        "title": "Solo flight",
+        "prompt": "Three friends split a $17.25 bill equally. How much does each pay?",
+        "answer": "$5.75",
+        "hintsAllowed": false,
+        "note": "One no-hint check before Monarch.",
+        "tapToHear": "Three friends split a $17.25 bill equally. How much does each pay?"
+      }
+    ],
+    "screenCount": 3
+  },
+  "dailyReviewBank": {
+    "facts": [
+      {
+        "format": "build_it",
+        "subject": "Mathematics",
+        "skill": "5 steps for real-life problems",
+        "prompt": "Build Monarch's 5 steps for solving real-life problems.",
+        "stepsInOrder": [
+          "Read the problem carefully (more than once)",
+          "Identify what you're trying to find",
+          "Make a plan (which operations, what order)",
+          "Solve the problem",
+          "Check that your answer makes sense"
+        ],
+        "monarchExactWording": true,
+        "tapToHear": "Build Monarch's 5 steps for solving real-life problems."
+      },
+      {
+        "format": "recall_before_choices",
+        "subject": "Mathematics",
+        "skill": "unit price",
+        "prompt": "How do you find the unit price?",
+        "answer": "divide the cost by the quantity",
+        "tapToHear": "How do you find the unit price?"
+      },
+      {
+        "format": "true_false_fix_it",
+        "subject": "Mathematics",
+        "skill": "money decimal",
+        "prompt": "True or false? When dividing money, the decimal point in the quotient can be left out.",
+        "answer": "False",
+        "fix": "Bring the decimal point straight up into the quotient and write 0 before the decimal if needed.",
+        "tapToHear": "True or false? When dividing money, the decimal point in the quotient can be left out."
+      }
+    ],
+    "problemSolving": [
+      {
+        "subject": "Mathematics",
+        "skill": "split a cost equally",
+        "level": "easy",
+        "prompt": "Four friends share a $14.88 pizza bill equally. How much does each pay?",
+        "steps": [
+          {
+            "step": "Plan",
+            "answer": "$14.88 ÷ 4",
+            "hint": "Split equally → divide.",
+            "reasonIfShown": "Identify what to find: each person's share."
+          },
+          {
+            "step": "Divide; decimal straight up",
+            "answer": "$3.72",
+            "hint": "14.88 ÷ 4.",
+            "reasonIfShown": "Bring the decimal point up."
+          },
+          {
+            "step": "Check",
+            "answer": "3.72 × 4 = 14.88",
+            "hint": "Multiply back.",
+            "reasonIfShown": "Quotient × divisor = dividend."
+          }
+        ],
+        "answer": "$3.72",
+        "mode": "step_by_step"
+      },
+      {
+        "subject": "Mathematics",
+        "skill": "unit price and better buy",
+        "level": "medium",
+        "prompt": "A 10 oz bag of nuts costs $4.50. A 16 oz bag costs $6.40. Which is the better buy?",
+        "steps": [
+          {
+            "step": "Unit price of 10 oz bag",
+            "answer": "$0.45",
+            "hint": "4.50 ÷ 10.",
+            "reasonIfShown": "÷10 moves the decimal one place left."
+          },
+          {
+            "step": "Unit price of 16 oz bag",
+            "answer": "$0.40",
+            "hint": "6.40 ÷ 16.",
+            "reasonIfShown": "Cost ÷ ounces."
+          },
+          {
+            "step": "Compare",
+            "answer": "16 oz bag",
+            "hint": "$0.40 < $0.45.",
+            "reasonIfShown": "Lower unit price = better buy."
+          }
+        ],
+        "answer": "the 16 oz bag ($0.40 per oz)",
+        "mode": "step_by_step"
+      },
+      {
+        "subject": "Mathematics",
+        "skill": "multi-step money problem",
+        "level": "tricky",
+        "prompt": "Five cousins buy tickets for $8.50 each and pay $12.50 for parking, split equally. How much does each cousin pay in all?",
+        "steps": [
+          {
+            "step": "Parking per cousin",
+            "answer": "$2.50",
+            "hint": "12.50 ÷ 5.",
+            "reasonIfShown": "Split the parking."
+          },
+          {
+            "step": "Add the ticket",
+            "answer": "$11.00",
+            "hint": "8.50 + 2.50.",
+            "reasonIfShown": "Each pays a ticket plus a share of parking."
+          },
+          {
+            "step": "Check",
+            "answer": "2.50 × 5 = 12.50",
+            "hint": "Multiply back.",
+            "reasonIfShown": "Answer makes sense."
+          }
+        ],
+        "answer": "$11.00",
+        "mode": "step_by_step"
+      }
+    ]
+  },
+  "sourceNotes": "method-notes/silas/dividing-with-money.md"
+}

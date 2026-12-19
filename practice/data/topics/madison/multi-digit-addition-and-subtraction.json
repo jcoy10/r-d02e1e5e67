@@ -1,0 +1,217 @@
+{
+  "student": "Madison",
+  "slug": "multi-digit-addition-and-subtraction",
+  "subject": "Mathematics",
+  "course": "Mathematics 400",
+  "unit": "Whole Numbers and Fractions",
+  "monarchLesson": "Multi-Digit Addition and Subtraction",
+  "scheduledDate": "2027-01-05",
+  "kidFacingSection": "Today's Lessons",
+  "learn": {
+    "curiosityHook": "What do you do when the top digit is smaller than the bottom digit in subtraction?",
+    "screens": [
+      {
+        "kind": "teach",
+        "title": "Line up and carry",
+        "body": [
+          "Line up place values and work right to left.",
+          "Carrying (addition): when a column adds to 10 or more, write the ones digit and carry the tens to the next column."
+        ],
+        "tapToHear": "Line up place values and work right to left. Carrying (addition): when a column adds to 10 or more, write the ones digit and carry the tens to the next column.",
+        "workedExample": {
+          "problem": "2,468 + 1,357",
+          "steps": [
+            "Ones: 8 + 7 = 15 → write 5, carry 1",
+            "Tens: 6 + 5 + 1 = 12 → write 2, carry 1",
+            "Hundreds: 4 + 3 + 1 = 8",
+            "Thousands: 2 + 1 = 3",
+            "= 3,825"
+          ]
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Borrowing",
+        "body": [
+          "borrowing — regrouping in subtraction; the opposite of carrying.",
+          "When the top digit is smaller than the bottom digit, regroup one unit from the next-higher place (42 = 4 tens + 2 ones → 3 tens + 12 ones).",
+          "Watch for zeros: borrow across zeros."
+        ],
+        "tapToHear": "borrowing — regrouping in subtraction; the opposite of carrying. When the top digit is smaller than the bottom digit, regroup one unit from the next-higher place (42 = 4 tens + 2 ones → 3 tens + 12 ones). Watch for zeros: borrow across zeros.",
+        "diagram": {
+          "type": "place_value_borrow",
+          "spec": "Columns thousands/hundreds/tens/ones for 810 − 349: hundreds 8 crossed to 7, tens 1 crossed to 0 then 10, ones 0 crossed to 10; arrows show regrouping across the zero."
+        },
+        "workedExample": {
+          "problem": "810 − 349",
+          "steps": [
+            "Ones: 0 < 9; borrow across the 0 → ones 10, tens 0, hundreds 7",
+            "10 − 9 = 1",
+            "Tens: 10 − 4 = 6",
+            "Hundreds: 7 − 3 = 4",
+            "= 461"
+          ]
+        }
+      },
+      {
+        "kind": "solo_flight",
+        "title": "Solo flight",
+        "prompt": "What is 503 − 178?",
+        "answer": "325",
+        "hintsAllowed": false,
+        "note": "One no-hint check before Monarch.",
+        "tapToHear": "What is 503 − 178?"
+      }
+    ],
+    "screenCount": 3,
+    "endOfLessonCheckoff": {
+      "kind": "monarch_checkoff",
+      "label": "I watched/completed this in Monarch",
+      "monarchMedia": [
+        "Audio intro + 0:54 video with worked examples",
+        "Interactive \"Farmer Frank\" review game"
+      ],
+      "loggedTo": "Parent Page",
+      "proofQuestion": false
+    }
+  },
+  "dailyReviewBank": {
+    "facts": [
+      {
+        "format": "recall_before_choices",
+        "subject": "Mathematics",
+        "skill": "borrowing",
+        "prompt": "What is borrowing?",
+        "answer": "regrouping in subtraction; the opposite of carrying",
+        "tapToHear": "What is borrowing?"
+      },
+      {
+        "format": "build_it",
+        "subject": "Mathematics",
+        "skill": "addition with carrying steps",
+        "prompt": "Build the steps for adding multi-digit numbers.",
+        "stepsInOrder": [
+          "Line up place values",
+          "Add each column from right to left",
+          "When a column is 10 or more, write the ones digit and carry the tens"
+        ],
+        "tapToHear": "Build the steps for adding multi-digit numbers."
+      },
+      {
+        "format": "true_false_fix_it",
+        "subject": "Mathematics",
+        "skill": "when to borrow",
+        "prompt": "True or false? You borrow when the top digit is bigger than the bottom digit.",
+        "answer": "False",
+        "fix": "You borrow when the top digit is smaller than the bottom digit.",
+        "tapToHear": "True or false? You borrow when the top digit is bigger than the bottom digit."
+      }
+    ],
+    "problemSolving": [
+      {
+        "subject": "Mathematics",
+        "skill": "addition with carrying",
+        "level": "easy",
+        "prompt": "Add 2,468 + 1,357.",
+        "steps": [
+          {
+            "step": "Ones column",
+            "answer": "5, carry 1",
+            "hint": "8 + 7 = 15.",
+            "reasonIfShown": "Write 5, carry 1 ten."
+          },
+          {
+            "step": "Tens column",
+            "answer": "2, carry 1",
+            "hint": "6 + 5 + 1 = 12.",
+            "reasonIfShown": "Write 2, carry 1 hundred."
+          },
+          {
+            "step": "Hundreds column",
+            "answer": "8",
+            "hint": "4 + 3 + 1 = 8.",
+            "reasonIfShown": "No carry."
+          },
+          {
+            "step": "Thousands column",
+            "answer": "3",
+            "hint": "2 + 1 = 3.",
+            "reasonIfShown": "Write 3."
+          }
+        ],
+        "answer": "3,825",
+        "mode": "step_by_step"
+      },
+      {
+        "subject": "Mathematics",
+        "skill": "subtraction with borrowing",
+        "level": "medium",
+        "prompt": "Subtract 6,342 − 2,875.",
+        "steps": [
+          {
+            "step": "Ones",
+            "answer": "7",
+            "hint": "12 − 5 (borrow from tens).",
+            "reasonIfShown": "Top 2 < 5, so borrow."
+          },
+          {
+            "step": "Tens",
+            "answer": "6",
+            "hint": "13 − 7 (borrow from hundreds).",
+            "reasonIfShown": "Tens became 3 after lending."
+          },
+          {
+            "step": "Hundreds",
+            "answer": "4",
+            "hint": "12 − 8 (borrow from thousands).",
+            "reasonIfShown": "Hundreds became 2 after lending."
+          },
+          {
+            "step": "Thousands",
+            "answer": "3",
+            "hint": "5 − 2.",
+            "reasonIfShown": "Thousands became 5 after lending."
+          }
+        ],
+        "answer": "3,467",
+        "mode": "step_by_step"
+      },
+      {
+        "subject": "Mathematics",
+        "skill": "subtraction across zeros",
+        "level": "tricky",
+        "prompt": "Subtract 810 − 349.",
+        "steps": [
+          {
+            "step": "Borrow across the zero",
+            "answer": "ones 10, tens 0 (then 10), hundreds 7",
+            "hint": "The tens digit is 0, so borrow from the hundreds.",
+            "reasonIfShown": "Regroup across zeros."
+          },
+          {
+            "step": "Ones",
+            "answer": "1",
+            "hint": "10 − 9.",
+            "reasonIfShown": "Ones were regrouped to 10."
+          },
+          {
+            "step": "Tens",
+            "answer": "6",
+            "hint": "10 − 4.",
+            "reasonIfShown": "Tens were regrouped to 10."
+          },
+          {
+            "step": "Hundreds",
+            "answer": "4",
+            "hint": "7 − 3.",
+            "reasonIfShown": "Hundreds became 7."
+          }
+        ],
+        "answer": "461",
+        "mode": "step_by_step",
+        "answerEntry": "digit entry"
+      }
+    ]
+  },
+  "sourceNotes": "method-notes/madison/multi-digit-addition-and-subtraction.md"
+}

@@ -1,0 +1,175 @@
+{
+  "student": "Silas",
+  "slug": "dividing-by-powers-of-ten",
+  "subject": "Mathematics",
+  "course": "Mathematics 500",
+  "unit": "Dividing Whole Numbers and Decimals",
+  "monarchLesson": "Dividing by Powers of Ten",
+  "scheduledDate": "2027-01-05",
+  "kidFacingSection": "Today's Lessons",
+  "learn": {
+    "curiosityHook": "Why does dividing by 10, 100, or 1,000 only take moving a dot?",
+    "screens": [
+      {
+        "kind": "teach",
+        "title": "Whole numbers that end in zero",
+        "body": [
+          "If the dividend ends in zero: ÷10 remove one zero, ÷100 remove two zeros, ÷1,000 remove three zeros from the end of the dividend."
+        ],
+        "tapToHear": "If the dividend ends in zero: ÷10 remove one zero, ÷100 remove two zeros, ÷1,000 remove three zeros from the end of the dividend.",
+        "workedExample": {
+          "problem": "45,000 ÷ 100",
+          "steps": [
+            "÷100 → remove two zeros",
+            "= 450"
+          ]
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Move the decimal point left",
+        "body": [
+          "For any whole number or decimal, move the decimal point left 1 place (÷10), 2 places (÷100), or 3 places (÷1,000). In a whole number the decimal point is to the right of the ones digit.",
+          "Use zeros as placeholders; if no digit is left of the decimal point after moving, write a 0 (8.9 ÷ 1,000 = 0.0089).",
+          "This is the inverse of multiplying by powers of ten, where the decimal moves right."
+        ],
+        "tapToHear": "For any whole number or decimal, move the decimal point left 1 place (÷10), 2 places (÷100), or 3 places (÷1,000). In a whole number the decimal point is to the right of the ones digit. Use zeros as placeholders; if no digit is left of the decimal point after moving, write a 0 (8.9 ÷ 1,000 = 0.0089). This is the inverse of multiplying by powers of ten, where the decimal moves right.",
+        "diagram": {
+          "type": "decimal_hop_left",
+          "spec": "Number 8.9 with decimal point hops to the left numbered 1, 2, 3; placeholder zeros shown; result 0.0089."
+        }
+      },
+      {
+        "kind": "solo_flight",
+        "title": "Solo flight",
+        "prompt": "What is 6.4 ÷ 100?",
+        "answer": "0.064",
+        "hintsAllowed": false,
+        "note": "One no-hint check before Monarch.",
+        "tapToHear": "What is 6.4 ÷ 100?"
+      }
+    ],
+    "screenCount": 3,
+    "endOfLessonCheckoff": {
+      "kind": "monarch_checkoff",
+      "label": "I watched/completed this in Monarch",
+      "monarchMedia": [
+        "Video 1:27 (place value when dividing by powers of ten)",
+        "Practice activity in section 1"
+      ],
+      "loggedTo": "Parent Page",
+      "proofQuestion": false
+    }
+  },
+  "dailyReviewBank": {
+    "facts": [
+      {
+        "format": "matching",
+        "subject": "Mathematics",
+        "skill": "powers of ten moves",
+        "prompt": "Match each divisor to how far the decimal point moves left.",
+        "pairs": [
+          [
+            "÷10",
+            "1 place"
+          ],
+          [
+            "÷100",
+            "2 places"
+          ],
+          [
+            "÷1,000",
+            "3 places"
+          ]
+        ],
+        "tapToHear": "Match each divisor to how far the decimal point moves left."
+      },
+      {
+        "format": "true_false_fix_it",
+        "subject": "Mathematics",
+        "skill": "direction",
+        "prompt": "True or false? Dividing by 100 moves the decimal point to the right.",
+        "answer": "False",
+        "fix": "Dividing by 100 moves the decimal point 2 places to the left; multiplying moves it right.",
+        "tapToHear": "True or false? Dividing by 100 moves the decimal point to the right."
+      },
+      {
+        "format": "recall_before_choices",
+        "subject": "Mathematics",
+        "skill": "inverse operations",
+        "prompt": "Dividing by powers of ten is the inverse of what operation?",
+        "answer": "multiplying by powers of ten",
+        "tapToHear": "Dividing by powers of ten is the inverse of what operation?"
+      }
+    ],
+    "problemSolving": [
+      {
+        "subject": "Mathematics",
+        "skill": "divide whole number ending in zero",
+        "level": "easy",
+        "prompt": "Divide 7,200 ÷ 10.",
+        "steps": [
+          {
+            "step": "Count zeros to remove",
+            "answer": "1",
+            "hint": "÷10 → one zero.",
+            "reasonIfShown": "Remove zeros from the end."
+          },
+          {
+            "step": "Remove the zero",
+            "answer": "720",
+            "hint": "7,200 → 720.",
+            "reasonIfShown": "One zero removed."
+          }
+        ],
+        "answer": "720",
+        "mode": "step_by_step"
+      },
+      {
+        "subject": "Mathematics",
+        "skill": "divide a decimal by 100",
+        "level": "medium",
+        "prompt": "Divide 35.6 ÷ 100.",
+        "steps": [
+          {
+            "step": "Places to move",
+            "answer": "2 left",
+            "hint": "÷100 → 2 places.",
+            "reasonIfShown": "Each zero in the divisor is one place."
+          },
+          {
+            "step": "Move the decimal, add placeholder",
+            "answer": "0.356",
+            "hint": "35.6 → 3.56 → 0.356.",
+            "reasonIfShown": "Use zeros as placeholders."
+          }
+        ],
+        "answer": "0.356",
+        "mode": "step_by_step"
+      },
+      {
+        "subject": "Mathematics",
+        "skill": "leading zero after moving",
+        "level": "tricky",
+        "prompt": "Divide 8.9 ÷ 1,000.",
+        "steps": [
+          {
+            "step": "Places to move",
+            "answer": "3 left",
+            "hint": "÷1,000 → 3 places.",
+            "reasonIfShown": "Three zeros in 1,000."
+          },
+          {
+            "step": "Move and write the leading 0",
+            "answer": "0.0089",
+            "hint": "8.9 → 0.89 → 0.089 → 0.0089.",
+            "reasonIfShown": "No digit left of the decimal → write 0."
+          }
+        ],
+        "answer": "0.0089",
+        "mode": "step_by_step"
+      }
+    ]
+  },
+  "sourceNotes": "method-notes/silas/dividing-by-powers-of-ten.md"
+}

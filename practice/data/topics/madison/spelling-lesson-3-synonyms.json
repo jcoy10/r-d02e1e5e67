@@ -1,0 +1,171 @@
+{
+  "student": "Madison",
+  "slug": "spelling-lesson-3-synonyms",
+  "subject": "Language Arts",
+  "course": "Language Arts 4th Grade",
+  "unit": "Word Play",
+  "monarchLesson": "Spelling Lesson 3: Synonyms",
+  "scheduledDate": "2027-01-04",
+  "kidFacingSection": "Today's Lessons",
+  "learn": {
+    "curiosityHook": "Can two different words mean almost exactly the same thing?",
+    "screens": [
+      {
+        "kind": "teach",
+        "title": "Synonyms are words with the same or almost the same meaning",
+        "body": [
+          "This week's spelling words come in synonym pairs.",
+          "Pairs: afraid/scared, agreeable/pleasant, angry/furious, autumn/fall, awkward/clumsy, careful/cautious, certain/sure, costly/expensive, entire/whole, event/happening."
+        ],
+        "tapToHear": "This week's spelling words come in synonym pairs. Pairs: afraid/scared, agreeable/pleasant, angry/furious, autumn/fall, awkward/clumsy, careful/cautious, certain/sure, costly/expensive, entire/whole, event/happening.",
+        "diagram": {
+          "type": "synonym_pair_cards",
+          "spec": "Ten two-sided cards; each pair joined by '=' sign; tap a card to hear the word and its Monarch meaning."
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Study and spell",
+        "body": [
+          "Study ideas from Monarch: listen and spell, write each word 3 times, say-spell-define, flashcards.",
+          "Put the spelling words in alphabetical order: look at the first letter, then the second letter when first letters match (afraid, agreeable, angry, autumn, awkward)."
+        ],
+        "tapToHear": "Study ideas from Monarch: listen and spell, write each word 3 times, say-spell-define, flashcards. Put the spelling words in alphabetical order: look at the first letter, then the second letter when first letters match (afraid, agreeable, angry, autumn, awkward).",
+        "workedExample": {
+          "problem": "Alphabetical order: sure, scared, autumn",
+          "steps": [
+            "First letters: a, s, s",
+            "scared vs sure: c comes before u",
+            "autumn, scared, sure"
+          ]
+        }
+      },
+      {
+        "kind": "solo_flight",
+        "title": "Solo flight",
+        "prompt": "Which spelling word is a synonym for \"clumsy\"?",
+        "answer": "awkward",
+        "hintsAllowed": false,
+        "note": "One no-hint check before Monarch.",
+        "tapToHear": "Which spelling word is a synonym for \"clumsy\"?"
+      }
+    ],
+    "screenCount": 3,
+    "endOfLessonCheckoff": {
+      "kind": "monarch_checkoff",
+      "label": "I watched/completed this in Monarch",
+      "monarchMedia": [
+        "Audio pronunciation for each spelling word"
+      ],
+      "loggedTo": "Parent Page",
+      "proofQuestion": false
+    }
+  },
+  "dailyReviewBank": {
+    "facts": [
+      {
+        "format": "matching",
+        "subject": "Language Arts",
+        "skill": "synonym pairs",
+        "prompt": "Match each word to its synonym.",
+        "pairs": [
+          [
+            "afraid",
+            "scared"
+          ],
+          [
+            "agreeable",
+            "pleasant"
+          ],
+          [
+            "angry",
+            "furious"
+          ],
+          [
+            "autumn",
+            "fall"
+          ],
+          [
+            "awkward",
+            "clumsy"
+          ],
+          [
+            "careful",
+            "cautious"
+          ],
+          [
+            "certain",
+            "sure"
+          ],
+          [
+            "costly",
+            "expensive"
+          ],
+          [
+            "entire",
+            "whole"
+          ],
+          [
+            "event",
+            "happening"
+          ]
+        ],
+        "tapToHear": "Match each word to its synonym."
+      },
+      {
+        "format": "ordering",
+        "subject": "Language Arts",
+        "skill": "alphabetical order",
+        "prompt": "Put these spelling words in alphabetical order.",
+        "items": [
+          "awkward",
+          "afraid",
+          "autumn",
+          "agreeable",
+          "angry"
+        ],
+        "answer": [
+          "afraid",
+          "agreeable",
+          "angry",
+          "autumn",
+          "awkward"
+        ],
+        "tapToHear": "Put these spelling words in alphabetical order."
+      },
+      {
+        "format": "recall_before_choices",
+        "subject": "Language Arts",
+        "skill": "spelling meanings",
+        "prompt": "Before looking at choices, say what \"cautious\" means.",
+        "answer": "full of caution; careful to avoid danger",
+        "choices": [
+          "full of caution; careful to avoid danger",
+          "clumsy",
+          "expensive",
+          "complete, entire"
+        ],
+        "tapToHear": "Before looking at choices, say what \"cautious\" means."
+      }
+    ],
+    "problemSolving": [
+      {
+        "format": "fill_in",
+        "subject": "Language Arts",
+        "skill": "spell the synonym",
+        "prompt": "Spell the synonym of \"expensive\".",
+        "answer": "costly",
+        "tapToHear": "Spell the synonym of \"expensive\"."
+      },
+      {
+        "format": "fill_in",
+        "subject": "Language Arts",
+        "skill": "spell the synonym",
+        "prompt": "Spell the synonym of \"fall\" (the season).",
+        "answer": "autumn",
+        "tapToHear": "Spell the synonym of \"fall\" (the season)."
+      }
+    ]
+  },
+  "sourceNotes": "method-notes/madison/spelling-lesson-3-synonyms.md"
+}
